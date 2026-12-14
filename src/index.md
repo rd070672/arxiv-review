@@ -53,8 +53,17 @@ features:
 
 ## トピック記事
 
+### 2026年6月9日更新
+- [MLIPファウンデーションモデルの6つの未解決課題：原子シミュレーションAIは何を解決できていないか](topic/2606/2026-06-09_MLIP-foundation-models-open-questions)
+- [arXivサーベイ：2026-06-09](survey/2606/2026-06-09)
+
 ### 2026年6月3日更新
+- [BiMat-ML：積層2次元材料のマルチモーダル学習](topic/2606/2026-06-03_BiMat-ML)
 - [固相合成の速度論的選択性をAIで解く](topic/2606/2026-06-03_KaranNatMat_solid-state-synthesis)
+
+### 2026年6月2日更新
+- [HedgeNet：電子-フォノン相互作用の機械学習解析](topic/2606/2026-06-02_MLEPI)
+- [材料科学におけるニューラルスケーリング則の破綻](topic/2606/2026-06-02_broken-scaling-laws-materials)
 
 ### 2026年6月1日更新
 - [機械学習ポテンシャルでDFTを超えた結晶構造予測](topic/2606/2026-06-01_CSP-MACE)

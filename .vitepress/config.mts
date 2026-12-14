@@ -77,6 +77,18 @@ export default defineConfig({
     sidebar: [
 
       { text: 'June, 2026', collapsed: false, items: [
+        { text: '2026-06-09', collapsed: false, items: [
+          { text: 'arXivサーベイ：2026-06-09', link: '/survey/2606/2026-06-09' },
+          { text: 'MLIPファウンデーションモデルの6つの未解決課題：原子シミュレーションAIは何を解決できていないか', link: '/topic/2606/2026-06-09_MLIP-foundation-models-open-questions' },
+        ]},
+        { text: '2026-06-03', collapsed: false, items: [
+          { text: 'BiMat-ML：積層2次元材料のマルチモーダル学習', link: '/topic/2606/2026-06-03_BiMat-ML' },
+          { text: '固相合成の速度論的選択性をAIで解く', link: '/topic/2606/2026-06-03_KaranNatMat_solid-state-synthesis' },
+        ]},
+        { text: '2026-06-02', collapsed: false, items: [
+          { text: '材料科学におけるニューラルスケーリング則の破綻', link: '/topic/2606/2026-06-02_broken-scaling-laws-materials' },
+          { text: 'HedgeNet：電子-フォノン相互作用の機械学習解析', link: '/topic/2606/2026-06-02_MLEPI' },
+        ]},
         { text: '2026-06-01', collapsed: false, items: [
           { text: '機械学習ポテンシャルでDFTを超えた結晶構造予測', link: '/topic/2606/2026-06-01_CSP-MACE' },
           { text: '格子熱伝導率の機械学習予測', link: '/topic/2606/2026-06-01_kappa-surrogate' },
