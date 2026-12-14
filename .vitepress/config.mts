@@ -1,5 +1,8 @@
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
+import { mathRendering } from './math-cache.mjs'
+
+const math = mathRendering()
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -17,11 +20,14 @@ export default defineConfig({
 
   markdown: {
     math: true,
+    config: math.config,
     lineNumbers: true,
     image: {
       lazyLoading: true
     }
   },
+
+  buildEnd: math.buildEnd,
 
   head: [
     
