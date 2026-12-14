@@ -53,6 +53,9 @@ features:
 
 ## トピック記事
 
+### 2026年12月15日更新
+- [金電極上の分子膜で励起子はどう消えるか―励起子同士の消滅と界面への拡散](topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces)
+
 ### 2026年12月14日更新
 - [平衡データなしで磁化の揺らぎを再現できるか　くりこみ群で学ぶ格子場の生成](topic/2612/2026-12-14_generative-sampling-with-functional-renormalization)
 - [軽水素を吸蔵したNi–Cu多層膜の異常発熱をどう読むか](topic/2612/2026-12-14_NiCu-hydrogen-excess-heat)
