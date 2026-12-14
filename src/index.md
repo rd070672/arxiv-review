@@ -53,6 +53,8 @@ features:
 
 ## トピック記事
 
+### 2026年6月3日更新
+- [固相合成の速度論的選択性をAIで解く](topic/2606/2026-06-03_KaranNatMat_solid-state-synthesis)
 
 ### 2026年6月1日更新
 - [機械学習ポテンシャルでDFTを超えた結晶構造予測](topic/2606/2026-06-01_CSP-MACE)
