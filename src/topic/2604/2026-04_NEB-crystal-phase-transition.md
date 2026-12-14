@@ -199,7 +199,7 @@ $$\{\mathbf{R}_0, \mathbf{R}_1, \mathbf{R}_2, \ldots, \mathbf{R}_{P-1}, \mathbf{
 
 これら二種類の力をそのまま足すと、バンドが経路からずれてしまう（corner-cutting問題）。NEB法の核心は「**ヌッジング**（nudging）」と呼ばれる力の射影操作で、経路接線方向の弾性力成分と、接線に垂直なポテンシャル力成分だけを使うことでこの問題を回避する：
 
-$$\mathbf{F}_i^{NEB} = -\nabla V(\mathbf{R}_i)_\perp + \mathbf{F}_i^{elastic}_\parallel$$
+$$\mathbf{F}_i^{\mathrm{NEB}} = -\left[\nabla V(\mathbf{R}_i)\right]_{\perp} + \left[\mathbf{F}_i^{\mathrm{elastic}}\right]_{\parallel}$$
 
 $\perp$ は経路接線に垂直な成分、$\parallel$ は経路接線方向成分を表す。このバンドを繰り返し最適化することで、イメージ列はMEPに収束する。
 
