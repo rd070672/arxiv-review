@@ -82,6 +82,12 @@ export default defineConfig({
 
     sidebar: [
 
+      { text: 'December, 2026', collapsed: false, items: [
+        { text: '2026-12-14', collapsed: false, items: [
+          { text: "軽水素を吸蔵したNi–Cu多層膜の異常発熱をどう読むか", link: '/topic/2612/2026-12-14_NiCu-hydrogen-excess-heat' },
+        ]},
+      ]},
+
       { text: 'June, 2026', collapsed: false, items: [
         { text: '2026-06-09', collapsed: false, items: [
           { text: 'arXivサーベイ：2026-06-09', link: '/survey/2606/2026-06-09' },

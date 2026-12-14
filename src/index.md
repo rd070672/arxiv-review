@@ -53,6 +53,9 @@ features:
 
 ## トピック記事
 
+### 2026年12月14日更新
+- [軽水素を吸蔵したNi–Cu多層膜の異常発熱をどう読むか](topic/2612/2026-12-14_NiCu-hydrogen-excess-heat)
+
 ### 2026年6月9日更新
 - [MLIPファウンデーションモデルの6つの未解決課題：原子シミュレーションAIは何を解決できていないか](topic/2606/2026-06-09_MLIP-foundation-models-open-questions)
 - [arXivサーベイ：2026-06-09](survey/2606/2026-06-09)
