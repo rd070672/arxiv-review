@@ -1,49 +1,131 @@
 <script setup lang="ts">
-import { VPHomeHero } from 'vitepress/theme'
-import { VPHomeFeatures } from 'vitepress/theme'
-import { VPHomeContent } from 'vitepress/theme'
-import { useData } from 'vitepress'
-
-const { frontmatter, theme } = useData()
+import { VPHomeHero, VPHomeFeatures } from 'vitepress/theme'
 </script>
 
 <template>
-  <div 
-    class="VPHome" 
-    :class="{
-      'external-link-icon-enabled': theme.externalLinkIcon
-    }">
+  <main class="VPHome">
     <div class="home-hero-background">
-      <slot name="home-hero-before" />
-      <VPHomeHero>
-        <template #home-hero-info-before><slot name="home-hero-info-before" /></template>
-        <template #home-hero-info><slot name="home-hero-info" /></template>
-        <template #home-hero-info-after><slot name="home-hero-info-after" /></template>
-        <template #home-hero-actions-after><slot name="home-hero-actions-after" /></template>
-        <template #home-hero-image><slot name="home-hero-image" /></template>
-      </VPHomeHero>
-      <slot name="home-hero-after" />
-
-      <slot name="home-features-before" />
+      <VPHomeHero />
       <VPHomeFeatures />
-      <slot name="home-features-after" />
     </div>
-
-    <VPHomeContent v-if="frontmatter.markdownStyles !== false">
+    <div class="home-articles vp-doc">
       <Content />
-    </VPHomeContent>
-    <Content v-else />
-  </div>
+    </div>
+  </main>
 </template>
 
 <style scoped>
-.VPHome {
-  margin-bottom: 96px;
+.home-hero-background {
+  background: url('../images/back.jpg') left 80% / cover;
+  padding-bottom: 48px;
 }
-
-@media (min-width: 768px) {
-  .VPHome {
-    margin-bottom: 128px;
+.home-hero-background :deep(.heading),
+.home-hero-background :deep(.tagline) {
+  color: white;
+  text-shadow: 0 1px 6px rgb(0 0 0 / 45%);
+  text-wrap: balance;
+}
+.home-hero-background :deep(.VPFeature) {
+  background-color: rgb(246 246 247 / 93%);
+}
+.dark .home-hero-background :deep(.VPFeature) {
+  background-color: rgb(27 27 31 / 93%);
+}
+:global(.VPNavBar.home.top:not(.screen-open) :is(.VPNavBarTitle, .VPNavBarMenuLink, .VPNavBarHamburger, .VPSocialLink, .VPFlyout > button)) {
+  --vp-c-text-1: white;
+  --vp-c-text-2: #e5ebf3;
+  --vp-c-brand-1: #bcf9ed;
+}
+@media (max-width: 767px) {
+  :global(.VPNavBar.home.top:not(.screen-open) .DocSearch-Button) {
+    --vp-c-text-1: white;
   }
+}
+.home-articles {
+  max-width: 896px;
+  margin: 0 auto;
+  padding: 8px 24px 56px;
+  line-break: strict;
+}
+.home-hero-background :deep(.VPFeature .title) {
+  text-wrap: balance;
+  word-break: auto-phrase;
+}
+.home-articles :deep(h2),
+.home-articles :deep(.recent-articles > summary) {
+  border-top: none;
+  border-bottom: 2px solid var(--vp-c-brand-1);
+  margin: 32px 0 0;
+  padding: 0 0 10px;
+  font-size: 1.25rem;
+}
+.home-articles :deep(h3) {
+  margin: 20px 0 2px;
+  color: var(--vp-c-text-2);
+  font-size: .85rem;
+  font-weight: 500;
+  line-height: 1.6;
+  font-variant-numeric: tabular-nums;
+}
+.home-articles :deep(ul) {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.home-articles :deep(li) { margin: 0; }
+.home-articles :deep(li a) {
+  display: block;
+  padding: 8px 0;
+  color: var(--vp-c-text-1);
+  line-height: 1.8;
+  text-wrap: pretty;
+  text-decoration: none;
+}
+.home-articles :deep(li a:hover),
+.home-articles :deep(li a:focus-visible) {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+.home-articles :deep(details.custom-block) {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-bottom: 1px solid var(--vp-c-divider);
+  border-radius: 0;
+  background: none;
+  font-size: 1rem;
+}
+.home-articles :deep(details.custom-block summary) {
+  margin: 0;
+  padding: 14px 0;
+  color: var(--vp-c-brand-1);
+  font-size: 1rem;
+}
+.home-articles :deep(.recent-articles > summary) {
+  cursor: pointer;
+  font-weight: 600;
+  line-height: 1.6;
+}
+.home-articles :deep(.recent-articles > summary::marker) {
+  color: var(--vp-c-brand-1);
+}
+.home-articles :deep(.recent-articles > summary:hover) {
+  color: var(--vp-c-brand-1);
+}
+.home-articles :deep(details.custom-block[open]) { padding-bottom: 16px; }
+@media (min-width: 760px) {
+  .home-articles :deep(h3) {
+    float: left;
+    clear: left;
+    margin: 0;
+    padding-top: 16px;
+  }
+  .home-articles :deep(ul) {
+    padding: 8px 0 8px 164px;
+    border-bottom: 1px solid var(--vp-c-divider);
+  }
+  .home-articles :deep(ul:last-child) { border-bottom: none; }
+  .home-articles :deep(li a) { padding: 5px 0; }
 }
 </style>

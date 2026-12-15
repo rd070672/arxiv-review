@@ -287,7 +287,7 @@ DFT計算で得られたエネルギー・力・応力のデータを教師デ�
 
 **DeePMD（Deep Potential Molecular Dynamics）**
 
-Wang et al.（2018）が提案した深層ニューラルネットワークポテンシャル。座標系のlocal frame変換により回転不変性を保ちながら、原子の局所環境を深層NNに入力する。DeePMD-kitとして実装・公開され、水や金属・酸化物など多くの系で実績がある。OpenLAMや大規模ファンデーションモデルの基盤にもなっている。本論文で比較される4手法の一つで、汎用性と普及度において高い地位を占める。
+Wang et al.（2018）が提案した深層ニューラルネットワークポテンシャル。座標系のlocal frame変換により回転不変性を保ちながら、原子の局所環境を深層NNに入力する。DeePMD-kitとして実装・公開され、水や金属・酸化物など多くの系で実績がある。OpenLAMや大規模な基盤モデルにも使われている。本論文で比較される4手法の一つで、汎用性と普及度において高い地位を占める。
 
 **MACE（Messages Passing Atomic Cluster Expansion）**
 
@@ -345,7 +345,7 @@ $$E(V) = E_0 + \frac{9V_0 B_0}{16}\left\{\left[\left(\frac{V_0}{V}\right)^{2/3} 
    NEP（GPUMDパッケージ）の方法論・適用事例を包括的にレビューし、他のMLIPとの精度・速度比較を示した総説。
 
 6. **[NEP89: Universal neuroevolution potential for inorganic and organic materials across 89 elements](https://arxiv.org/abs/2504.21286)**（arXiv:2504.21286, 2025）
-   NEPアーキテクチャで89元素をカバーするユニバーサルモデルを構築し、経験ポテンシャル並みの速度とDFT近傍の精度を両立したファンデーションモデル。
+   NEPアーキテクチャで89元素をカバーするユニバーサルモデルを構築し、経験ポテンシャル並みの速度とDFT近傍の精度を両立した基盤モデル。
 
 7. **[Grain Boundary Segregation Spectra from a Generalized Machine-learning Potential](https://arxiv.org/abs/2502.08017)**（arXiv:2502.08017, 2025）
    16元素対応の汎化MLIPを用いて240種類の二元合金多結晶体の粒界偏析スペクトルをデータベース化した研究で、NbTaMoW系の粒界計算と直接的に関連する。

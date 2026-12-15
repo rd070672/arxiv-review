@@ -1,54 +1,21 @@
 ---
-# https://vitepress.dev/reference/default-theme-home-page
 layout: home
+title: 物性・材料科学の論文レビュー
+description: arXivの凝縮系物理を中心に、研究の問い、実験や計算の結果、残された課題を日本語で紹介します。
 
 hero:
-  name: ""
   text: "arXiv review"
-  tagline: "材料・物性・動的応答をつなぎ、新材料・機能デバイスにつながる設計原理を拓く"
-  actions:
-    - theme: brand
-      text: About
-      link: /about
-
-    - theme: alt
-      text: Changelog
-      link: /changelog
-
-    - theme: alt
-      text: Github
-      link: https://github.com/rd070672/arxiv-review
+  tagline: "arXivに投稿された物性物理・材料科学の論文を取り上げ、研究の新しさと結論を支える根拠を日本語で解説します。"
 
 features:
-  # - title: 材料創製・プロセス
-  #   details: 材料合成、熱処理、薄膜形成、組織制御を通じて、材料のつくり方と機能の関係を探究します。プロセス・構造・特性の連関を明らかにし、高性能磁性材料や機能性材料の設計指針を築きます。
+  - title: 物性物理
+    details: 磁性や超伝導はどのように生じるのか。電子の運動やスピンの秩序、格子振動の役割を、理論と実験の両面から解説します。
 
-  - title: 電子構造・物性物理
-    details: 電子状態、磁性、輸送現象、相転移に着目し、材料の基本的な物理特性を理解します。実験と理論を組み合わせ、電子・スピン・格子の相互作用が生み出す多様な物性を解明します。
+  - title: 量子ビーム計測
+    details: 放射光や中性子を使った回折・分光実験を取り上げ、ピークの位置や強度から原子配列や磁気構造を読み解きます。
 
-  - title: 計算材料科学
-    details: 第一原理計算や数値シミュレーションを活用し、電子・原子レベルから材料機能の発現機構を解析します。実験では直接見えにくい内部自由度を可視化し、材料設計や応答予測へと展開します。
-
-  - title: 放射光・量子ビーム
-    details: 放射光、X線、電子線などの先端計測を用いて、原子配列、局所構造、電子状態、磁気状態を高精度に調べます。元素選択的かつ局所的な情報を引き出し、機能発現の本質に迫ります。
-
-  # - title: スピン機能材料
-  #   details: 電子スピンを活用した材料機能の理解と制御に取り組みます。磁気異方性、磁歪、スピン輸送、磁化ダイナミクスを基盤として、低消費電力スイッチングや磁気センシングへの応用を目指します。
-
-  # - title: フォノン・熱輸送
-  #   details: 格子振動（フォノン）の生成、伝播、散乱、相互作用に注目し、熱やエネルギーの流れを理解・制御します。スピンや電子との結合も視野に入れ、振動自由度を活用した新しい機能創出を探ります。
-
-  # - title: 非平衡ダイナミクス
-  #   details: 外場駆動、急冷、緩和、ゆらぎ、履歴依存、非線形応答など、平衡状態から外れた物質の時間発展を扱います。相変化や磁化反転の過程を通じて、動的機能の発現原理を明らかにします。
-
-  # - title: 量子機能デバイス
-  #   details: 量子スピン、量子相関、トポロジカル状態を活用した新しいデバイス機能の創出を目指します。量子ビーム計測や第一原理計算と連携し、量子マテリアルの特性を引き出す設計指針を築きます。
-
-  - title: マテリアルズ・インフォマティクス
-    details: 材料の構造・電子状態・磁気状態・動的応答を情報として読み解き、材料機能の設計原理を探究します。複雑な材料現象の理解を、次世代エネルギー・情報デバイス材料の創出へとつなげます。
-
-    # - title: マルチフィジックス解析
-    # details: 電磁場、熱、応力、磁化、原子拡散などが相互に結合した材料応答を解析します。第一原理計算、連続体シミュレーション、フェーズフィールド、有限要素法を組み合わせ、実材料における複雑な機能発現を多階層的に理解します。
+  - title: 材料インフォマティクス
+    details: 実験や第一原理計算のデータを機械学習に活用し、組成や結晶構造から物性を予測して、新材料を探索する方法を紹介します。
 ---
 
 ## トピック記事
@@ -61,7 +28,7 @@ features:
 - [軽水素を吸蔵したNi–Cu多層膜の異常発熱をどう読むか](topic/2612/2026-12-14_NiCu-hydrogen-excess-heat)
 
 ### 2026年6月9日更新
-- [MLIPファウンデーションモデルの6つの未解決課題：原子シミュレーションAIは何を解決できていないか](topic/2606/2026-06-09_MLIP-foundation-models-open-questions)
+- [機械学習原子間ポテンシャル（MLIP）の基盤モデルに残る6つの課題](topic/2606/2026-06-09_MLIP-foundation-models-open-questions)
 - [arXivサーベイ：2026-06-09](survey/2606/2026-06-09)
 
 ### 2026年6月3日更新
@@ -73,7 +40,7 @@ features:
 - [材料科学におけるニューラルスケーリング則の破綻](topic/2606/2026-06-02_broken-scaling-laws-materials)
 
 ### 2026年6月1日更新
-- [機械学習ポテンシャルでDFTを超えた結晶構造予測](topic/2606/2026-06-01_CSP-MACE)
+- [機械学習ポテンシャルによる分子結晶の構造予測はDFTの精度にどこまで迫れるか](topic/2606/2026-06-01_CSP-MACE)
 - [格子熱伝導率の機械学習予測](topic/2606/2026-06-01_kappa-surrogate)
 - [リチウム拡散の機械学習ポテンシャル](topic/2606/2026-06-01_NMC-MACE)
 
@@ -119,7 +86,7 @@ features:
 - [遷移金属ダイカルコゲナイドにおける量子特性](topic/2605/2026-05-27_TMD-growth-quantum)
 
 ### 2026年5月26日更新
-- [フロケットトポロジカル輸送](topic/2605/2026-05-26_floquet-topological-transport)
+- [Floquet系のトポロジカル輸送と伝導度の量子化](topic/2605/2026-05-26_floquet-topological-transport)
 - [フォノン時間結晶](topic/2605/2026-05-26_photonic-time-crystal)
 - [マグノン-ポラロン-スピン結合](focus/magnon/2026-05-26_magnon-polaron-spin-coupling)
 
@@ -150,7 +117,7 @@ features:
 - [WGANを用いたスピン再構築](topic/2605/2026-05-19_wgan-spin-reconstruction-bkt)
 - [La3Ni2O7の磁気特性と中性子散乱](topic/2605/2026-05-19_La3Ni2O7-magnetism-neutron)
 - [磁気秩序を示さないギャップレス量子スピン液体](topic/2605/2026-05-19_3d-bipartite-qsl-trimer)
-  
+
 ### 2026年5月18日更新
 - [ドメイン固有のMLIPによる金属材料の設計](topic/2605/2026-05-18_domain-specific-MLIP-metals)
 - [分散型マルチエージェント材料科学](topic/2605/2026-05-18_openaaas-distributed-multiagent-materials)
@@ -162,23 +129,22 @@ features:
 - [BCCナノ結晶の塑性を支配する変態媒介双晶](topic/2605/2026-05-17_bcc-nanocrystal-transformation-twinning)
 - [鉄鋼粒界における軽元素偏析](topic/2605/2026-05-17_grain-boundary-segregation-DFT-ML)
 - [高エントロピー合金のエネルギー予測におけるグラフ学習](topic/2605/2026-05-17_HEA-CrysFracGNN)
-- [非相反性スピン波の二層構造](topic/2605/2026-05-17_nonreciprocal-spinwave-bilayer)
+- [軟磁性金属二層膜における非相反スピン波](topic/2605/2026-05-17_nonreciprocal-spinwave-bilayer)
 
 ### 2026年5月16日更新
 - [アモルファス軟磁性合金の高靭性の起源](focus/FePC/2026-05_FePCCu-ductility)
-- [自律型原子間力顕微鏡とLLMの融合](topic/2605/2026-05-16_automat-agentic-descriptor)
+- [AIエージェントによる材料記述子の自動設計](topic/2605/2026-05-16_automat-agentic-descriptor)
 - [二重原子触媒の機械学習予測](topic/2605/2026-05-16_dual-atom-catalyst-ML)
 - [言語モデルを用いたMLIPの自律開発](topic/2605/2026-05-16_lang2mlip-autonomous-mlip)
 
 ### 2026年5月15日更新
-- [自律型原子間力顕微鏡とLLMの融合](topic/2605/2026-05-15_autonomous-SPM-LLM-hypothesis)
+- [大規模言語モデルと自律型走査プローブ顕微鏡による仮説検証](topic/2605/2026-05-15_autonomous-SPM-LLM-hypothesis)
 - [kappa-latによるサロゲートモデルのベンチマーク](topic/2605/2026-05-15_kappa-lat-surrogate-benchmark)
 
 ### 2026年5月14日更新
 - [GNNによる交替磁性体の自動発見](topic/2605/2026-05-14_altermagnet-equivariant-gnn)
 - [結晶生成AIの安定性問題](topic/2605/2026-05-14_CrystalREPA)
 - [非共線性反強磁性体の超高速ダイナミクス](topic/2605/2026-05-14_noncollinear_afm_ultrafast)
-
 
 ### 2026年5月10日更新
 - [磁歪と磁気ダンピングの第一原理的解明](focus/miura/2026-05_magnetostriction-damping)
@@ -188,7 +154,7 @@ features:
 - [組成重み付きシンボリック回帰](topic/2605/2026-05-10_composition-SR)
 - [固体電解質Li₃YCl₆におけるひずみ依存イオン輸送](topic/2605/2026-05-10_Li3YCl6-strain-ionic-transport)
 
-### 2026年5月09日更新
+### 2026年5月9日更新
 - [多目的ベイズ最適化による電池フォーメーション](topic/2605/2026-05-09_battery-formation-bayesian)
 - [LLMを用いた材料科学](topic/2605/2026-05-09_LLM-materials-science)
 - [熱電材料のGNNによる輸送特性予測](topic/2605/2026-05-09_thermoelectric-GNN-transport)
@@ -196,12 +162,12 @@ features:
 - [自己駆動型実験室](topic/2605/2026-05-09_born-qualified-autonomous-materials)
 - [スピン緩和時間のAI的予測](topic/2605/2026-05-09_NV-center-spin-dynamics-ML)
 
-### 2026年5月07日更新
+### 2026年5月7日更新
 - [高エントロピー酸化物における軌道・磁気・構造連成相転移](topic/2605/2026-05-07_HEO-coupled-phase-transitions)
 - [メタダイナミクスを用いた空孔拡散](topic/2605/2026-05-07_metadynamics-vacancy-diffusion)
 - [シンボリック回帰による材料設計式の発見](topic/2605/2026-05-07_symbolic-regression-materials)
 
-### 2026年5月06日更新
+### 2026年5月6日更新
 - [LLG方程式のサロゲートモデル](topic/2605/2026-05-06_llg-surrogate-model)
 - [非相反カーン・ヒリアード方程式](topic/2605/2026-05-06_nonreciprocal-active-phase)
 - [SrTiO3におけるトポロジカル欠陥と回位](topic/2605/2026-05-06_dislocation-defects)
@@ -210,28 +176,27 @@ features:
 - [MLポテンシャルSevenNetを用いた材料設計](topic/2605/2026-05-06_sevennet-nano)
 - [拡散モデルによる結晶の逆設計](topic/2605/2026-05-06_joint-crystal-edesc-diffusion)
 
-### 2026年5月04日更新
-- [スピンクビットの自動調整](topic/2605/2026-05_spin-qubit-autotuning)
+### 2026年5月4日更新
+- [スピン量子ビットの自動調整](topic/2605/2026-05_spin-qubit-autotuning)
 - [バンドギャップ予測のGNNベンチマーク](topic/2605/2026-05_bandgap-GNN-benchmark)
 - [強化学習による等価回路モデル自動生成](topic/2605/2026-05_EIS-RL-AutoREC)
 - [多体電子モデルの新基盤モデル](topic/2605/2026-05-04_QERNEL-large-electron-model)
 - [ナノインデンテーション押し込みサイズ効果補正](topic/2605/2026-05-04_nanoindentation-size-correction)
 - [磁壁ダイナミクスと過剰損失](focus/mbn/2026-05_MBN-DomainWall)
 
-### 2026年5月03日更新
+### 2026年5月3日更新
 - [金属有機構造体(MOF)の多形予測](topic/2605/2026-05_ZIF-polymorph-ML)
 - [MAX相のLLMによる予測](topic/2605/2026-05_MAX-phase-LLM)
 - [Transformerを用いたスピンサンプリング](topic/2605/2026-05_transformer-spin-sampler)
 - [Vicsekモデルを用いたMLによる相転移予測](topic/2605/2026-05_vicsek-ml-phase)
 
-
-### 2026年5月02日更新
+### 2026年5月2日更新
 - [交替磁性における量子幾何学](topic/2605/2026-05_altermagnet-quantum-geometry)
 - [量子幾何からの巨大スピン磁化](topic/2605/2026-05_altermagnetism_quantum_geometry)
 - [FeSe超伝導体ダイオード](topic/2605/2026-05_FeSe-superconducting-diode)
 - [モアレ超格子における弾道的エキシトン輸送](topic/2605/2026-05_moire-ballistic-exciton-transport)
 - [二次元強誘電体の超高速分極スイッチング](topic/2605/2026-05_sliding-ferroelectric-hBN)
-- [トポロジカル絶縁体の熱輸送](topic/2605/2026-05_TMD-thermal-transport)
+- [遷移金属ダイカルコゲナイド二層膜の格子熱伝導](topic/2605/2026-05_TMD-thermal-transport)
 - [光誘起フォノン電流](topic/2605/2026-05_optical-phonoelectric)
 
 ### 2026年4月30日更新
@@ -239,11 +204,11 @@ features:
 
 ### 2026年4月29日更新
 - [欠陥を含む高エントロピー合金の原子配置](topic/2604/2026-04_HEA-defect-configuration)
-- [X線光電子回折（XPD）が明かすIrTe₂の表面対称性破れ](topic/2604/2026-04_photoelectron-diffraction-IrTe2)
+- [X線光電子回折で見るIrTe₂表面の対称性の破れ](topic/2604/2026-04_photoelectron-diffraction-IrTe2)
 
 ### 2026年4月28日更新
 - [巨大圧電効果に対する量子イオン揺らぎ](topic/2604/2026-04_quantum-piezoelectricity)
-- [スピン-格子結合の微視的起源](topic/2604/2026-04_spin-lattice-coupling) 
+- [スピン-格子結合の微視的起源](topic/2604/2026-04_spin-lattice-coupling)
 - [鉄系化合物への軽元素侵入型添加](topic/2604/2026-04_LaFeSiH_light_element)
 - [強誘電トポロジカル絶縁体](topic/2604/2026-04_ferroelectric-topological-insulator)
 - [2026年4月のまとめ](summary/2026-April)
@@ -252,7 +217,7 @@ features:
 - [アモルファス金属の深層緩和](topic/2604/2026-04_metallic-glass-deep-relaxation)
 - [シリカガラスの中距離秩序](topic/2604/2026-04_SRO-MRO-MLIP-glass)
 - [アダプティブ動的モンテカルロ法](topic/2604/2026-04_adaptive-KMC)
-- [第一原理スピンモンテカルロ](topic/2604/2026-04_first-principles-spin-monte-carlo)
+- [線形応答TDDFTによるFe・Ni・Coのマグノンの分類](topic/2604/2026-04_first-principles-spin-monte-carlo)
 
 ### 2026年4月26日更新
 - [スライディング強誘電体における2次元分極反転](topic/2604/2026-04_sliding-ferroelectric-moire-pinning)
@@ -283,7 +248,7 @@ features:
 ### 2026年4月14日更新
 - [ツイストvdW磁性体のマジックアングル](topic/2604/2026-04_twisted-Fe3GeTe2-magic-angle)
 - [スピン-フォノン結合のモード選択性と異常輸送](topic/2604/2026-04_magnon-phonon-magnetothermal)
-- [粒界における交換軟磁性](topic/2604/2026-04_GB-exchange-soft-magnet)
+- [鉄系軟磁性材料の粒界と磁気交換相互作用](topic/2604/2026-04_GB-exchange-soft-magnet)
 - [FeCo超低減衰材料](topic/2604/2026-04_FeCo-ultralow-damping)
 
 ### 2026年4月13日更新
@@ -314,7 +279,7 @@ features:
 ### 2026年4月6日更新
 - [弾性カロリック効果を持つホイスラー合金](topic/2604/2026-04_elastocaloric-Heusler-record)
 - [スピンアイスにおける温度ゼロKエントロピー](topic/2604/2026-04_spin-ice-zero-point-entropy)
-- [電気熱量材料の極性フラストレーション](topic/2604/2026-04_electrocaloric-polar-frustration.md)
+- [電気熱量材料の極性フラストレーション](topic/2604/2026-04_electrocaloric-polar-frustration)
 - [MACEを用いた電気静力学設計空間](topic/2604/2026-04_MACE-electrostatics-design-space)
 
 ### 2026年4月4日更新
@@ -347,9 +312,9 @@ features:
 - [ナノ結晶のゆらぎダイナミクス](topic/2603/2026-03_liquid-cell-TEM-nanocrystal-dynamics)
 - [軌道交替磁性体の電子構造](topic/2603/2026-03_orbital-order-altermagnet-2D)
 - [反転対称性の工学的破れと非線形光誘起電流](topic/2603/2026-03_nonlinear-photocurrent-Bi2Se3)
-  
+
 ### 2026年3月28日更新
-- [軌道交替磁性体の平坦バンド](topic/2603/2026-03_altermagnet-CrSb-flatband)
+- [交替磁性体CrSbの平坦バンドとスピン・フォノン結合](topic/2603/2026-03_altermagnet-CrSb-flatband)
 - [強誘電体の高速光応答](topic/2603/2026-03_BaTiO3-ultrafast-carrier)
 - [La₃Ni₂O₇における電荷秩序](topic/2603/2026-03_La3Ni2O7-charge-order)
 - [酸化物異質構造における電荷移転](topic/2603/2026-03_oxide-heterostructure-charge-transfer)
@@ -380,84 +345,6 @@ features:
 - [双層ニッケル酸化物の半ドーム特性](review/2026-03_bilayer-nickelate-halfdome)
 - [化学組成の最適化によるFeTe超伝導体](review/2026-03_stoichiometric-FeTe-superconductor)
 - [モアレ・マグノニクス](review/2026-03_moire-magnonics-superlattice)
-- [2D応力変換器](review/2026-03_2D-strain-transformer)
+- [Transformerによる2次元材料のひずみ解析](review/2026-03_2D-strain-transformer)
 - [GeO2のフォノン輸送](review/2026-03_GeO2-phonon-transport)
 - [原子電子トモグラフィーのML解析](review/2026-03_low-dose-AET-PANN)
-
-### 論文の深読み
-- [高磁化多元素合金の発見](focus/ML-FeCo-Ir-Pt)
-- [FeCoIrのXMCD解析](focus/FeCoIr/FeCoIr-xmcd)
-- [X線磁気円二色性とsum-rule則](focus/MCD/1992-03_XMCD-sum-rules)
-- [スピングラス動力学](focus/spin-glass/spin-glass-dynamics.md)
-- [mMACE 徹底解説](focus/mMACE/2026-04_magnetic-mlip)
-
-
-## arXiv論文の要約
-
-### 物性物理に関する論文
-- [2026-03-22](phys/2026-03-22)
-- [2026-03-21](phys/2026-03-21)
-- [2026-03-19](phys/2026-03-19)
-- [2026-03-18](phys/2026-03-18)
-- [2026-03-17](phys/2026-03-17)
-- [2026-03-16](phys/2026-03-16)
-- [2026-03-15](phys/2026-03-15)
-- [2026-03-11](phys/2026-03-11)
-- [2026-03-10](phys/2026-03-10)
-- [2026-03-09](phys/2026-03-09)
-- [2026-03-08](phys/2026-03-08)
-
-### 計算材料科学に関する論文
-- [2026-03-22](calc/2026-03-22)
-- [2026-03-21](calc/2026-03-21)
-- [2026-03-19](calc/2026-03-19)
-- [2026-03-18](calc/2026-03-18)
-- [2026-03-17_1](calc/2026-03-17_1)
-- [2026-03-17](calc/2026-03-17)
-- [2026-03-16](calc/2026-03-16)
-- [2026-03-15](calc/2026-03-15)
-- [2026-03-14](calc/2026-03-14)
-- [2026-03-12](calc/2026-03-12)
-- [2026-03-11](calc/2026-03-11)
-- [2026-03-10](calc/2026-03-10)
-
-### マテリアルズ・インフォマティクスに関する論文
-- [2026-03-22](mi/2026-03-22)
-- [2026-03-21](mi/2026-03-21)
-- [2026-03-19](mi/2026-03-19)
-- [2026-03-18](mi/2026-03-18)
-- [2026-03-17](mi/2026-03-17)
-- [2026-03-16](mi/2026-03-16)
-- [2026-03-15](mi/2026-03-15)
-- [2026-03-14](mi/2026-03-14)
-- [2026-03-12](mi/2026-03-12)
-- [2026-03-11](mi/2026-03-11)
-- [2026-03-10](mi/2026-03-10)
-
-### 放射光実験に関する論文
-- [2026-03-23](beam/2026-03-23)
-- [2026-03-22](beam/2026-03-22)
-- [2026-03-21](beam/2026-03-21)
-- [2026-03-19](beam/2026-03-19)
-- [2026-03-18](beam/2026-03-18)
-
-### 量子機能デバイスに関する論文
-- [2026-03-23](quantum/2026-03-23)
-- [2026-03-22](quantum/2026-03-22)
-- [2026-03-21](quantum/2026-03-21)
-- [2026-03-20](quantum/2026-03-20)
-- [2026-03-19](quantum/2026-03-19)
-
-### 材料工学に関する論文
-- [2026-03-23](eng/2026-03-23)
-- [2026-03-22](eng/2026-03-22)
-- [2026-03-21](eng/2026-03-21)
-
-### テスト
-- [2026-03-10](arxiv/2026-03-10)
-- [2026-03-09_1](arxiv/2026-03-09_1)
-- [2026-03-09](arxiv/2026-03-09)
-- [2026-03-08_3](arxiv/2026-03-08_3)
-- [2026-03-08_2](arxiv/2026-03-08_2)
-- [2026-03-08_1](arxiv/2026-03-08_1)
-- [2026-03-08](arxiv/2026-03-08)

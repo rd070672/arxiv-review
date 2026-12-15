@@ -13,7 +13,7 @@ defineEmits<{
     type="button"
     class="VPNavBarHamburger"
     :class="{ active }"
-    aria-label="mobile navigation"
+    aria-label="メニュー"
     :aria-expanded="active"
     aria-controls="VPNavScreen"
     @click="$emit('click')"
@@ -69,8 +69,7 @@ defineEmits<{
   position: absolute;
   width: 16px;
   height: 2px;
-  /* background-color: var(--vp-c-text-1); */
-  background-color: #f0f0ec;
+  background-color: var(--vp-c-text-1);
   transition: top .25s, background-color .5s, transform .25s;
 }
 
