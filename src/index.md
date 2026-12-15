@@ -1,11 +1,19 @@
 ---
 layout: home
-title: 物性・材料科学の論文レビュー
+title: arXiv review
+titleTemplate: false
 description: arXivの凝縮系物理を中心に、研究の問い、実験や計算の結果、残された課題を日本語で紹介します。
 
 hero:
   text: "arXiv review"
-  tagline: "arXivに投稿された物性物理・材料科学の論文を取り上げ、研究の新しさと結論を支える根拠を日本語で解説します。"
+  tagline: "arXivに投稿された物性物理・材料科学の論文を取り上げ、どのような方法で何を明らかにしたのかを日本語で解説します。"
+  actions:
+    - theme: brand
+      text: About
+      link: /about
+    - theme: alt
+      text: GitHub
+      link: https://github.com/rd070672/arxiv-review
 
 features:
   - title: 物性物理

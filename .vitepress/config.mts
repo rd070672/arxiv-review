@@ -47,7 +47,7 @@ export default defineConfig({
       })(window,document,'script','dataLayer','GTM-M9BP5Z66');`
     ],
 
-    ["link", { rel: "icon", href: "https://rd070672.github.io/arxiv-review/images/favicon.png" }],
+    ["link", { rel: "icon", type: "image/png", href: "/arxiv-review/images/favicon.png?v=dd02fbbb" }],
     ['link', { 
       rel: 'stylesheet', 
       href: 'https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css'

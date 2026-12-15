@@ -19,6 +19,20 @@ import { VPHomeHero, VPHomeFeatures } from 'vitepress/theme'
   background: url('../images/back.jpg') left 80% / cover;
   padding-bottom: 48px;
 }
+.home-hero-background :deep(.VPHomeHero) {
+  --vp-button-brand-bg: #5065db;
+  --vp-button-brand-hover-bg: #4054c5;
+  --vp-button-brand-active-bg: #3346b1;
+  --vp-button-alt-bg: #32353e;
+  --vp-button-alt-hover-bg: #444852;
+  --vp-button-alt-active-bg: #252830;
+  --vp-button-alt-text: white;
+  --vp-button-alt-hover-text: white;
+  --vp-button-alt-active-text: white;
+}
+.home-hero-background :deep(.heading .text) {
+  margin-top: 1lh;
+}
 .home-hero-background :deep(.heading),
 .home-hero-background :deep(.tagline) {
   color: white;
