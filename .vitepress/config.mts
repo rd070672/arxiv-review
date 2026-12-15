@@ -90,6 +90,9 @@ export default defineConfig({
     sidebar: [
 
       { text: 'December, 2026', collapsed: false, items: [
+        { text: '2026-12-16', collapsed: false, items: [
+          { text: "平坦バンド超伝導体のギャップ内光吸収を生む位相振動", link: '/topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption' },
+        ]},
         { text: '2026-12-15', collapsed: false, items: [
           { text: "金電極上の分子膜で励起子はどう消えるか―励起子同士の消滅と界面への拡散", link: '/topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces' },
         ]},

@@ -28,6 +28,9 @@ features:
 
 ## トピック記事
 
+### 2026年12月16日更新
+- [平坦バンド超伝導体のギャップ内光吸収を生む位相振動](topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption)
+
 ### 2026年12月15日更新
 - [金電極上の分子膜で励起子はどう消えるか―励起子同士の消滅と界面への拡散](topic/2612/2026-12-15_exciton-decay-at-organic-metal-interfaces)
 
