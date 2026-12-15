@@ -91,6 +91,7 @@ export default defineConfig({
 
       { text: 'December, 2026', collapsed: false, items: [
         { text: '2026-12-16', collapsed: false, items: [
+          { text: "交替磁性の多極子は引力模型でどのような電荷秩序と対秩序になるか", link: '/topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing' },
           { text: "結晶生成モデルは未知の原子配列をどれだけ見つけられるか", link: '/topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery' },
           { text: "平坦バンド超伝導体のギャップ内光吸収を生む位相振動", link: '/topic/2612/2026-12-16_flat-band-superconductors-subgap-phase-absorption' },
         ]},
