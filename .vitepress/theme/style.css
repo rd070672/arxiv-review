@@ -44,10 +44,10 @@
   --vp-c-default-3: var(--vp-c-gray-3);
   --vp-c-default-soft: var(--vp-c-gray-soft);
 
-  --vp-c-brand-1: #116966;
-  --vp-c-brand-2: #11766f;
-  --vp-c-brand-3: #0b625e;
-  --vp-c-brand-soft: rgba(17, 118, 111, .12);
+  --vp-c-brand-1: #29466b;
+  --vp-c-brand-2: #385d86;
+  --vp-c-brand-3: #203959;
+  --vp-c-brand-soft: rgba(41, 70, 107, .09);
 
   --vp-c-tip-1: var(--vp-c-brand-1);
   --vp-c-tip-2: var(--vp-c-brand-2);
@@ -103,6 +103,7 @@
 .dark {
   --vp-c-brand-1: #7cd7cb;
   --vp-c-brand-2: #53bcae;
+  --vp-c-brand-3: #0b625e;
   --vp-c-brand-soft: rgba(83, 188, 174, .16);
 }
 
