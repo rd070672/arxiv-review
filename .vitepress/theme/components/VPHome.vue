@@ -1,32 +1,11 @@
 <script setup lang="ts">
-import { useData, withBase } from 'vitepress'
 import { VPHomeHero } from 'vitepress/theme'
-
-const { frontmatter } = useData()
 </script>
 
 <template>
   <main class="VPHome">
     <div class="home-hero-background">
       <VPHomeHero />
-      <nav class="field-grid" aria-label="分野別記事">
-        <a
-          v-for="field in frontmatter.homeFields"
-          :key="field.id"
-          class="field-card"
-          :href="withBase('/fields/' + field.id)"
-          :aria-label="field.name + 'の記事を見る'"
-        >
-          <h2>{{ field.name }}</h2>
-          <p>{{ field.description }}</p>
-          <span class="field-action">
-            記事を見る
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
-              <path d="M3 12h17m-6-6 6 6-6 6" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
-            </svg>
-          </span>
-        </a>
-      </nav>
     </div>
     <div class="home-articles vp-doc">
       <Content />
@@ -36,21 +15,17 @@ const { frontmatter } = useData()
 
 <style scoped>
 .home-hero-background {
-  position: relative;
-  isolation: isolate;
-  background-color: #101010;
-  padding-bottom: 40px;
-}
-.home-hero-background::before {
-  content: '';
-  position: absolute;
-  inset: 0 0 auto;
-  z-index: -1;
-  height: min(100%, clamp(570px, 47vw, 740px));
+  min-height: clamp(740px, 100svh, 848px);
   background:
     linear-gradient(180deg, rgb(0 0 0 / 24%), transparent 35%, transparent 55%, #101010),
     linear-gradient(90deg, rgb(0 0 0 / 50%), transparent 65%),
-    url('../images/back.jpg') center 80% / cover;
+    #101010 url('../images/back.jpg') 60% 80% / cover;
+}
+@media (max-width: 959px) {
+  .home-hero-background {
+    min-height: clamp(520px, 72svh, 740px);
+    background-position: center, center, 66% center;
+  }
 }
 .home-hero-background :deep(.VPHomeHero) {
   --vp-button-brand-bg: var(--vp-c-brand-1);
@@ -73,69 +48,11 @@ const { frontmatter } = useData()
   color: white;
   text-shadow: 0 1px 6px rgb(0 0 0 / 45%);
 }
-.field-grid {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 14px;
-  margin: 0 auto;
-  width: min(1152px, 100% - 48px);
-}
-.field-card {
-  display: flex;
-  flex-direction: column;
-  gap: 10px;
-  padding: 20px 22px;
-  border: 1px solid rgb(255 255 255 / 12%);
-  border-radius: 13px;
-  background: #1b1b1b;
-  transition: border-color .18s, transform .18s, background-color .18s;
-}
-.field-card h2 {
-  color: #f8f8f8;
-  font-size: 17px;
-  line-height: 1.5;
-  font-weight: 650;
-}
-.field-card p {
-  color: #cacaca;
-  font-size: 14px;
-  line-height: 1.75;
-  line-break: strict;
-  text-wrap: pretty;
-}
-.field-action {
-  display: inline-flex;
-  align-items: center;
-  align-self: flex-start;
-  gap: 7px;
-  margin-top: auto;
-  padding-top: 4px;
-  font-size: 14px;
-  font-weight: 600;
-  color: #eaeaea;
-}
-.field-card:is(:hover, :focus-visible) {
-  background: #252525;
-  border-color: var(--vp-c-brand-1);
-}
-.field-card:focus-visible {
-  outline: 2px solid #eaeaea;
-  outline-offset: 3px;
-}
-@media (prefers-reduced-motion: no-preference) {
-  .field-card:is(:hover, :focus-visible) { transform: translateY(-3px); }
-}
-@media (min-width: 640px) {
-  .field-grid { width: min(1152px, 100% - 96px); grid-template-columns: repeat(2, minmax(0, 1fr)); }
-}
-@media (min-width: 960px) {
-  .field-grid { width: min(1152px, 100% - 128px); grid-template-columns: repeat(4, minmax(0, 1fr)); }
-}
 @media (max-width: 479px) {
   .home-hero-background :deep(.tagline) { font-size: min(18px, 5.1vw); }
   .home-hero-background :deep(.actions) {
     display: grid;
-    grid-template-columns: 1fr 1.24fr .68fr 1.08fr;
+    grid-template-columns: 1fr .68fr 1.08fr;
     gap: 6px;
     margin: 0;
   }
@@ -223,6 +140,11 @@ const { frontmatter } = useData()
 }
 .home-articles :deep(.recent-articles > summary:hover) {
   color: var(--vp-c-brand-1);
+}
+.home-articles :deep(.recent-articles .field-badge) {
+  color: var(--vp-c-text-1);
+  background: var(--vp-c-default-soft);
+  border-color: var(--vp-c-divider);
 }
 .home-articles :deep(.more-articles) {
   clear: both;

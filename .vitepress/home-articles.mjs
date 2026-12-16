@@ -46,7 +46,7 @@ export function groupHomeArticles(source) {
   if (more.length) {
     sections.push(
       '\n<details class="more-articles">',
-      `<summary><span>さらに${more.length}件を見る</span><span>折りたたむ</span></summary>\n`,
+      '<summary><span>さらに見る</span><span>折りたたむ</span></summary>\n',
       renderLinks(more),
       '\n</details>\n'
     )

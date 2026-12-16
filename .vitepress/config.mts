@@ -41,16 +41,6 @@ export default defineConfig({
     }
   },
 
-  transformPageData(page) {
-    if (page.relativePath !== 'index.md') return
-    const descriptions = page.frontmatter.fieldDescriptions
-    page.frontmatter.homeFields = fields.map(({ id, name }) => {
-      if (!descriptions?.[id]) throw new Error('ホームの分野説明がありません ' + name)
-      return { id, name, description: descriptions[id] }
-    })
-    delete page.frontmatter.fieldDescriptions
-  },
-
   transformHead({ pageData }) {
     if (pageData.isNotFound || pageData.relativePath === '404.md') return []
     const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
@@ -108,7 +98,6 @@ export default defineConfig({
     nav: [
       { text: 'ホーム', link: '/' },
       { text: '最近の記事', link: '/#recent' },
-      { text: '過去の記事', link: '/#articles' },
       {
         text: '分野別記事',
         activeMatch: '^/fields/',
