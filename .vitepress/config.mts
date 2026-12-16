@@ -110,6 +110,7 @@ export default defineConfig({
 
       { text: 'December, 2026', collapsed: false, items: [
         { text: '2026-12-16', collapsed: false, items: [
+          { text: "五角形を積む順序が光電流を変える　極性を持たないリン化ホウ素の結晶対称性", link: '/topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics' },
           { text: "培地に酢酸がたまらなくても、細胞は酢酸を放出しているのか", link: '/topic/2612/2026-12-16_hidden-acetate-overflow-in-cell-populations' },
           { text: "交替磁性の多極子は引力模型でどのような電荷秩序と対秩序になるか", link: '/topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing' },
           { text: "結晶生成モデルは未知の原子配列をどれだけ見つけられるか", link: '/topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery' },
