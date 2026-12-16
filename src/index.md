@@ -17,6 +17,15 @@ hero:
     - theme: alt
       text: GitHub
       link: https://github.com/rd070672/bussei.jp
+    - theme: alt
+      text: 最近記事
+      link: /#recent
+    - theme: alt
+      text: お気に入り
+      link: /favorites
+    - theme: alt
+      text: 人気記事
+      link: /ranking
 ---
 
 ## トピック記事

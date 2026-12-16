@@ -265,3 +265,14 @@
 .vp-doc .book-ad-link:is(:hover, :focus-visible) .book-ad-action {
   text-decoration-thickness: 2px;
 }
+
+/* 記事でもサイドバーを除く本文領域の中央にフッターを表示する。 */
+.Layout .VPFooter.has-sidebar {
+  display: block;
+}
+
+@media (min-width: 960px) {
+  .Layout .VPFooter.has-sidebar {
+    margin-left: var(--vp-sidebar-width);
+  }
+}
