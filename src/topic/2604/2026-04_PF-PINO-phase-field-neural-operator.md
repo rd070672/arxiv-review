@@ -289,3 +289,19 @@ PF-PINOが実証したことで、現在かなり確からしくなっている�
 6. **[arXiv:2602.19915]** Michael Trimboli et al., "Fully Convolutional Spatiotemporal Learning for Microstructure Evolution Prediction" (2026). — 物理制約を用いない完全データ駆動の畳み込みアーキテクチャで粒成長・スピノーダル分解を予測し、純粋データ駆動アプローチの性能と限界を示した対照論文。 https://arxiv.org/abs/2602.19915
 
 7. **[arXiv:2403.14795]** Shashank Kushwaha et al., "Advanced Deep Operator Networks to Predict Multiphysics Solution Fields in Materials Processing and Additive Manufacturing" (2024). — DeepONetを連続鋳造・積層造形の熱・力学場予測に適用し、材料プロセスへのニューラル演算子応用の広がりを示した波及論文。 https://arxiv.org/abs/2403.14795
+
+<!-- 書影は版元ドットコムで「書影利用可」と明記。https://www.hanmoto.com/bd/isbn/9784842506067 -->
+<aside class="book-ad" aria-label="広告・関連書籍">
+  <p class="book-ad-label"><strong>広告</strong>関連書籍</p>
+  <a class="book-ad-link" href="https://www.amazon.co.jp/dp/4842506067/ref=nosim?tag=bussei-22" rel="sponsored">
+    <img src="/images/book-9784842506067.jpg" width="600" height="850" loading="lazy" alt="">
+    <span class="book-ad-info">
+      <strong>フェーズフィールド法</strong>
+      <span>数値シミュレーションによる材料組織設計</span>
+      <span>高木知弘・山中晃徳 著　養賢堂（2025年）</span>
+      <span class="book-ad-action">Amazon.co.jpで書籍を見る <span aria-hidden="true">→</span></span>
+    </span>
+  </a>
+  <p>図2の樹枝状結晶は、どのような方程式から生まれるのでしょうか。本書の第4・5章では純物質と二元合金の凝固を、第9章では図3に関連する結晶粒の成長を扱います。</p>
+  <p class="book-ad-disclosure">Amazonのアソシエイトとして、Bussei Reviewは適格販売により収入を得ています。</p>
+</aside>

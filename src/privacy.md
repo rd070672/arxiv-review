@@ -24,6 +24,14 @@ Bussei.jp（Bussei Review）では、記事の配信、サイトの改善、広�
 - 第三者によるパーソナライズド広告は、設定を提供する各事業者のサイトや、[参加事業者の広告設定ページ](https://optout.aboutads.info/)で無効にできます。
 - ブラウザーの設定から、保存された Cookie を削除したり、新たな保存を制限したりできます。
 
+## Amazonアソシエイトについて
+
+Amazonのアソシエイトとして、Bussei Reviewは適格販売により収入を得ています。
+
+「広告」と表示した関連書籍の紹介欄では、Amazon.co.jpへのアフィリエイトリンクを使用しています。読者がリンクを経由して対象商品を購入すると、当サイトに紹介料が支払われることがあります。
+
+書影は当サイトから配信します。書影や書名などのリンクを開くと、当サイトを識別するトラッキングIDや接続元のIPアドレスなどがAmazonに送信されます。Amazonは紹介料の算定などのため、Cookieなどを利用してクリックや購入に関する情報を取得することがあります。詳しくは[Amazon.co.jpのプライバシー規約](https://www.amazon.co.jp/gp/help/customer/display.html?nodeId=GX7NJQ4ZB8MHFRNJ)をご覧ください。Cookieの保存はブラウザーの設定で制限できます。
+
 ## サイトの配信とアクセス解析
 
 当サイトの配信には GitHub Pages を利用しています。GitHub はセキュリティのために閲覧者の IP アドレスを記録します。詳しくは [GitHub のプライバシーに関する声明](https://docs.github.com/ja/site-policy/privacy-policies/github-general-privacy-statement)をご覧ください。

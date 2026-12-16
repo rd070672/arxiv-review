@@ -209,3 +209,57 @@
   .VPNavBar .VPNavBarSearch .DocSearch-Button { width: 36px; padding: 0; justify-content: center; }
   .VPNavBar .VPNavBarSearch :is(.DocSearch-Button-Placeholder,.DocSearch-Button-Keys) { display: none; }
 }
+
+.vp-doc .book-ad {
+  margin-top: 40px;
+  padding: clamp(16px, 3vw, 24px);
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 12px;
+  background: var(--vp-c-bg-soft);
+}
+.vp-doc .book-ad p { margin: 16px 0 0; line-height: 1.75; }
+.vp-doc .book-ad .book-ad-label {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0 0 16px;
+  font-weight: 600;
+}
+.book-ad-label strong {
+  padding: 0 8px;
+  border: 1px solid currentColor;
+  border-radius: 4px;
+  font-size: .875rem;
+}
+.vp-doc .book-ad-link {
+  display: grid;
+  grid-template-columns: clamp(72px, 17vw, 104px) minmax(0, 1fr);
+  gap: clamp(12px, 3vw, 22px);
+  align-items: center;
+  color: var(--vp-c-text-1);
+  text-decoration: none;
+}
+.vp-doc .book-ad-link img { width: 100%; height: auto; margin: 0; }
+.book-ad-info {
+  display: grid;
+  gap: 4px;
+  text-wrap: balance;
+  font-size: .9rem;
+  line-height: 1.6;
+}
+.book-ad-info strong { font-size: 1.15rem; }
+.book-ad-action {
+  margin-top: 6px;
+  font-weight: 600;
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.vp-doc .book-ad-link:is(:hover, :focus-visible) .book-ad-action {
+  text-decoration-thickness: 2px;
+}
+.vp-doc .book-ad-disclosure {
+  padding-top: 12px;
+  border-top: 1px solid var(--vp-c-divider);
+  font-size: .875rem;
+}
