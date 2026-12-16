@@ -90,10 +90,11 @@ import { VPHomeHero } from 'vitepress/theme'
 }
 .home-hero-background :deep(.action:nth-child(n+4)) {
   --vp-button-alt-bg: #102044;
-  --vp-button-alt-border: #51678f;
-  --vp-button-alt-hover-bg: #203e80;
-  --vp-button-alt-hover-border: #92b2fb;
-  --vp-button-alt-active-bg: #19399f;
+  --vp-button-alt-text: var(--bussei-sage);
+  --vp-button-alt-border: color-mix(in srgb, var(--bussei-sage) 60%, transparent);
+  --vp-button-alt-hover-bg: var(--bussei-sage-deep);
+  --vp-button-alt-hover-border: var(--bussei-sage);
+  --vp-button-alt-active-bg: var(--bussei-sage-deep);
 }
 @media (max-width: 479px) {
   .home-hero-background :deep(.tagline) { font-size: min(18px, 5.1vw); }
@@ -102,7 +103,7 @@ import { VPHomeHero } from 'vitepress/theme'
 :global(.VPNavBar.home.top:not(.screen-open) :is(.VPNavBarTitle, .VPNavBarMenuLink, .VPNavBarHamburger, .VPSocialLink, .VPFlyout > button)) {
   --vp-c-text-1: white;
   --vp-c-text-2: #eaeaea;
-  --vp-c-brand-1: white;
+  --vp-c-brand-1: var(--bussei-sage);
 }
 @media (max-width: 767px) {
   :global(.VPNavBar.home.top:not(.screen-open) .DocSearch-Button) {
