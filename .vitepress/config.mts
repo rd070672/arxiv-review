@@ -126,6 +126,7 @@ export default defineConfig({
 
       { text: 'December, 2026', collapsed: false, items: [
         { text: '2026-12-17', collapsed: false, items: [
+          { text: "炭素ナノチューブ569種で調べる巻き方と電気の流れ", link: '/topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport' },
           { text: "二次元p波磁性体のZak位相と同じ向きに進む逆スピン端状態", link: '/topic/2612/2026-12-17_zak-topology-in-p-wave-magnets' },
         ]},
         { text: '2026-12-16', collapsed: false, items: [
