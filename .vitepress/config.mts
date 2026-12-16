@@ -5,14 +5,16 @@ import { groupHomeArticles } from './home-articles.mjs'
 import { mathRendering } from './math-cache.mjs'
 
 const math = mathRendering()
+const siteOrigin = 'https://bussei.jp'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
 
-  base: '/arxiv-review/',
+  base: '/',
+  sitemap: { hostname: siteOrigin },
   srcDir: 'src',
   srcExclude: ['ARTICLE_GUIDE.md', 'index_old.md', '**/CLAUDE*.md', 'review/**', 'survey/**', 'summary/**'],
-  title: "arXiv review",
+  title: 'Bussei.jp',
   description: "物性・材料科学の論文レビュー",
     
   lang: 'ja-JP',
@@ -49,6 +51,16 @@ export default defineConfig({
     delete page.frontmatter.fieldDescriptions
   },
 
+  transformHead({ pageData }) {
+    if (pageData.isNotFound || pageData.relativePath === '404.md') return []
+    const path = pageData.relativePath.replace(/(^|\/)index\.md$/, '$1').replace(/\.md$/, '')
+    const url = new URL('/' + path, siteOrigin).href
+    return [
+      ['link', { rel: 'canonical', href: url }],
+      ['meta', { property: 'og:url', content: url }]
+    ]
+  },
+
   buildEnd: math.buildEnd,
 
   head: [
@@ -60,15 +72,15 @@ export default defineConfig({
       })(window,document,'script','dataLayer','GTM-M9BP5Z66');`
     ],
 
-    ["link", { rel: "icon", type: "image/png", href: "/arxiv-review/images/favicon.png?v=dd02fbbb" }],
+    ["link", { rel: "icon", type: "image/png", href: "/images/favicon.png?v=dd02fbbb" }],
     ['link', { 
       rel: 'stylesheet', 
       href: 'https://cdn.jsdelivr.net/npm/katex@0.16.9/dist/katex.min.css'
     }],
 
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:site_name', content: 'arXiv review' }],
-    ["meta", { property: "og:image", content: "https://rd070672.github.io/arxiv-review/images/back.jpg" }],
+    ['meta', { property: 'og:site_name', content: 'Bussei.jp' }],
+    ["meta", { property: "og:image", content: siteOrigin + '/images/back.jpg' }],
     ['meta', { property: 'og:locale', content: 'ja_JP' }],
   ],
 
@@ -429,11 +441,11 @@ export default defineConfig({
 
     socialLinks: [
       { icon: 'x', link: 'https://x.com/antimeron' },
-      { icon: 'github', link: 'https://github.com/rd070672/arxiv-review' }
+      { icon: 'github', link: 'https://github.com/rd070672/bussei.jp' }
     ],
 
     footer: {
-      copyright: '© 2026 - arXiv review. All rights reserved.',
+      copyright: '© 2026 - Bussei.jp. All rights reserved.',
     },
   },
 

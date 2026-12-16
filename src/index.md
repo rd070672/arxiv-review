@@ -1,11 +1,11 @@
 ---
 layout: home
-title: arXiv review
+title: Bussei.jp
 titleTemplate: false
 description: 物性物理・材料科学の最前線を、arXivの最新論文から読み解く。
 
 hero:
-  text: "arXiv review"
+  text: "Bussei.jp"
   tagline: "物性物理・材料科学の最前線を、\narXivの最新論文から読み解く。"
   actions:
     - theme: brand
@@ -19,7 +19,7 @@ hero:
       link: https://x.com/antimeron
     - theme: alt
       text: GitHub
-      link: https://github.com/rd070672/arxiv-review
+      link: https://github.com/rd070672/bussei.jp
 
 fieldDescriptions:
   magnetism: スピンの相互作用から、磁気秩序や磁壁の動き、スピントロニクスまでを扱います。
