@@ -71,7 +71,7 @@ function articleHeader(lines) {
 }
 
 export function labelArticle(source, slug) {
-  const row = 'ラベル：' + articleFields(slug, source)
+  const row = 'ラベル　' + articleFields(slug, source)
     .map(field => '[' + badge(field) + '](/fields/' + field.id + ')').join(' ')
   const body = source.split(/\r?\n/)
   const firstSection = body.findIndex(l => l.startsWith('## '))
