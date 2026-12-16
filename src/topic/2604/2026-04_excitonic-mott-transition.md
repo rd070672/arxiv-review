@@ -4,6 +4,8 @@
 - **トピック**: Excitonic Mott Transition without Population Inversion in 2D TMDs
 - **タグ**: Nonequilibrium and Dynamic Response / Excitons and Photoinduced Response; Low-Dimensional Materials / Pump-Probe Measurements; First-Principles Calculations
 - **注目論文**: Dogadov et al., "Excitonic Mott transition without population inversion," arXiv:2604.06897 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.06897](https://doi.org/10.48550/arXiv.2604.06897)
+- ライセンス（[arXiv:2604.06897v1](https://arxiv.org/abs/2604.06897v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - **参照関連論文数**: 6
 
 ---

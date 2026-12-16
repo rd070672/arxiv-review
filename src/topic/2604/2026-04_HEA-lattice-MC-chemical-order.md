@@ -4,6 +4,8 @@
 - **トピック**: 高エントロピー合金の化学短距離秩序とML加速格子モンテカルロ
 - **タグ**: Computation and Theory / Bulk Alloys; Phase Transitions / Monte Carlo; Machine Learning; Surrogate Modeling
 - **注目論文**: arXiv:2603.21207（Zhou et al., 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2603.21207](https://doi.org/10.48550/arXiv.2603.21207)
+- ライセンス（[arXiv:2603.21207v1](https://arxiv.org/abs/2603.21207v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6
 
 ---
@@ -51,6 +53,10 @@ ML加速格子MCはバルクBCC/FCC合金に適用されることが多いが、
 ---
 
 ## 3. 注目論文の核心：何が前進し、何がまだ仮説か
+
+![合金の化学的な複雑さと、機械学習・モンテカルロ計算で調べる構造のスケール。](figures/2603.21207/source-1-fig1.png)
+
+原論文の図1　合金の化学的な複雑さと、機械学習・モンテカルロ計算で調べる構造のスケール。　Zhou, Fanli、Chen, Hao、Xu, Pengxiang ほか、[arXiv:2603.21207v1](https://arxiv.org/abs/2603.21207v1)、[Fig. 1（PDF 3ページ）](https://arxiv.org/pdf/2603.21207v1#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
 
 ### SMC-X法という新しいプラットフォームの上で
 

@@ -40,7 +40,7 @@ export function groupHomeArticles(source) {
   }
   const sections = [
     '<details id="recent" class="recent-articles" open>',
-    '<summary>最近の記事</summary>\n',
+    '<summary>最新記事</summary>\n',
     renderLinks(entries.slice(0, INITIAL_COUNT))
   ]
   if (more.length) {

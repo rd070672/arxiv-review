@@ -4,6 +4,8 @@
 - トピック：量子欠陥スピンの緩和時間（T1・T2）を機械学習分子動力学とゼロ磁場分裂ニューラルネットワークで予測する新手法
 - タグ：Computation and Theory, Measurement and Spectroscopy, Defects and Impurities, Spin-Orbit Interaction, Machine Learning, Molecular Dynamics
 - 注目論文：[Spin Dynamics from Atomistic Quantum Simulations (2605.04294)](https://arxiv.org/abs/2605.04294)
+- DOI（arXiv版）　[10.48550/arXiv.2605.04294](https://doi.org/10.48550/arXiv.2605.04294)
+- ライセンス（[arXiv:2605.04294v2](https://arxiv.org/abs/2605.04294v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

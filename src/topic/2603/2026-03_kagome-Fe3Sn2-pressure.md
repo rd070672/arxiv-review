@@ -7,6 +7,9 @@
   - sub-area: Topological Properties / High-Magnetic-Field Properties
   - method-tag: Synchrotron Measurements / First-Principles Calculations
 - **注目論文**: S. Chattopadhyay et al., "Structural and magnetic phases of topological kagome metal Fe₃Sn₂ under pressure," arXiv:2603.25271 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.25271](https://doi.org/10.48550/arXiv.2603.25271)
+- DOI（掲載誌）　[10.1103/sm7s-t8z4](https://doi.org/10.1103/sm7s-t8z4)
+- ライセンス（[arXiv:2603.25271v1](https://arxiv.org/abs/2603.25271v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6 本
 
 ---

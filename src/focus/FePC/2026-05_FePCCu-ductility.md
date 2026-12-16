@@ -3,7 +3,9 @@
 - 執筆日：2026-05-16
 - トピック：Fe-P-C-Cu系アモルファス・ナノ結晶合金の機械的特性（延性・脆性制御）
 - タグ：金属ガラス、アモルファス合金、ナノ結晶合金、延性、脆性、シェアバンド、FePC、Cu添加、結晶化制御、ボロンフリー
-- 注目論文：Xiangxiang Jiang et al., "The impact of Cu content on crystallization kinetics and soft magnetic properties for ductility FePCCu amorphous alloy", *Progress in Natural Science: Materials International* **35** (2025) 560–567. DOI: 10.1016/j.pnsc.2025.03.005
+- 注目論文：Xiangxiang Jiang et al., "The impact of Cu content on crystallization kinetics and soft magnetic properties for ductility FePCCu amorphous alloy", *Progress in Natural Science: Materials International* **35** (2025) 560–567.
+- DOI（掲載誌）　[10.1016/j.pnsc.2025.03.005](https://doi.org/10.1016/j.pnsc.2025.03.005)
+- ライセンス（掲載誌版）　© 2025 Chinese Materials Research Society. All rights reserved.（図は独自作成）
 - 関連論文数：10
 - 対象分野：金属ガラス・アモルファス合金、ナノ結晶材料、機械的特性、軟磁気材料
 
@@ -48,6 +50,10 @@ Fe系アモルファスリボンは製造直後には柔軟に曲げることが
 ---
 
 ## 3. 注目論文の核心
+
+![Cu添加に伴う結晶化の進み方の違いが、微細組織と曲げ変形にどう結び付くかを調べる。](figures/2026-05_FePCCu-ductility/review-2026-05_FePCCu-ductility.svg)
+
+Cu添加に伴う結晶化の進み方の違いが、微細組織と曲げ変形にどう結び付くかを調べる。（[主論文](https://doi.org/10.1016/j.pnsc.2025.03.005)に基づく解説用の模式図）
 
 ### 研究目的と対象系
 

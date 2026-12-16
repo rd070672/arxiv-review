@@ -4,6 +4,8 @@
 - **トピック**: シリカガラスにおける中距離秩序（MRO）と機械学習原子間ポテンシャル（MLIP）の限界、短距離・中距離構造秩序の物理
 - **タグ**: Computation and Theory, Structure and Microstructure, Bulk Alloys, Molecular Dynamics, Machine Learning, Neutron Scattering, Synchrotron Measurements
 - **注目論文**: Balantrapu et al., "Neutron and X-ray Diffraction Reveal the Limits of Long-Range Machine Learning Potentials for Medium-Range Order in Silica Glass," arXiv:2604.21222 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.21222](https://doi.org/10.48550/arXiv.2604.21222)
+- ライセンス（[arXiv:2604.21222v1](https://arxiv.org/abs/2604.21222v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - **参照論文数**: 6
 
 ---
@@ -39,6 +41,10 @@ MLIPの訓練データが液体状態や液体-ガラス転移を十分にカバ
 ---
 
 ## 3. 注目論文の核心
+
+![結合長や結合角の再現に加え、より広い範囲の構造相関を回折実験と照合する。](figures/2604.21222/review-2026-04_SRO-MRO-MLIP-glass.svg)
+
+結合長や結合角の再現に加え、より広い範囲の構造相関を回折実験と照合する。（[主論文](https://arxiv.org/abs/2604.21222v1)に基づく解説用の模式図）
 
 ### 2604.21222｜Balantrapu, Thakur, Benmore, Sivaraman (2026)
 

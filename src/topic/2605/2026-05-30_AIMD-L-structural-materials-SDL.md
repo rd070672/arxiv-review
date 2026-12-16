@@ -7,6 +7,8 @@
   - sub-area: Structural Materials; Shock Physics; High-Throughput Characterization; Autonomous Laboratory
   - method-tag: X-ray Diffraction; Laser Shock; Nanoindentation
 - **anchor 論文**: [AIMD-L: An automated laboratory for high-throughput characterization of structural materials for extreme environments (arXiv:2603.06835)](https://arxiv.org/abs/2603.06835) — Hufnagel et al., Johns Hopkins University, submitted to Matter (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.06835](https://doi.org/10.48550/arXiv.2603.06835)
+- ライセンス（[arXiv:2603.06835v1](https://arxiv.org/abs/2603.06835v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 機能材料向け自律実験室が急発展する中、構造材料・極限環境特性の自律高スループット実験は何を克服すべきか。AIMD-L はその答えをどこまで示し、どこに次の課題を残しているか。
 

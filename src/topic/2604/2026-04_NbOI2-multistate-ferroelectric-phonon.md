@@ -4,6 +4,8 @@
 - トピック：コヒーレントフォノン励起による2次元強誘電体 NbOI₂ の多強誘電相制御
 - タグ：Devices and Functional Materials / Low-Dimensional Materials, Phase Transitions / First-Principles Calculations
 - 注目論文：Chuanlin Liu et al., "Reversable phase transitions in ferroic two-dimensional Nb₂O₂I₄ through optically excited coherent phonons", arXiv:2604.14894 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.14894](https://doi.org/10.48550/arXiv.2604.14894)
+- ライセンス（[arXiv:2604.14894v1](https://arxiv.org/abs/2604.14894v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - 参照論文数：7
 
 ---

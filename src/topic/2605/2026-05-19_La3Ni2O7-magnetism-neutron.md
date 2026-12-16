@@ -4,6 +4,9 @@
 - トピック：高圧超伝導体 La₃Ni₂O₇ の常圧磁性、スピン密度波の起源、ビルトバーガー磁気励起から探るペアリング機構
 - タグ：Superconductivity and Strongly Correlated Systems / Spin Liquids and Quantum Many-Body Systems; Charge, Orbital, and Spin Order / Neutron Scattering
 - 注目論文：[Nature of magnetism in bilayer nickelate La₃Ni₂O₇ single crystals (arXiv:2605.03448)](https://arxiv.org/abs/2605.03448)
+- DOI（arXiv版）　[10.48550/arXiv.2605.03448](https://doi.org/10.48550/arXiv.2605.03448)
+- DOI（掲載誌）　[10.1038/s41563-026-02768-3](https://doi.org/10.1038/s41563-026-02768-3)
+- ライセンス（[arXiv:2605.03448v2](https://arxiv.org/abs/2605.03448v2)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - 参照論文数：8本
 
 ---
@@ -41,6 +44,10 @@ DFT 計算では La₃Ni₂O₇ のフェルミ面に α、β、γ の三つの�
 ---
 
 ## 3. 注目論文の概説
+
+![二層をまたぐ相関と面内で向きが変わる周期を分けて読み取る。配置は概念を示す。](figures/2605.03448/review-2026-05-19_La3Ni2O7-magnetism-neutron.svg)
+
+二層をまたぐ相関と面内で向きが変わる周期を分けて読み取る。配置は概念を示す。（[主論文](https://arxiv.org/abs/2605.03448v2)に基づく解説用の模式図）
 
 ### 研究目的・対象材料
 

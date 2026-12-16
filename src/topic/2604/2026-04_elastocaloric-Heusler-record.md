@@ -4,6 +4,8 @@
 - **トピック**: 弾性熱量材料・固体冷却・形状記憶合金マルテンサイト変態
 - **タグ**: Devices and Functional Materials / Phase Transitions; Coupled-Field Response / Transport Measurements; Extreme Condition Measurements
 - **注目論文**: Cai et al., "Huge Stress-induced Adiabatic Temperature Change in a High-Toughness All-d-metal Heusler Alloy," arXiv:2503.01186 (2025)
+- DOI（arXiv版）　[10.48550/arXiv.2503.01186](https://doi.org/10.48550/arXiv.2503.01186)
+- ライセンス（[arXiv:2503.01186v1](https://arxiv.org/abs/2503.01186v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 7
 
 ---

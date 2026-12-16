@@ -4,6 +4,9 @@
 - **トピック**: 量子モンテカルロ法による対称性分解エンタングルメントエントロピーの計算と量子臨界現象への応用
 - **タグ**: Superconductivity and Strongly Correlated Systems / Spin Liquids and Quantum Many-Body Systems; Phase Transitions / Monte Carlo
 - **注目論文**: arXiv:2604.02307「Detecting Symmetry-Resolved Entanglement: A Quantum Monte Carlo Approach」(Kuangjie Chen, Weizhen Jia, Xiaopeng Li, René Meyer, Jiarui Zhao, 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.02307](https://doi.org/10.48550/arXiv.2604.02307)
+- DOI（掲載誌）　[10.21468/SciPostPhys.21.4.099](https://doi.org/10.21468/SciPostPhys.21.4.099)
+- ライセンス（[arXiv:2604.02307v2](https://arxiv.org/abs/2604.02307v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 8本
 
 ---

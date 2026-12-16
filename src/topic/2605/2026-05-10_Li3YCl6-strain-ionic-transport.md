@@ -4,6 +4,9 @@
 - トピック：全固体電池の固体電解質に不可避なひずみ場が、ハライド系超イオン伝導体のLi⁺拡散機構をどのように変調するかを、ACE機械学習ポテンシャルを用いた大規模分子動力学シミュレーションで明らかにした研究
 - タグ：Devices and Functional Materials, Energy-Efficient Functionality, Defects and Impurities, Machine Learning, Molecular Dynamics
 - 注目論文：[Strain-Dependent Ionic Transport in Li₃YCl₆ Solid Electrolytes](https://arxiv.org/abs/2605.05603)（Huang, Dai, Pan, Wen, 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2605.05603](https://doi.org/10.48550/arXiv.2605.05603)
+- DOI（掲載誌）　[10.1103/zdtx-fvdl](https://doi.org/10.1103/zdtx-fvdl)
+- ライセンス（[arXiv:2605.05603v2](https://arxiv.org/abs/2605.05603v2)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - 参照論文数：7本
 
 ---

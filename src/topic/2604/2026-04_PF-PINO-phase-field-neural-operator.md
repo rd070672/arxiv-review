@@ -4,6 +4,8 @@
 - **トピック**: PF-PINO-phase-field-neural-operator
 - **タグ**: Computation and Theory / Phase Transitions; Nonequilibrium Phase Transitions / PINNs; Machine Learning
 - **注目論文**: Nanxi Chen, Airong Chen, Rujin Ma, "Physics-informed neural operator for predictive parametric phase-field modelling," arXiv:2603.09693 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.09693](https://doi.org/10.48550/arXiv.2603.09693)
+- ライセンス（[arXiv:2603.09693v2](https://arxiv.org/abs/2603.09693v2)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - **参照関連論文数**: 6本
 
 ---

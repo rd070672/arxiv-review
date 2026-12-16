@@ -4,6 +4,8 @@
 - **トピック**: 非晶質材料の局所構造解析における逆問題と生成AIの応用
 - **タグ**: Measurement and Spectroscopy / Nanostructures; Defects and Impurities / Machine Learning; Synchrotron Measurements
 - **注目論文**: Guo & Schwalbe-Koda, "Generative Inversion of Spectroscopic Data for Amorphous Structure Elucidation," arXiv:2603.23210 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.23210](https://doi.org/10.48550/arXiv.2603.23210)
+- ライセンス（[arXiv:2603.23210v1](https://arxiv.org/abs/2603.23210v1)）　[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - **参照関連論文数**: 7本
 
 ---

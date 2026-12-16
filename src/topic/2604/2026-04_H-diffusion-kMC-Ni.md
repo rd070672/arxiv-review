@@ -4,6 +4,8 @@
 - **トピック**: 金属中の水素拡散と動的モンテカルロ法——第一原理計算・kMC・有限要素法による多スケール輸送モデリング
 - **タグ**: Computation and Theory / Defects and Impurities; Bulk Alloys / First-Principles Calculations; Monte Carlo; Finite Element Method
 - **注目論文**: Jain et al., "First-principles study of hydrogen diffusion in polycrystalline Nickel," arXiv:2601.05917 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2601.05917](https://doi.org/10.48550/arXiv.2601.05917)
+- ライセンス（[arXiv:2601.05917v1](https://arxiv.org/abs/2601.05917v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 6
 
 ---

@@ -14,7 +14,7 @@ export default defineConfig({
   sitemap: { hostname: siteOrigin },
   srcDir: 'src',
   srcExclude: ['ARTICLE_GUIDE.md', 'index_old.md', '**/CLAUDE*.md', 'review/**', 'survey/**', 'summary/**'],
-  title: 'Bussei.jp',
+  title: 'Bussei Review',
   description: "物性・材料科学の論文レビュー",
     
   lang: 'ja-JP',
@@ -76,6 +76,7 @@ export default defineConfig({
 
   // https://vitepress.dev/reference/default-theme-config
   themeConfig: {
+    siteTitle: 'Bussei',
     search: {
       provider: 'local',
       options: {
@@ -97,14 +98,20 @@ export default defineConfig({
     darkModeSwitchLabel: '表示モード',
     nav: [
       { text: 'ホーム', link: '/' },
-      { text: '最近の記事', link: '/#recent' },
+      { text: '最新記事', link: '/#recent' },
       {
         text: '分野別記事',
         activeMatch: '^/fields/',
         items: fields.map(({ id, name }) => ({ text: name, link: '/fields/' + id }))
       },
-      { text: 'このサイトについて', link: '/about' },
-      { text: '更新履歴', link: '/changelog' },
+      { text: 'bussei.wiki', link: 'https://bussei.wiki/' },
+      {
+        text: 'その他',
+        items: [
+          { text: 'このサイトについて', link: '/about' },
+          { text: '更新履歴', link: '/changelog' }
+        ]
+      },
     ],
 
     sidebar: [

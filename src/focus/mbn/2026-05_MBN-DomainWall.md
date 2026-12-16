@@ -3,7 +3,9 @@
 - 執筆日：2026-05-04
 - トピック：磁気バルクハウゼンノイズを用いた磁壁ピンニング・脱ピンニング緩和過程の定量的解明
 - タグ：MBN、磁壁ダイナミクス、過剰渦電流損失、アモルファス合金、ナノ結晶合金、NANOMET、ソフト磁性材料、鉄損、パワーエレクトロニクス
-- 注目論文：T. Yamazaki, S. Tamaru, and M. Kotsugi, "Analysis of Magnetic Barkhausen Noise to Reveal Domain Wall Dynamics in Amorphous/Nanocrystalline Ribbons," *IEEE Access*, vol. 13, pp. 140079–140086, Aug. 2025. DOI: 10.1109/ACCESS.2025.3596507
+- 注目論文：T. Yamazaki, S. Tamaru, and M. Kotsugi, "Analysis of Magnetic Barkhausen Noise to Reveal Domain Wall Dynamics in Amorphous/Nanocrystalline Ribbons," *IEEE Access*, vol. 13, pp. 140079–140086, Aug. 2025.
+- DOI（掲載誌）　[10.1109/ACCESS.2025.3596507](https://doi.org/10.1109/ACCESS.2025.3596507)
+- ライセンス（掲載誌版）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 関連論文数：7
 - 対象分野：軟磁性材料物理、磁壁ダイナミクス、パワーエレクトロニクス用材料設計
 

@@ -4,6 +4,8 @@
 - 要旨：二次元ハニカム格子強磁性体 CrI₃ において、非弾性中性子散乱を用いてDiracマグノンの「巻き数フィーチャー（winding feature）」を初めて直接観測し、さらに磁気励起の温度変化がマグノン－マグノン相互作用に起因するT²則に従うことを実証した注目論文を軸に、トポロジカルマグノンの理論的基盤から近年の実験・理論進展までを総括的にレビューする。
 - タグ：Magnetism and Spin, Magnons and Spin Dynamics, Low-Dimensional Materials, Neutron Scattering
 - 注目論文：Weiliang Yao et al., "Winding feature and thermal evolution of the Dirac magnons in CrI₃", arXiv:2605.06291 (2026) [https://arxiv.org/abs/2605.06291](https://arxiv.org/abs/2605.06291)
+- DOI（arXiv版）　[10.48550/arXiv.2605.06291](https://doi.org/10.48550/arXiv.2605.06291)
+- ライセンス（[arXiv:2605.06291v1](https://arxiv.org/abs/2605.06291v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 
 ---

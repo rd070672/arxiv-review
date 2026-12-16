@@ -4,6 +4,8 @@
 - **トピック**: マルチスケール計算 / ニューラルオペレータ / 粘弾性ポリマー
 - **タグ**: Computation and Theory / Multiphysics and Coupled Phenomena; Nonequilibrium and Dynamic Response / Multiscale Computation; Surrogate Modeling
 - **注目論文**: Sohail, Liu, Ghosh, "Neural operator accelerated atomistic to continuum concurrent multiscale simulations of viscoelasticity," arXiv:2603.27430 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.27430](https://doi.org/10.48550/arXiv.2603.27430)
+- ライセンス（[arXiv:2603.27430v2](https://arxiv.org/abs/2603.27430v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6本
 
 ---

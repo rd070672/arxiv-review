@@ -4,6 +4,9 @@
 - **トピック**: フォノン角運動量の電場制御と円偏光 RIXS（CD-RIXS）によるカイラルフォノンの直接観測
 - **タグ**: Phonons and Thermal Properties / Nonequilibrium and Dynamic Response / Excitons and Photoinduced Response / Coupled-Field Response / Synchrotron Measurements
 - **注目論文**: Grimes et al., "Electric field switching of chiral phonons," arXiv:2603.06144 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.06144](https://doi.org/10.48550/arXiv.2603.06144)
+- DOI（掲載誌）　[10.1038/s41563-026-02737-w](https://doi.org/10.1038/s41563-026-02737-w)
+- ライセンス（[arXiv:2603.06144v1](https://arxiv.org/abs/2603.06144v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 7
 
 ---

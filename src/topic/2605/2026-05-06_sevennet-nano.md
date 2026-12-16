@@ -4,6 +4,8 @@
 - トピック：汎用機械学習原子間ポテンシャル（uMLIP）の計算コスト問題を、知識蒸留・Mixture-of-Experts・分散学習などの手法で解決しようとする最新の研究動向
 - タグ：Computation and Theory / Surrogate Modeling; Molecular Dynamics / Machine Learning; Molecular Dynamics
 - 注目論文：SevenNet-Nano: A Compact Universal Machine Learning Interatomic Potential (arXiv:2604.10887)
+- DOI（arXiv版）　[10.48550/arXiv.2604.10887](https://doi.org/10.48550/arXiv.2604.10887)
+- ライセンス（[arXiv:2604.10887v1](https://arxiv.org/abs/2604.10887v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

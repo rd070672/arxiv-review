@@ -4,6 +4,8 @@
 - トピック：大規模言語モデル（LLM）の材料科学・化学への応用 — 知識インフラの構築から自律的実験まで
 - タグ：Computation and Theory, Inverse Design, Machine Learning, Surrogate Modeling
 - 注目論文：[2605.03205] From Knowledge to Action: Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry
+- DOI（arXiv版）　[10.48550/arXiv.2605.03205](https://doi.org/10.48550/arXiv.2605.03205)
+- ライセンス（[arXiv:2605.03205v1](https://arxiv.org/abs/2605.03205v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7
 
 ---
@@ -35,6 +37,10 @@ LLM が材料科学に本格的に浸透するためには、いくつかの根�
 ---
 
 ## 3. 注目論文の概要
+
+![ハッカソンの88件の提案を知識基盤と実行系に分類した図。両方の性格を持つ提案が中央に位置する。](figures/2605.03205/source-1-fig1.png)
+
+原論文の図1　ハッカソンの88件の提案を知識基盤と実行系に分類した図。両方の性格を持つ提案が中央に位置する。　Roy, Aritra、Shen, Kevin、MacBride, Andrew ほか、[arXiv:2605.03205v1](https://arxiv.org/abs/2605.03205v1)、[Fig. 1（PDF 2ページ）](https://arxiv.org/pdf/2605.03205v1#page=2)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
 
 ### 2025 年 LLM ハッカソンが明らかにしたこと
 

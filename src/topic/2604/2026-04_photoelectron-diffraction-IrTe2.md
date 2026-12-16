@@ -4,6 +4,9 @@
 - **トピック**: X線光電子回折（XPD）による金属系材料IrTe₂表面の電荷秩序相転移と対称性破れの局所原子構造解析
 - **タグ**: Measurement and Spectroscopy / Phase Transitions; Charge, Orbital, and Spin Order / Synchrotron Measurements
 - **注目論文**: arXiv:2111.09536（Rumo et al., 2021）
+- DOI（arXiv版）　[10.48550/arXiv.2111.09536](https://doi.org/10.48550/arXiv.2111.09536)
+- DOI（掲載誌）　[10.1088/1361-648X/ac3a45](https://doi.org/10.1088/1361-648X/ac3a45)
+- ライセンス（[arXiv:2111.09536v1](https://arxiv.org/abs/2111.09536v1)）　[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - **参照論文数**: 7
 
 ---
@@ -37,6 +40,10 @@ IrTe₂の表面・バルク構造と相転移機構をめぐる論争は、少�
 ## 3. 注目論文の核心
 
 注目論文 arXiv:2111.09536（Rumo, Pulkkinen, Ma, von Rohr, Muntwiler, Monney, 2021）は、IrTe₂の一次相転移——常温相(1×1)から低温相(5×1)への転移——を全半球X線光電子回折（XPD）によって追跡し、表面における対称性破れを初めて定量的に確定した論文である。
+
+![表面近傍の原子で散乱された光電子の角度分布は、原子配列の対称性を反映する。](figures/2111.09536/review-2026-04_photoelectron-diffraction-IrTe2.svg)
+
+表面近傍の原子で散乱された光電子の角度分布は、原子配列の対称性を反映する。（[主論文](https://arxiv.org/abs/2111.09536v1)に基づく解説用の模式図）
 
 **実験の骨格。** スイス光源SLSのPHASESビームラインを用い、清浄劈開されたIrTe₂表面に対してIr 4fコアレベルの光電子（光子エネルギー約500 eV、運動エネルギー約400 eV）を全半球（0–360°方位角、0–80°極角）にわたって測定している。試料を冷却しながら、室温の(1×1)相と低温の(5×1)相の両状態においてXPDパターンを取得した。
 

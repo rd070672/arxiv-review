@@ -4,6 +4,8 @@
 - トピック: 組成・温度空間における合金相平衡の機械学習代理モデル構築と物理的整合性の確保
 - タグ: Computation and Theory / Phase Transitions; Bulk Alloys / Machine Learning
 - 注目論文: [Multi-Label Phase Diagram Prediction in Complex Alloys via Physics-Informed Graph Attention Networks](https://arxiv.org/abs/2604.16468) (arXiv:2604.16468, 2026年4月)
+- DOI（arXiv版）　[10.48550/arXiv.2604.16468](https://doi.org/10.48550/arXiv.2604.16468)
+- ライセンス（[arXiv:2604.16468v1](https://arxiv.org/abs/2604.16468v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - 参照論文数: 7
 
 ---

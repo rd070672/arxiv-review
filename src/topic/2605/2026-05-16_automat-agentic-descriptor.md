@@ -4,6 +4,8 @@
 - トピック：大規模言語モデルを中核とする自律型コーディングエージェントが、組成式のみから材料物性予測のための入力特徴量（記述子）を自動設計するという新しいアプローチ
 - タグ：Computation and Theory / Surrogate Modeling; Inverse Design / Machine Learning
 - 注目論文：Cobelli & Sanvito, "Agentic Design of Compositional Descriptors via Autoresearch for Materials Science Applications," arXiv:2605.14671 (2026) [https://arxiv.org/abs/2605.14671](https://arxiv.org/abs/2605.14671)
+- DOI（arXiv版）　[10.48550/arXiv.2605.14671](https://doi.org/10.48550/arXiv.2605.14671)
+- ライセンス（[arXiv:2605.14671v1](https://arxiv.org/abs/2605.14671v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 
 ---

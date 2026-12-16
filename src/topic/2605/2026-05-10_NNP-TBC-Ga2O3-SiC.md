@@ -4,6 +4,8 @@
 - トピック：超ワイドバンドギャップ半導体パワーデバイスの熱管理を律速する Ga₂O₃/SiC 界面における熱境界コンダクタンスを，フォノン物理に根ざした機械学習ポテンシャルと非平衡分子動力学により解明する
 - タグ：Phonons and Thermal Properties / Thermal Transport / Thin Films and Interfaces / Machine Learning / Molecular Dynamics
 - 注目論文：[Physics-Grounded Understanding of Thermal Boundary Conductance between Ga₂O₃ and SiC from a Feedforward Neural Network Potential](https://arxiv.org/abs/2605.05620)（Liu et al., arXiv:2605.05620, 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2605.05620](https://doi.org/10.48550/arXiv.2605.05620)
+- ライセンス（[arXiv:2605.05620v1](https://arxiv.org/abs/2605.05620v1)）　[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - 参照論文数：6
 
 ---

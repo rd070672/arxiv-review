@@ -4,6 +4,8 @@
 - トピック：エピタキシャル歪みと酸素化学量論によって制御される二層ニッケル酸化物の薄膜超伝導と、スピン密度波との競合機構
 - タグ：Superconductivity and Strongly Correlated Systems / Thin Films and Interfaces; Charge, Orbital, and Spin Order / Transport Measurements; Synchrotron Measurements; Neutron Scattering
 - 注目論文：[Meng Zhang, Xi Yan "Experimental Progress in Ambient-Pressure Superconducting Bilayer Nickelate Films" arXiv:2605.11584 (2026)](https://arxiv.org/abs/2605.11584)
+- DOI（arXiv版）　[10.48550/arXiv.2605.11584](https://doi.org/10.48550/arXiv.2605.11584)
+- ライセンス（[arXiv:2605.11584v1](https://arxiv.org/abs/2605.11584v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7本
 
 ---
@@ -41,6 +43,10 @@ La₃Ni₂O₇ のバルク試料では常圧で波数 $\mathbf{Q} = (0.5, 0, 0)
 ---
 
 ## 3. 注目論文の概説
+
+![酸素の占有状態が、二層間の電子状態と磁気秩序に及ぼす影響を検討する。](figures/2605.11584/review-2026-05-20_nickelate-ambientpressure-SC.svg)
+
+酸素の占有状態が、二層間の電子状態と磁気秩序に及ぼす影響を検討する。（[主論文](https://arxiv.org/abs/2605.11584v1)に基づく解説用の模式図）
 
 ### 研究目的と対象
 

@@ -4,6 +4,8 @@
 - 要旨: GaAs基板上の表面弾性波（SAW）共振器をGHz帯・極低温で系統的に測定し、Q値28,000を達成した研究を核に、量子音響学に向けたSAWデバイスの物理と設計指針を概説する。キャビティ長・波長・結晶方位・メサステップという4つの設計パラメータを系統的に変化させることで、損失機構を解明し、GaAs系ハイブリッド量子デバイスへの展開を論じる。
 - タグ: Devices and Functional Materials; Low-Temperature Properties; Nonlinear Response; Transport Measurements
 - 注目論文: [High-Q cryogenic surface acoustic wave resonators in the GHz range](https://arxiv.org/abs/2605.02722)（arXiv:2605.02722）
+- DOI（arXiv版）　[10.48550/arXiv.2605.02722](https://doi.org/10.48550/arXiv.2605.02722)
+- ライセンス（[arXiv:2605.02722v1](https://arxiv.org/abs/2605.02722v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数: 8
 
 ---

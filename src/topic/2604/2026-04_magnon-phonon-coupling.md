@@ -4,6 +4,8 @@
 - **トピック**: 2次元磁性体におけるマグノン–フォノン結合の第一原理計算と機械学習応用
 - **タグ**: Multiphysics and Coupled Phenomena / Magnons and Spin Dynamics; Low-Dimensional Materials / First-Principles Calculations; Machine Learning
 - **注目論文**: arXiv:2604.12866 "Acoustically-driven magnons in CrSBr bilayers"
+- DOI（arXiv版）　[10.48550/arXiv.2604.12866](https://doi.org/10.48550/arXiv.2604.12866)
+- ライセンス（[arXiv:2604.12866v2](https://arxiv.org/abs/2604.12866v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 9本
 
 ---
@@ -41,6 +43,10 @@
 ---
 
 ## 3. 注目論文の核心
+
+![音波が格子を変形させることで、二層CrSBrの磁気励起にエネルギーが移る条件を考える。](figures/2604.12866/review-2026-04_magnon-phonon-coupling.svg)
+
+音波が格子を変形させることで、二層CrSBrの磁気励起にエネルギーが移る条件を考える。（[主論文](https://arxiv.org/abs/2604.12866v2)に基づく解説用の模式図）
 
 ### 3.1 問題設定と鍵となるアイデア
 

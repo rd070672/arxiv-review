@@ -4,6 +4,8 @@
 - **トピック**: 多主元素合金における空孔媒介拡散の第一原理的計算（eLCE + KMC）
 - **タグ**: Computation and Theory / Bulk Alloys; Defects and Impurities / First-Principles Calculations; Molecular Dynamics; Monte Carlo
 - **注目論文**: arXiv:2603.24228（Lee & Natarajan, 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2603.24228](https://doi.org/10.48550/arXiv.2603.24228)
+- ライセンス（[arXiv:2603.24228v2](https://arxiv.org/abs/2603.24228v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6
 
 ---

@@ -4,6 +4,8 @@
 - **トピック**: 非線形光誘起電流（シフト電流・注入電流）のトポロジカル絶縁体二層膜における設計制御
 - **タグ**: Electronic Structure / Nonlinear Response; Topological Properties / First-Principles Calculations
 - **注目論文**: Vineet Kumar Sharma et al., "Engineering Nonlinear Optical Responses via Inversion Symmetry Breaking in Bilayer Bi₂Se₃," arXiv:2603.24834 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.24834](https://doi.org/10.48550/arXiv.2603.24834)
+- ライセンス（[arXiv:2603.24834v1](https://arxiv.org/abs/2603.24834v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6本
 
 ---

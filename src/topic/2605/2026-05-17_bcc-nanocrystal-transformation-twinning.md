@@ -4,6 +4,8 @@
 - トピック：体心立方格子ナノ結晶が極限圧縮荷重を受けるとき、古典的なせん断駆動双晶に代わり、HCPまたはFCC過渡相を経由する変態媒介双晶が塑性を支配するという新たなメカニズムの解明
 - タグ：Nonequilibrium and Dynamic Response / Nanostructures; Phase Transitions / Molecular Dynamics; Machine Learning
 - 注目論文：[Transformation-mediated twinning governs plasticity in body-centered cubic nanocrystals under extreme loading (arXiv:2605.06114)](https://arxiv.org/abs/2605.06114)
+- DOI（arXiv版）　[10.48550/arXiv.2605.06114](https://doi.org/10.48550/arXiv.2605.06114)
+- ライセンス（[arXiv:2605.06114v1](https://arxiv.org/abs/2605.06114v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7
 
 ---
@@ -51,6 +53,10 @@ BCC金属の間には、弾性スティフネスに大きな違いがある。�
 ---
 
 ## 3. 注目論文の概説
+
+![局所的な結晶構造の変化を経て、母相と鏡映関係にある領域が成長する。](figures/2605.06114/review-2026-05-17_bcc-nanocrystal-transformation-twinning.svg)
+
+局所的な結晶構造の変化を経て、母相と鏡映関係にある領域が成長する。（[主論文](https://arxiv.org/abs/2605.06114v1)に基づく解説用の模式図）
 
 ### 研究目的と対象材料
 

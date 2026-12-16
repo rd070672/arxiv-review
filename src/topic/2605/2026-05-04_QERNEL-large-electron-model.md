@@ -4,6 +4,8 @@
 - トピック：ニューラル波動関数の基盤モデル化による強相関量子物質の解析—QERNEL を核としたモアレ半導体への応用
 - タグ：Superconductivity and Strongly Correlated Systems / Spin Liquids and Quantum Many-Body Systems; Low-Dimensional Materials / Charge Orbital and Spin Order / Phase Transitions / Heterostructures / Machine Learning
 - 注目論文：arXiv:2604.26018「QERNEL: a Scalable Large Electron Model」(Khachatur Nazaryan, Liang Fu; 2026-04-28)
+- DOI（arXiv版）　[10.48550/arXiv.2604.26018](https://doi.org/10.48550/arXiv.2604.26018)
+- ライセンス（[arXiv:2604.26018v1](https://arxiv.org/abs/2604.26018v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

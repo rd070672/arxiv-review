@@ -4,6 +4,8 @@
 - トピック：スピン波を用いた物理リザバーコンピューティングと合成反強磁性体
 - タグ：Devices and Functional Materials / Memory and Information Functionality; Magnons and Spin Dynamics / LLG Simulation; Machine Learning
 - 注目論文：arXiv:2603.22696「Distinct memory properties in spin-wave reservoir computing based on synthetic antiferromagnet」(Shinkai et al., 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.22696](https://doi.org/10.48550/arXiv.2603.22696)
+- ライセンス（[arXiv:2603.22696v1](https://arxiv.org/abs/2603.22696v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照関連論文数：7
 
 ---
@@ -45,6 +47,10 @@ RCでは、入力信号を受けたリザバーが多次元の高次元ベクト
 ---
 
 ## 3. 注目論文の核心：何が前進し、何がまだ仮説か
+
+![入力が過去の状態としてどのように残るかを、異なる時間尺度で調べる。](figures/2603.22696/review-2026-04_spinwave-reservoir-computing-SAF.svg)
+
+入力が過去の状態としてどのように残るかを、異なる時間尺度で調べる。（[主論文](https://arxiv.org/abs/2603.22696v1)に基づく解説用の模式図）
 
 ### 合成反強磁性体スピン波PRCという着想
 

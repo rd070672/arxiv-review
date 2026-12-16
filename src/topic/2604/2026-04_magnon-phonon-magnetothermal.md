@@ -4,6 +4,9 @@
 - **トピック**: magnon-phonon-magnetothermal
 - **タグ**: Multiphysics and Coupled Phenomena / Coupled-Field Response; Thermal Transport / Transport Measurements; First-Principles Calculations
 - **注目論文**: Haoting Xu, Antoine Matar, Hae-Young Kee, "Disentangling Shear and Compression Phonons: Route to Anomalous Magnetothermal Transport," arXiv:2603.18137 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.18137](https://doi.org/10.48550/arXiv.2603.18137)
+- DOI（掲載誌）　[10.1038/s41535-026-00922-3](https://doi.org/10.1038/s41535-026-00922-3)
+- ライセンス（[arXiv:2603.18137v3](https://arxiv.org/abs/2603.18137v3)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6
 
 ---

@@ -3,7 +3,9 @@
 - 執筆日：2026-05-10
 - トピック：磁歪と磁気ダンピングの微視的相関、Fe4N系・NiCo合金における第一原理計算
 - タグ：磁歪、磁気ダンピング、ギルバートダンピング、スピン軌道相互作用、磁気弾性、第一原理計算、VASP、フレキシブルスピントロニクス
-- 注目論文：I. Kurniawan, K. Ito, T. Seki, K. Masuda, Y. Miura, "Microscopic correlation between magnetostriction and magnetic damping," *Phys. Rev. B* **112**, L100407 (2025). DOI: [10.1103/g47q-qyxj](https://doi.org/10.1103/g47q-qyxj)
+- 注目論文：I. Kurniawan, K. Ito, T. Seki, K. Masuda, Y. Miura, "Microscopic correlation between magnetostriction and magnetic damping," *Phys. Rev. B* **112**, L100407 (2025).
+- DOI（掲載誌）　[10.1103/g47q-qyxj](https://doi.org/10.1103/g47q-qyxj)
+- ライセンス（掲載誌版）　[APS標準ライセンス](https://link.aps.org/licenses/aps-default-license)
 - 関連論文数：10
 - 対象分野：磁性材料物理、計算物質科学、スピントロニクス
 
@@ -46,6 +48,10 @@ Ito et al.（Commun. Mater. 2025）は (Fe1-xCox)4N 薄膜の実験において�
 ---
 
 ## 3. 注目論文の核心
+
+![ひずみに伴う磁気異方性の変化と、磁化の運動に伴う散逸を共通の電子状態から考える。](figures/2026-05_magnetostriction-damping/review-2026-05_magnetostriction-damping.svg)
+
+ひずみに伴う磁気異方性の変化と、磁化の運動に伴う散逸を共通の電子状態から考える。（[主論文](https://doi.org/10.1103/g47q-qyxj)に基づく解説用の模式図）
 
 ### 研究目的と対象材料
 

@@ -4,6 +4,8 @@
 - **トピック**: モアレ超格子における弾道的エキシトン輸送と電子–エキシトン秩序の相互絡み合い
 - **タグ**: Semiconductors and Electronic Materials / Low-Dimensional Materials; Excitons and Photoinduced Response / Charge, Orbital, and Spin Order / Spin Liquids and Quantum Many-Body Systems / Nonequilibrium Phase Transitions / Pump-Probe Measurements
 - **注目論文**: arXiv:2604.26871「Ballistic Exciton Flow Driven by Intertwined Exciton-Electron Orders in a Moiré Superlattice」
+- DOI（arXiv版）　[10.48550/arXiv.2604.26871](https://doi.org/10.48550/arXiv.2604.26871)
+- ライセンス（[arXiv:2604.26871v3](https://arxiv.org/abs/2604.26871v3)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 6本
 
 ---
@@ -39,6 +41,10 @@
 ## 3. 注目論文の核心
 
 Deng らの論文（arXiv:2604.26871）の実験系は、hBN（六方晶窒化ホウ素）で封止した WSe₂/WS₂ モアレヘテロバイレイヤーであり、ツイスト角は約 2–4° 程度（小角度域）と推定される。上下のゲート電極によって電子充填率 ν（1モアレサイトあたりの電子数）を連続的に変化させながら、パルスレーザーでエキシトンを局所的に生成し、時間分解光学顕微鏡（時間分解 PL またはポンプ–プローブ分光と考えられる）でエキシトンの空間拡がりを追跡することで MSD の時間依存性を測定している。
+
+![周期的なポテンシャルの中で、電子との相関が励起子の広がる速さにどう影響するかを調べる。](figures/2604.26871/review-2026-05_moire-ballistic-exciton-transport.svg)
+
+周期的なポテンシャルの中で、電子との相関が励起子の広がる速さにどう影響するかを調べる。（[主論文](https://arxiv.org/abs/2604.26871v3)に基づく解説用の模式図）
 
 従来の研究では、TMD ヘテロバイレイヤー中のエキシトン輸送は拡散的（$\langle r^2(t) \rangle \propto t$）であることが多く、モアレポテンシャルによる局在化がエキシトン拡散係数を著しく低下させることが知られていた（Knorr et al. 2022、arXiv:2209.03778）。これに対して Deng らは、ν = 1/3 および ν = 2/3 という「フラクショナル」な電子充填において MSD が $t^2$ に従う弾道的輸送を明確に観測した。特に注目すべきは、この弾道的輸送が電子のウィグナー結晶形成と強く相関している点である。ν = 1/3 と 2/3 は、WSe₂/WS₂ モアレ系において一般化ウィグナー結晶が安定化することが Regan et al. (2020) によって確認されている充填率であり、長距離周期秩序を持つ電子背景の中でエキシトンが弾道的に流れるという構図が浮かび上がる。
 

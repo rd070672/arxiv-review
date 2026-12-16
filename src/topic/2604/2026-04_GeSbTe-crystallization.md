@@ -4,6 +4,8 @@
 - **トピック**: Ge-rich GeSbTe（GGST）相変化合金のセットプロセスにおける準安定相分離と結晶化機構の原子論的理解
 - **タグ**: Devices and Functional Materials / Phase Transitions; Memory and Information Functionality / Machine Learning; Molecular Dynamics
 - **注目論文**: O. Abou El Kheir, D. Baratella, M. Bernasconi, "On phase separation and crystallization of Ge-rich GeSbTe alloys from atomistic simulations with a machine learning interatomic potential," arXiv:2604.13843 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.13843](https://doi.org/10.48550/arXiv.2604.13843)
+- ライセンス（[arXiv:2604.13843v1](https://arxiv.org/abs/2604.13843v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 6本
 
 ---

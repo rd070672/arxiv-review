@@ -4,6 +4,9 @@
 - 要旨：電子スピン共鳴走査型トンネル顕微鏡（ESR-STM）を用い、交換結合した二分子ペア（Fe-FePc）において一方の分子スピンを遠隔かつ全電気的に初期化することに成功した2026年の研究を軸に、単一スピン超高感度計測と制御技術の最前線を解説する。スピン偏極トンネル電流による角運動量移送の機構と交換相互作用の定量的役割を精査するとともに、量子ドットや走査型近接場光学顕微鏡で同時進行する「遠隔結合系の精密計測」という共通パラダイムとの接続を論じ、分子スピン量子ビットアーキテクチャへの波及を展望する。
 - タグ：Measurement and Spectroscopy, Low-Dimensional Materials, Nanostructures, Magnons and Spin Dynamics, Sensing, STM/STS, Transport Measurements
 - 注目論文：Greule et al. "Electrical Spin Pumping in Exchange-coupled Molecules" arXiv:2605.06450 (2026) [https://arxiv.org/abs/2605.06450]
+- DOI（arXiv版）　[10.48550/arXiv.2605.06450](https://doi.org/10.48550/arXiv.2605.06450)
+- DOI（掲載誌）　[10.1126/sciadv.aei0428](https://doi.org/10.1126/sciadv.aei0428)
+- ライセンス（[arXiv:2605.06450v1](https://arxiv.org/abs/2605.06450v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7
 
 ---
@@ -35,6 +38,10 @@
 ## 3. 注目論文の仮説と成果
 
 Greuleらの論文（arXiv:2605.06450）は、Fe原子とFePc（鉄フタロシアニン）分子という両者ともにS=1/2を持つ分子ペアを対象系として選択し、ESR-STM計測を通じて上記の問いに正面から向き合った研究である。
+
+![探針近傍で生じる電気的な作用と、離れたスピンの状態を区別して考える。](figures/2605.06450/review-2026-05-27_ESR-STM-spin-pumping.svg)
+
+探針近傍で生じる電気的な作用と、離れたスピンの状態を区別して考える。（[主論文](https://arxiv.org/abs/2605.06450v1)に基づく解説用の模式図）
 
 対象材料の観点から見ると、Fe原子はMgO薄膜上に吸着すると周囲の結晶場により有効スピン1/2の状態に置かれ、MgOの絶縁性が金属基板（Ag）との軌道混成を抑制してT1（縦緩和時間）を数十ミリ秒のオーダーまで延ばすことが先行研究で知られていた。FePcは有機配位子が鉄の磁気モーメントを安定化させるよく知られた単分子磁石の一種であり、やはりS=1/2として振る舞う。この二種を隣接配置することで、両者の間に交換相互作用Jが生じる。ハイゼンベルク型ハミルトニアンで書けば
 

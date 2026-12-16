@@ -4,6 +4,8 @@
 - トピック：量子臨界近藤系に現れる非アーベルエニオンを熱力学的エントロピー測定によって直接同定する実験的試み
 - タグ：Superconductivity and Strongly Correlated Systems / Spin Liquids and Quantum Many-Body Systems, Low-Temperature Properties / Transport Measurements
 - 注目論文：[Experimental Evidence of Fractional Entropy in Critical 近藤 Systems (arXiv:2605.00669)](https://arxiv.org/abs/2605.00669)
+- DOI（arXiv版）　[10.48550/arXiv.2605.00669](https://doi.org/10.48550/arXiv.2605.00669)
+- ライセンス（[arXiv:2605.00669v1](https://arxiv.org/abs/2605.00669v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - 参照論文数：7本
 
 ---

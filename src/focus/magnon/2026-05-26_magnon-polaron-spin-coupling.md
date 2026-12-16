@@ -3,7 +3,9 @@
 - 執筆日：2026-05-26
 - トピック：magnon-polaron-spin-coupling
 - タグ：magnon-phonon, spin-mechanics, magnetoelastic-coupling, acoustic-probing, micromagnetics, YIG, spin-angular-momentum
-- 注目論文：C. Wang, C. Hua, W. Yu, "Effective spin-spin coupling in magnon-polarons toward acoustic-assisted probing of magnetic domains," *Sci. China Phys. Mech. Astron.* **69**, 247512 (2026). DOI: 10.1007/s11433-025-2884-7
+- 注目論文：C. Wang, C. Hua, W. Yu, "Effective spin-spin coupling in magnon-polarons toward acoustic-assisted probing of magnetic domains," *Sci. China Phys. Mech. Astron.* **69**, 247512 (2026).
+- DOI（掲載誌）　[10.1007/s11433-025-2884-7](https://doi.org/10.1007/s11433-025-2884-7)
+- ライセンス（掲載誌版）　© 2026 Science China Press（原図の再利用許諾は確認できないため、図は独自作成）
 - 関連論文数：8
 - 対象分野：スピントロニクス、スピン力学、磁気弾性、マテリアルズ・インフォマティクス
 
@@ -43,6 +45,10 @@ SAW や BAW（バルク弾性波）によるマグノン励起がどの磁区で
 ---
 
 ## 3. 注目論文の核心
+
+![音波の偏りと磁化の応答を結び付けて、磁化方向の異なる領域を見分ける考え方。](figures/2026-05-26_magnon-polaron-spin-coupling/review-2026-05-26_magnon-polaron-spin-coupling.svg)
+
+音波の偏りと磁化の応答を結び付けて、磁化方向の異なる領域を見分ける考え方。（[主論文](https://doi.org/10.1007/s11433-025-2884-7)に基づく解説用の模式図）
 
 ### 研究目的と対象
 

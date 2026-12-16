@@ -4,6 +4,8 @@
 - トピック：AI駆動型材料探索における「合成可能性ギャップ」の克服と、合成プロトコルを主要設計変数とする新パラダイムの提案
 - タグ：Computation and Theory / Inverse Design; Machine Learning / Machine Learning; Surrogate Modeling
 - 注目論文：Guillaume Lambard, "Beyond Structure: Revolutionising Materials Discovery via AI-Driven Synthesis Protocol-Property Relationships", arXiv:2605.00313 (2026) [https://arxiv.org/abs/2605.00313]
+- DOI（arXiv版）　[10.48550/arXiv.2605.00313](https://doi.org/10.48550/arXiv.2605.00313)
+- ライセンス（[arXiv:2605.00313v1](https://arxiv.org/abs/2605.00313v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：5本
 
 ---

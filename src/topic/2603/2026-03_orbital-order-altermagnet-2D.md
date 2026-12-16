@@ -4,6 +4,8 @@
 - **トピック**：軌道秩序によって自発的に発現するアルター磁性の新機構と、単層YbMn₂Ge₂における大きなスピン分裂および電気的に制御可能なスピン伝導
 - **タグ**：Electronic Structure / Orbital Physics; Charge, Orbital, and Spin Order / First-Principles Calculations; Monte Carlo
 - **注目論文**：Nirmalya Jana, Atasi Chakraborty, Anamitra Mukherjee, Amit Agarwal, "Correlation-Driven Orbital Order Realizes 2D Metallic Altermagnetism," arXiv:2603.25426 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.25426](https://doi.org/10.48550/arXiv.2603.25426)
+- ライセンス（[arXiv:2603.25426v1](https://arxiv.org/abs/2603.25426v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照関連論文数**：6本
 
 ---
@@ -45,6 +47,10 @@ DFTなどの第一原理計算は一粒子近似に基づく。電子相関の�
 ---
 
 ## 3. 注目論文の核心：何が前進し、何がまだ仮説か
+
+![相互作用による軌道秩序が、スピンの異なる電子の分散関係にどう現れるかを調べる。](figures/2603.25426/review-2026-03_orbital-order-altermagnet-2D.svg)
+
+相互作用による軌道秩序が、スピンの異なる電子の分散関係にどう現れるかを調べる。（[主論文](https://arxiv.org/abs/2603.25426v1)に基づく解説用の模式図）
 
 ### 従来の理解と残された問い
 

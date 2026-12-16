@@ -4,6 +4,9 @@
 - トピック：高エントロピー合金（HEA）における物理根拠型機械学習記述子の設計と、ゼロショット外挿による組成空間探索の加速
 - タグ：Electronic Structure, Bulk Alloys, First-Principles Calculations, Machine Learning, Surrogate Modeling
 - 注目論文：[Universal electronic manifolds for extrapolative alloy discovery (arXiv:2603.06953)](https://arxiv.org/abs/2603.06953)
+- DOI（arXiv版）　[10.48550/arXiv.2603.06953](https://doi.org/10.48550/arXiv.2603.06953)
+- DOI（掲載誌）　[10.1039/D6DD00105J](https://doi.org/10.1039/D6DD00105J)
+- ライセンス（[arXiv:2603.06953v3](https://arxiv.org/abs/2603.06953v3)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

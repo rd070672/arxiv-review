@@ -4,6 +4,8 @@
 
 - 執筆日　2026-12-16
 - 注目論文　[CrystalGenBench: benchmarking crystal generative models for physically viable prototype discovery](https://arxiv.org/abs/2612.22296)
+- DOI（arXiv版）　[10.48550/arXiv.2612.22296](https://doi.org/10.48550/arXiv.2612.22296)
+- ライセンス（[arXiv:2612.22296v1](https://arxiv.org/abs/2612.22296v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 著者　Ke-Xin Pang、Yan Gao（燕山大学理学院、準安定材料科学技術国家重点実験室・河北省微細構造材料物理重点実験室）。Ze-Feng Gao、Zhong-Yi Lu（中国人民大学物理学院・量子状態構築操作教育部重点実験室、中国人民大学物理学院AI駆動量子材料研究センター）。
 - タグ　無機結晶、結晶構造プロトタイプ、生成モデル、構造照合、調和フォノン、合成可能性予測、ベンチマーク
 - 参照論文　9本

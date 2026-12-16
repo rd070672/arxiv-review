@@ -4,6 +4,8 @@
 - **トピック**: 交替磁性における量子幾何（量子メトリック・ベリー曲率）を起源とするスピン磁化の理論的解明
 - **タグ**: Magnetism and Spin / Topological Properties; Spin-Orbit Interaction / First-Principles Calculations
 - **注目論文**: arXiv:2604.28088「Giant Spin Magnetization from Quantum Geometry in Altermagnets」
+- DOI（arXiv版）　[10.48550/arXiv.2604.28088](https://doi.org/10.48550/arXiv.2604.28088)
+- ライセンス（[arXiv:2604.28088v2](https://arxiv.org/abs/2604.28088v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 6本
 
 ---
@@ -39,6 +41,10 @@
 ## 3. 注目論文の核心
 
 Chakrabortiらの論文 [arXiv:2604.28088] の出発点は、「中心対称交替磁性におけるスピン磁化の量子幾何的定式化」という問いである。中心対称性（反転対称性）のある系ではバンドは二重に縮退せず（スピン軌道相互作用があれば縮退する場合もあるが、ここでは非相対論的な極限を考える）、ベリー曲率は時間反転対称性との組み合わせでゼロになる。しかし $C_n T$ があっても反転対称性があれば、サブラティスに依存したスピン分裂は存在し得る。
+
+![実空間で磁化が補償されるときにも、電子状態の幾何学的性質が外場に対する応答に現れ得る。](figures/2604.28088/review-2026-05_altermagnet-quantum-geometry.svg)
+
+実空間で磁化が補償されるときにも、電子状態の幾何学的性質が外場に対する応答に現れ得る。（[主論文](https://arxiv.org/abs/2604.28088v2)に基づく解説用の模式図）
 
 **スピン回転量子メトリック（spin-rotation quantum metric; SRQM）** が今回の論文の中心概念である。通常の量子メトリックはバンド間行列要素 $\langle n\mathbf{k} | \partial_{k_i} | m\mathbf{k} \rangle$ の実部の二乗から構成されるが、SRQMはこれを「スピン演算子 $\hat{s}_\alpha$ で変形された行列要素」に置き換えたものである。具体的には、
 

@@ -4,6 +4,8 @@
 - **トピック**: 機械学習原子間ポテンシャル（MLIP）における長距離静電相互作用の記述と設計空間
 - **タグ**: Computation and Theory / Defects and Impurities; Thin Films and Interfaces / Machine Learning; Molecular Dynamics
 - **注目論文**: W.J. Baldwin, I. Batatia, M. Vondrák, J.T. Margraf, G. Csányi, "Design Space of Self-Consistent Electrostatic Machine Learning Interatomic Potentials," arXiv:2603.14700 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.14700](https://doi.org/10.48550/arXiv.2603.14700)
+- ライセンス（[arXiv:2603.14700v2](https://arxiv.org/abs/2603.14700v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 8本
 
 ---

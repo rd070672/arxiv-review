@@ -4,6 +4,9 @@
 - **トピック**: quasicrystal-nanomechanical-resonator
 - **タグ**: Devices and Functional Materials / Nanostructures; Sensing / Machine Learning; Finite Element Method
 - **注目論文**: Kawen Li, Hangjin Cho, Richard Norte, Dongil Shin, "Quasicrystal Architected Nanomechanical Resonators via Data-Driven Design," arXiv:2604.07379 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.07379](https://doi.org/10.48550/arXiv.2604.07379)
+- DOI（掲載誌）　[10.1016/j.eml.2026.102528](https://doi.org/10.1016/j.eml.2026.102528)
+- ライセンス（[arXiv:2604.07379v2](https://arxiv.org/abs/2604.07379v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6
 
 ---

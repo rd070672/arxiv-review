@@ -4,6 +4,8 @@
 - 要旨: 2次元Ruddlesden-Popper型ハライドペロブスカイト(PA)₂FAPb₂I₇において、複合型非固有強誘電性（hybrid improper ferroelectricity）を駆動力とした擬同形双晶（pseudo-merohedral twinning）によって自発的なモアレ超格子が形成されることを報告した論文を軸に、2Dペロブスカイトの強誘電性・光物性・モアレ閉じ込め効果を統合的に解説する。双晶界面でのモアレポテンシャルが低温（123 K）で整合状態に移行しエキシトンを量子化することで、等間隔フォトルミネッセンスラダーとして観測されるという新描像は、長年議論されてきた異常二次発光問題を解決し、ツイストロニクスを2Dペロブスカイト系へ拡張する道を開く。
 - タグ: Semiconductors and Electronic Materials, Low-Dimensional Materials, Excitons and Photoinduced Response, Synchrotron Measurements
 - 注目論文: [Hybrid Improper Ferroelectricity and Moiré Superlattices-induced Exciton Quantization in Layered 2D Halide Perovskite (arXiv:2605.21449)](https://arxiv.org/abs/2605.21449)
+- DOI（arXiv版）　[10.48550/arXiv.2605.21449](https://doi.org/10.48550/arXiv.2605.21449)
+- ライセンス（[arXiv:2605.21449v1](https://arxiv.org/abs/2605.21449v1)）　[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - 参照論文数: 8本
 
 ---

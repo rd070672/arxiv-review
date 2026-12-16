@@ -4,6 +4,8 @@
 - 要旨：物理インスパイア型コンピューティングの主流であるイジングマシン（Ising machine, IM）に対し、多値変数を直接扱えるポッツマシン（Potts machine, PM）は多値組合せ最適化問題で優位に立てると期待されてきた。本レビューは、5種類のPMを代表的IMと系統的にベンチマーク比較した最新論文を軸に、この「期待」が現実の動力学的性能とどのように乖離するかを詳述する。さらに、機械学習とイジングマシンを組み合わせたFMQA（Factorization Machine Quantum Annealing）の最新改良を関連研究として取り上げ、物理インスパイア型最適化が科学・工学応用へと展開される最前線を俯瞰する。
 - タグ：Computation and Theory, Nonequilibrium and Dynamic Response, Nonlinear Response, Machine Learning, Monte Carlo
 - 注目論文：[Comparative Study of Potts Machine Dynamics and Performance for Max-k-Cut](https://arxiv.org/abs/2605.06425)（arXiv:2605.06425）
+- DOI（arXiv版）　[10.48550/arXiv.2605.06425](https://doi.org/10.48550/arXiv.2605.06425)
+- ライセンス（[arXiv:2605.06425v2](https://arxiv.org/abs/2605.06425v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7
 
 ---
@@ -47,6 +49,10 @@ $$H = -\sum_{i<j} J_{ij}\, \sigma_i \sigma_j - \sum_i h_i\, \sigma_i$$
 ---
 
 ## 3. 注目論文の仮説と成果
+
+![点の色は分割先、線は頂点間の辺を表す。異なる色を結ぶ辺を増やすように状態を更新する。](figures/2605.06425/review-2026-05-29_ising-potts-machines.svg)
+
+点の色は分割先、線は頂点間の辺を表す。異なる色を結ぶ辺を増やすように状態を更新する。（[主論文](https://arxiv.org/abs/2605.06425v2)に基づく解説用の模式図）
 
 ### 研究目的と対象
 

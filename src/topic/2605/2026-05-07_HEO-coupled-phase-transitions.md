@@ -4,6 +4,8 @@
 - トピック：高エントロピースピネル酸化物における軌道・磁気・構造連成相転移と、元素固有局所歪みの競合・協調メカニズム
 - タグ：Structure and Microstructure / Charge, Orbital, and Spin Order / Defects and Impurities / Synchrotron Measurements / First-Principles Calculations
 - 注目論文：arXiv:2605.03444 — S. Dey, R. Nevgi et al., "Coupled phase transitions in crystalline solids with extreme chemical disorder" (2025)
+- DOI（arXiv版）　[10.48550/arXiv.2605.03444](https://doi.org/10.48550/arXiv.2605.03444)
+- ライセンス（[arXiv:2605.03444v1](https://arxiv.org/abs/2605.03444v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

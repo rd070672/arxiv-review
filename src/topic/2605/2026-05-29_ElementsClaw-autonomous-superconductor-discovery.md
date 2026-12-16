@@ -4,6 +4,8 @@
 - 要旨：大規模原子モデル（LAM）と大規模言語モデル（LLM）を統合したエージェント型フレームワーク ElementsClaw（arXiv:2604.23758）を核に、AIが材料探索の「意思決定」を自律的に担う新しいパラダイムを解説する。240万結晶のスクリーニングと4種の超伝導体の実験合成・検証を達成した本研究を起点に、汎用機械学習ポテンシャルの発展、LLMの科学応用、自律エージェント型材料探索の可能性と限界を多角的に論じる。
 - タグ：Computation and Theory, Electronic Structure, Machine Learning, Inverse Design, Surrogate Modeling
 - 注目論文：[Agentic Fusion of Large Atomic and Language Models to Accelerate Superconductor Discovery (arXiv:2604.23758)](https://arxiv.org/abs/2604.23758)
+- DOI（arXiv版）　[10.48550/arXiv.2604.23758](https://doi.org/10.48550/arXiv.2604.23758)
+- ライセンス（[arXiv:2604.23758v3](https://arxiv.org/abs/2604.23758v3)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：6
 
 ---
@@ -43,6 +45,10 @@ Hwang et al.（MASTER、arXiv:2512.13930）は、LLMがDFTワークフローを�
 ここに来て、「MLIPによる高速計算」と「LLMによる意思決定推論」を一体化したシステムの設計が、材料探索AIの重要な未解決課題として浮上してきた。
 
 ## 3. 注目論文の仮説と成果
+
+![言語モデルによる候補の提案と原子モデルによる構造の評価を組み合わせる。](figures/2604.23758/review-2026-05-29_ElementsClaw-autonomous-superconductor-discovery.svg)
+
+言語モデルによる候補の提案と原子モデルによる構造の評価を組み合わせる。（[主論文](https://arxiv.org/abs/2604.23758v3)に基づく解説用の模式図）
 
 ### 研究の目的と枠組み
 

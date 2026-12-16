@@ -4,6 +4,8 @@
 - トピック：アモルファス粒界コンプレキシオン（非晶質粒界偏析層）の形成を促進するドーパント選定を密度汎関数理論（DFT）に基づく計算フレームワークで実現し、核融合材料および電解めっき膜設計への展開を論じる。
 - タグ：Materials Synthesis and Processing / Thin Films and Interfaces; Defects and Impurities / First-Principles Calculations; TEM
 - 注目論文：arXiv:2604.20547 — Prince Sharma, Jaime Marian, Jason R. Trelewicz, Timothy J. Rupert, "A computational alloy design framework for the promotion of amorphous grain boundary complexions" (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.20547](https://doi.org/10.48550/arXiv.2604.20547)
+- ライセンス（[arXiv:2604.20547v2](https://arxiv.org/abs/2604.20547v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：6本（注目論文1本＋関連論文5本）
 
 ---
@@ -35,6 +37,10 @@ a-GBC研究が抱える本質的な問いは、主に三つに整理できる。
 ## 3. 注目論文の核心
 
 Sharma, Marian, Trelewicz, Rupert（2026; arXiv:2604.20547）が提示した計算フレームワークは、W（タングステン）を基体とする二元・三元合金を対象に、a-GBC形成を促進するドーパントを選定するための段階的なDFT計算パイプラインである。
+
+![結晶粒の境界に溶質が集まり、結晶内部とは異なる原子配置をとる場合を示す。](figures/2604.20547/review-2026-04_amorphous-GB-complexion.svg)
+
+結晶粒の境界に溶質が集まり、結晶内部とは異なる原子配置をとる場合を示す。（[主論文](https://arxiv.org/abs/2604.20547v2)に基づく解説用の模式図）
 
 **何が分かっていたか。** W基合金は核融合材料（プラズマ対向材料）として高融点・低スパッタリング率の面で最有力候補だが、照射誘起脆化と粒界破壊が課題とされてきた。a-GBCが粒界脆化を緩和し放射線耐性を高めることは実験的に示唆されていたが、W基合金でどのドーパントがa-GBCを促進するかは不明だった。
 

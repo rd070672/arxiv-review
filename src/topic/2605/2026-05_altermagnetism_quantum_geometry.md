@@ -4,6 +4,8 @@
 - **トピック**: 交替磁性体における量子幾何学的スピン磁化の巨大応答とその理論的統一記述
 - **タグ**: Magnetism and Spin / Topological Properties; Spin-Orbit Interaction / First-Principles Calculations
 - **注目論文**: arXiv:2604.28088 "Giant Spin Magnetization from Quantum Geometry in Altermagnets"
+- DOI（arXiv版）　[10.48550/arXiv.2604.28088](https://doi.org/10.48550/arXiv.2604.28088)
+- ライセンス（[arXiv:2604.28088v2](https://arxiv.org/abs/2604.28088v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7
 
 ---
@@ -43,6 +45,10 @@
 ---
 
 ## 3. 注目論文の核心
+
+![対称性の異なる電子状態が外場を受けたとき、許される磁化応答の成分を調べる。](figures/2604.28088/review-2026-05_altermagnetism_quantum_geometry.svg)
+
+対称性の異なる電子状態が外場を受けたとき、許される磁化応答の成分を調べる。（[主論文](https://arxiv.org/abs/2604.28088v2)に基づく解説用の模式図）
 
 ### 問いと着眼点
 

@@ -4,6 +4,8 @@
 - **要旨**: 近年急速に発展した離散ニューラルサンプラー（変分自己回帰ネットワーク・離散拡散モデルなど）は、イジングモデルや合金系の統計力学計算において有望な結果を示しているが、低温で多峰性自由エネルギー地形の一部のモードしか学習できない「モードコラプス」が深刻な障壁となっている。本論文 MetaDNS（ICML 2026）は、分子動力学で実績のある「ウェルテンパードメタダイナミクス」の適応的バイアスポテンシャル機構を離散ニューラルサンプラーに統合することでこの問題を解決し、イジング・ポッツモデルおよびCu-Au二元合金において低温での正確な熱力学分布の再現と自由エネルギー面の再構築を実現した。
 - **タグ**: Computation and Theory / Phase Transitions; Spin Liquids and Quantum Many-Body Systems / Machine Learning; Monte Carlo
 - **注目論文**: MetaDNS: Enhancing Exploration in Discrete Neural Samplers via Well-Tempered Metadynamics ([arxiv:2605.21722](https://arxiv.org/abs/2605.21722))
+- DOI（arXiv版）　[10.48550/arXiv.2605.21722](https://doi.org/10.48550/arXiv.2605.21722)
+- ライセンス（[arXiv:2605.21722v1](https://arxiv.org/abs/2605.21722v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7
 
 ---

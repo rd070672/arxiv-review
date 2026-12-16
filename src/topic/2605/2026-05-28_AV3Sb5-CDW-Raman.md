@@ -4,6 +4,8 @@
 - 要旨：カゴメ金属AV3Sb5（A = Cs, Rb, K）では、電荷密度波（CDW）と超伝導が共存することが知られているが、CDWの形成機構をめぐる論争——フォノン軟化か電子ネスティングかという問い——は未解決のまま続いてきた。本稿では、偏光ラマン分光を用いてCsV3Sb5・RbV3Sb5・KV3Sb5の三化合物を系統的に比較した最新研究（arXiv:2605.20573）を主軸とし、E2gフォノンモードの縮退分裂がすべての化合物で普遍的に観測される一方、集団的CDW励起の偏光依存性は化合物ごとに異なることを示す新知見を解説する。この「格子と電荷の分離」という視点は、AV3Sb5のCDW秩序が単純なネスティング描像では説明できず、電子－フォノン結合を介したより複雑な機構によって駆動されることを強く示唆する。関連する最新論文群と組み合わせることで、フォノン軟化機構の実験的証拠、CDWの実空間構造（Star-of-David vs. Tri-hexagonal）をめぐる議論、および超音波ポンプ－プローブ実験による対称性破れの検出まで、この系の物理を俯瞰する。
 - タグ：Electronic Structure / Charge Orbital and Spin Order; Phase Transitions / First-Principles Calculations; Synchrotron Measurements; Pump-Probe Measurements
 - 注目論文：Dongjin Oh et al., "Distinct lattice and charge excitations in AV3Sb5 kagome superconductors," arXiv:2605.20573 (2026) [https://arxiv.org/abs/2605.20573]
+- DOI（arXiv版）　[10.48550/arXiv.2605.20573](https://doi.org/10.48550/arXiv.2605.20573)
+- ライセンス（[arXiv:2605.20573v1](https://arxiv.org/abs/2605.20573v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：8本（注目論文1本＋関連論文7本）
 
 ---

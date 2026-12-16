@@ -4,6 +4,8 @@
 - トピック：イットリア安定化ジルコニア（YSTZ）のナノスケール自己修復メカニズム——正方晶→単斜晶相変態誘起き裂閉合の原子論的解明と実験的検証
 - タグ：Structure and Microstructure / Phase Transitions; Defects and Impurities / Molecular Dynamics; Transport Measurements
 - 注目論文：arXiv:1812.11136（N. Zhang, M. A. Zaeem, 2018）
+- DOI（arXiv版）　[10.48550/arXiv.1812.11136](https://doi.org/10.48550/arXiv.1812.11136)
+- ライセンス（[arXiv:1812.11136v1](https://arxiv.org/abs/1812.11136v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：6本
 
 ---
@@ -41,6 +43,10 @@ YSTZは変態靭化と形状記憶効果を兼ね備えるユニークな材料�
 ## 3. 注目論文の核心
 
 **Zhang & Zaeem（2018, arXiv:1812.11136）「Nanoscale Self-Healing Mechanisms in Shape Memory Ceramics」**
+
+![亀裂周辺に生じた変態ひずみが亀裂面を閉じる向きに作用する条件を考える。](figures/1812.11136/review-2026-04_self-healing-ceramic.svg)
+
+亀裂周辺に生じた変態ひずみが亀裂面を閉じる向きに作用する条件を考える。（[主論文](https://arxiv.org/abs/1812.11136v1)に基づく解説用の模式図）
 
 ### 何が解明されたか
 

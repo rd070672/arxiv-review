@@ -4,6 +4,8 @@
 - **トピック**: β-Ga₂O₃/4H-SiC界面における熱境界コンダクタンスの原子スケール制御
 - **タグ**: Phonons and Thermal Properties / Thermal Transport / Heterostructures / Machine Learning / Molecular Dynamics
 - **注目論文**: Yang, H. et al., "Atomic-scale order enables high thermal boundary conductance at β-Ga₂O₃/4H-SiC interfaces", arXiv:2604.15394 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.15394](https://doi.org/10.48550/arXiv.2604.15394)
+- ライセンス（[arXiv:2604.15394v1](https://arxiv.org/abs/2604.15394v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本
 
 ---
@@ -45,6 +47,10 @@ $$\text{BFOM} = \varepsilon_r \mu E_c^3$$
 ---
 
 ## 3. 注目論文の核心
+
+![酸化ガリウムと炭化ケイ素の接合で、界面近傍の配列と熱輸送の関係を比較する。](figures/2604.15394/review-2026-04_TBC-Ga2O3-SiC.svg)
+
+酸化ガリウムと炭化ケイ素の接合で、界面近傍の配列と熱輸送の関係を比較する。（[主論文](https://arxiv.org/abs/2604.15394v1)に基づく解説用の模式図）
 
 ### 何を問いとし、どう解いたか
 

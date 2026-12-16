@@ -4,6 +4,8 @@
 - トピック：複数機関にまたがる高エントロピー合金研究・材料文献解析を対象に、データを各拠点に置いたまま AIエージェントのコードのみを流通させる「near-data execution」原則にもとづく分散階層型 Agent-as-a-Service フレームワーク（OpenAaaS）の設計・実装・評価
 - タグ：Computation and Theory / Bulk Alloys; Devices and Functional Materials / Machine Learning; Inverse Design
 - 注目論文：[OpenAaaS: An Open Agent-as-a-Service Framework for Distributed Materials-Informatics Research (arXiv:2605.13618)](https://arxiv.org/abs/2605.13618)
+- DOI（arXiv版）　[10.48550/arXiv.2605.13618](https://doi.org/10.48550/arXiv.2605.13618)
+- ライセンス（[arXiv:2605.13618v1](https://arxiv.org/abs/2605.13618v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6本
 
 ---

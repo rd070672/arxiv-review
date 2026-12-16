@@ -4,6 +4,9 @@
 - トピック：遍歴強磁性体（Fe・Ni・Co）のマグノンスペクトル分類——線形応答時間依存密度汎関数理論（LR-TDDFT）による第一原理解析とスピンモデルへの接続
 - Electronic Structure, Magnetism and Spin, Magnons and Spin Dynamics, Bulk Alloys, First-Principles Calculations, Monte Carlo
 - 注目論文：Thorbjørn Skovhus, Thomas Olsen, "Classifying magnons in itinerant ferromagnets from linear response TDDFT: Fe, Ni and Co revisited," arXiv:2604.22484 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.22484](https://doi.org/10.48550/arXiv.2604.22484)
+- DOI（掲載誌）　[10.1103/z3hk-wrgl](https://doi.org/10.1103/z3hk-wrgl)
+- ライセンス（[arXiv:2604.22484v1](https://arxiv.org/abs/2604.22484v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7
 
 ---
@@ -41,6 +44,10 @@ Fe・Ni・Coのマグノン分散は1960〜70年代から中性子散乱実験�
 ---
 
 ## 3. 注目論文の核心
+
+![集団的な励起が電子の励起と重なると、鋭いモードとしての性質が弱まることがある。](figures/2604.22484/review-2026-04_first-principles-spin-monte-carlo.svg)
+
+集団的な励起が電子の励起と重なると、鋭いモードとしての性質が弱まることがある。（[主論文](https://arxiv.org/abs/2604.22484v1)に基づく解説用の模式図）
 
 ### 問い・動機
 

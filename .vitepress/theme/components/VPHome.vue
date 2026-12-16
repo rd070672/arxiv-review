@@ -27,13 +27,20 @@ import { VPHomeHero } from 'vitepress/theme'
     background-position: center, center, 66% center;
   }
 }
+@media (max-width: 639px) {
+  .home-hero-background {
+    /* Keep the bright center below the buttons on short screens. */
+    background-size: auto, auto, auto max(700px, 113%);
+    background-position: center, center, 66% top;
+  }
+}
 .home-hero-background :deep(.VPHomeHero) {
-  --vp-button-brand-bg: var(--vp-c-brand-1);
-  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
-  --vp-button-brand-active-bg: var(--vp-c-brand-1);
-  --vp-button-brand-text: var(--vp-c-bg);
-  --vp-button-brand-hover-text: var(--vp-c-bg);
-  --vp-button-brand-active-text: var(--vp-c-bg);
+  --vp-button-brand-bg: #2449bd;
+  --vp-button-brand-hover-bg: #3058d1;
+  --vp-button-brand-active-bg: #19399f;
+  --vp-button-brand-text: white;
+  --vp-button-brand-hover-text: white;
+  --vp-button-brand-active-text: white;
   --vp-button-alt-bg: #353535;
   --vp-button-alt-hover-bg: #484848;
   --vp-button-alt-active-bg: #282828;
@@ -42,6 +49,9 @@ import { VPHomeHero } from 'vitepress/theme'
   --vp-button-alt-active-text: white;
   padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + clamp(44px, 6vw, 80px));
   padding-bottom: clamp(32px, 4vw, 52px);
+}
+.home-hero-background :deep(.heading .text) {
+  margin-top: 1lh;
 }
 .home-hero-background :deep(.heading),
 .home-hero-background :deep(.tagline) {

@@ -7,6 +7,8 @@
   - sub-area: Surrogate Modeling; Defects and Impurities; Thin Films and Interfaces
   - method-tag: Machine Learning; Molecular Dynamics
 - **anchor論文**: [Prototype-Guided Latent Alignment for Data-Efficient Fine-Tuning of Molecular Foundation Models](https://arxiv.org/abs/2605.29969) (arXiv:2605.29969)
+- DOI（arXiv版）　[10.48550/arXiv.2605.29969](https://doi.org/10.48550/arXiv.2605.29969)
+- ライセンス（[arXiv:2605.29969v1](https://arxiv.org/abs/2605.29969v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 潜在空間でのプロトタイプアライメントは MLIP の OOD 汎化問題をどのように解決し、データ希少な fine-tuning シナリオで既存手法とどう違うのか。
 
@@ -61,6 +63,10 @@ Rushikesh Pawar・Harshit Rawat・Ayush Kumar・Phani Motamarri（Indian Institu
 ---
 
 ## 3. どこまで分かったのか
+
+![分子の表現を、少数の例から作った代表点との距離を利用して調整する。輪は代表点を示す。](figures/2605.29969/review-2026-05-30_prototype-guided-MLIP-finetuning.svg)
+
+分子の表現を、少数の例から作った代表点との距離を利用して調整する。輪は代表点を示す。（[主論文](https://arxiv.org/abs/2605.29969v1)に基づく解説用の模式図）
 
 ### 手法の強みと限界
 

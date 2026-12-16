@@ -4,6 +4,8 @@
 - **トピック**: LLM（大規模言語モデル）を活用した因果探索アルゴリズム（PCアルゴリズム・LiNGAM）とSTEMデータを統合し、強誘電体材料における構造・化学・分極の因果連鎖を有向非循環グラフ（DAG）として可視化する
 - **タグ**: Computation and Theory / Phase Transitions; Charge, Orbital, and Spin Order / Machine Learning; TEM
 - **注目論文**: Barakati et al., "Causal Discovery from Data Assisted by Large Language Models," *APL Machine Learning* **3**, 021904 (2025), arXiv:2503.13833
+- DOI（arXiv版）　[10.48550/arXiv.2503.13833](https://doi.org/10.48550/arXiv.2503.13833)
+- ライセンス（[arXiv:2503.13833v1](https://arxiv.org/abs/2503.13833v1)）　[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - **参照論文数**: 6
 
 ---

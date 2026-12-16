@@ -4,6 +4,9 @@
 - **トピック**: causal-ML-ferroelectric-switching
 - **タグ**: main-area: Computation and Theory / sub-area: Phase Transitions; Coupled-Field Response / method-tag: Machine Learning; First-Principles Calculations
 - **注目論文**: Ghosh et al., "Intervention Strategies for Polarization Switching in Hybrid Improper Ferroelectrics," arXiv:2512.02916 (2025)
+- DOI（arXiv版）　[10.48550/arXiv.2512.02916](https://doi.org/10.48550/arXiv.2512.02916)
+- DOI（掲載誌）　[10.1021/acs.chemmater.5c01737](https://doi.org/10.1021/acs.chemmater.5c01737)
+- ライセンス（[arXiv:2512.02916v1](https://arxiv.org/abs/2512.02916v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6
 
 ---

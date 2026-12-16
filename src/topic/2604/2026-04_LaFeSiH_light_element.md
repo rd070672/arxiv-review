@@ -4,6 +4,8 @@
 - **トピック**: 鉄系化合物への軽元素侵入型添加（H・N・C）と物性変調——LaFeSiHの過水素化が提起する超伝導消滅・直方晶相安定化の問い
 - **タグ**: Superconductivity and Strongly Correlated Systems / Defects and Impurities; Low-Dimensional Materials / Neutron Scattering; First-Principles Calculations
 - **注目論文**: arXiv:2604.20716 (M. F. Hansen et al., 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.20716](https://doi.org/10.48550/arXiv.2604.20716)
+- ライセンス（[arXiv:2604.20716v1](https://arxiv.org/abs/2604.20716v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 6本
 
 ---

@@ -74,5 +74,7 @@ export function labelArticle(source, slug) {
     if (bullet) lines.splice(meta+1, 0, bullet + row)
     else lines.splice(meta >= 0 ? meta+1 : Math.max(0, top.findIndex(l => l.startsWith('# '))+1), 0, '', row, '')
   }
+  const heading = lines.findIndex(line => line.startsWith('# '))
+  lines.splice(heading + 1, 0, '', '<ArticleHeart />', '')
   return lines.join('\n')
 }

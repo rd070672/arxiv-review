@@ -4,6 +4,8 @@
 - トピック：熱電材料探索を駆動する生成モデル時代における格子熱伝導率予測の代理モデル評価と汎化限界の体系的解析
 - タグ：Phonons and Thermal Properties / Thermal Transport; Thermoelectric Conversion / Machine Learning; Surrogate Modeling
 - 注目論文：[Fast and Accurate Prediction of Lattice Thermal Conductivity via Machine Learning Surrogates](https://arxiv.org/abs/2605.11610)（Zeyu Wang, Shuya Yamazaki et al., 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2605.11610](https://doi.org/10.48550/arXiv.2605.11610)
+- ライセンス（[arXiv:2605.11610v1](https://arxiv.org/abs/2605.11610v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6本
 
 ---

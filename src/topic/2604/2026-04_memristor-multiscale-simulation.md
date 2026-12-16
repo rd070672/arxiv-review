@@ -4,6 +4,9 @@
 - **トピック**: CBRAM（伝導性架橋型抵抗変化メモリ）のマルチスケール計算による設計・解析
 - **タグ**: Computation and Theory / Devices and Functional Materials / Thin Films and Interfaces / Multiscale Computation; Surrogate Modeling; First-Principles Calculations
 - **注目論文**: Jan Aeschlimann et al., "Multiscale Modeling of Metal/Oxide/Metal Conductive Bridging Random Access Memory Cells: from Ab Initio to Finite Element Calculations," arXiv:2602.10034 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2602.10034](https://doi.org/10.48550/arXiv.2602.10034)
+- DOI（掲載誌）　[10.1103/PhysRevApplied.19.024058](https://doi.org/10.1103/PhysRevApplied.19.024058)
+- ライセンス（[arXiv:2602.10034v1](https://arxiv.org/abs/2602.10034v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6本
 
 ---

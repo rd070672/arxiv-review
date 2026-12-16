@@ -4,6 +4,8 @@
 - トピック：FeCo合金の合金化によるインターフェース・スピン軌道相互作用のチューニングと超低磁気ダンピングの実現
 - タグ：Magnetism and Spin / Thin Films and Interfaces / Spin-Orbit Interaction / Iron Loss and Energy Dissipation / Transport Measurements / First-Principles Calculations
 - 注目論文：Lao et al., "Alloying Controlled Tuning of Interfacial Spin Orbit Interaction and Magnetic Damping in Crystalline FeCo Alloys," arXiv:2603.27307 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.27307](https://doi.org/10.48550/arXiv.2603.27307)
+- ライセンス（[arXiv:2603.27307v1](https://arxiv.org/abs/2603.27307v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

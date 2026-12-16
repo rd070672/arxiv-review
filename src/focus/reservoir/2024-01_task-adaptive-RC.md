@@ -3,7 +3,9 @@
 - **執筆日**: 2026-05-20
 - **トピック**: task-adaptive-RC
 - **タグ**: スキルミオン, リザバーコンピューティング, ニューロモルフィックコンピューティング, キラル磁性体, スピン波, Cu₂OSeO₃, 磁気相図, マテリアルズインフォマティクス
-- **注目論文**: Lee, O. et al. "Task-adaptive physical reservoir computing." *Nature Materials* **23**, 79–87 (2024). https://doi.org/10.1038/s41563-023-01698-8
+- **注目論文**: Lee, O. et al. "Task-adaptive physical reservoir computing." *Nature Materials* **23**, 79–87 (2024).
+- DOI（掲載誌）　[10.1038/s41563-023-01698-8](https://doi.org/10.1038/s41563-023-01698-8)
+- ライセンス（掲載誌版）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **関連論文数**: 10
 - **対象分野**: 物性物理・スピントロニクス・ニューロモルフィックコンピューティング・マテリアルズインフォマティクス
 

@@ -4,6 +4,8 @@
 - トピック：長距離相互作用をもつスピン-1ハイゼンベルク鎖におけるハルデン相からネール相への量子相転移と，エンタングルメントエントロピー・二部分ゆらぎが明らかにする非共形スケーリング則
 - タグ：Computation and Theory / Spin Liquids and Quantum Many-Body Systems / Phase Transitions / Monte Carlo
 - 注目論文：arXiv:2604.20831 — Chau, Zhao, Laflorencie, Meng (2026)「Unconventional Quantum Criticality in Long-Range Spin-1 Chains: Insights from Entanglement Entropy and Bipartite Fluctuations」
+- DOI（arXiv版）　[10.48550/arXiv.2604.20831](https://doi.org/10.48550/arXiv.2604.20831)
+- ライセンス（[arXiv:2604.20831v3](https://arxiv.org/abs/2604.20831v3)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6本（注目論文1本＋関連論文5本）
 
 ---

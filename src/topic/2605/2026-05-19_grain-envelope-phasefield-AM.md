@@ -4,6 +4,8 @@
 - トピック：粉末床溶融結合型積層造形（PBF-AM）における多結晶凝固の中スケールシミュレーション——粒状エンベロープモデルとフェーズフィールド前面伝播法の統合
 - タグ：Computation and Theory / Phase Transitions; Nonequilibrium and Dynamic Response; Thin Films and Interfaces / Phase-Field Method; Multiscale Computation; Molecular Dynamics
 - 注目論文：M. Uddagiri, P. Antala, I. Steinbach, "Phase field as a front propagation method for modeling grain growth in additive manufacturing," arXiv:2603.06627 (2026). [https://arxiv.org/abs/2603.06627](https://arxiv.org/abs/2603.06627)
+- DOI（arXiv版）　[10.48550/arXiv.2603.06627](https://doi.org/10.48550/arXiv.2603.06627)
+- ライセンス（[arXiv:2603.06627v1](https://arxiv.org/abs/2603.06627v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 
 ---

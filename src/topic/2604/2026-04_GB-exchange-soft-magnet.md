@@ -4,6 +4,9 @@
 - トピック：粒界の原子構造が磁気交換パラメータに与える影響と，鉄系軟磁性材料における保磁力・磁壁ピン止めへの示唆
 - タグ：Magnetism and Spin / Magnetic Domains and Domain Walls; Iron Loss and Energy Dissipation / First-Principles Calculations; Monte Carlo
 - 注目論文：arXiv:2604.10489 — "The effect of grain boundaries on magnetic exchange interactions in iron" (M. Zelený et al., 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.10489](https://doi.org/10.48550/arXiv.2604.10489)
+- DOI（掲載誌）　[10.1088/1361-6463/ae84dc](https://doi.org/10.1088/1361-6463/ae84dc)
+- ライセンス（[arXiv:2604.10489v2](https://arxiv.org/abs/2604.10489v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本（注目論文1本 + 関連6本）
 
 ---

@@ -4,6 +4,8 @@
 
 - 執筆日　2026-12-16
 - 注目論文　[Subgap optical absorption via collective modes in flat-band superconductors](https://arxiv.org/abs/2612.22648)
+- DOI（arXiv版）　[10.48550/arXiv.2612.22648](https://doi.org/10.48550/arXiv.2612.22648)
+- ライセンス（[arXiv:2612.22648v1](https://arxiv.org/abs/2612.22648v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 著者　P. Virtanen、T. T. Heikkilä（ユヴァスキュラ大学 物理学科・ナノサイエンスセンター、フィンランド）、K. Kolář、P. Törmä（アールト大学理学部 応用物理学科、フィンランド）
 - タグ　平坦バンド超伝導、レゲットモード、ギャップ内光吸収、量子計量、ポテンシャル乱れ、光学伝導度
 - 参照論文　9本

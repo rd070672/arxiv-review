@@ -179,6 +179,27 @@
   .vp-doc .field-badge { font-size: .72rem; }
   .vp-doc .field-caption.sub { margin-left: .2em; }
 }
+/* Keep the last menu's accessible name and show its full label on mobile. */
+.VPNavBarMenu .VPNavBarMenuGroup:last-child .button .text {
+  font-size: 0;
+}
+.VPNavBarMenu .VPNavBarMenuGroup:last-child .button .text-icon {
+  display: none;
+}
+.VPNavBarMenu .VPNavBarMenuGroup:last-child .button .text::before {
+  content: '';
+  width: 4px;
+  height: 4px;
+  margin-inline: 8px;
+  border-radius: 50%;
+  background: currentColor;
+  box-shadow: -7px 0, 7px 0;
+}
+/* Keep one overflow menu at tablet widths. */
+@media (min-width: 768px) and (max-width: 1279px) {
+  .VPNavBar .VPNavBarExtra { display: none; }
+  .VPNavBar :is(.VPNavBarAppearance, .VPNavBarSocialLinks) { display: flex; }
+}
 @media (min-width: 768px) and (max-width: 1179px) {
   .VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink,.VPFlyout > button) {
     font-size: 13px;

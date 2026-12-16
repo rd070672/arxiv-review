@@ -4,6 +4,8 @@
 - トピック：温度勾配が絶縁体中に電気分極を生み出す「熱分極効果」の普遍性を実証し、フレクソ電気効果を介した熱力学的経路を明らかにする
 - タグ：Multiphysics and Coupled Phenomena / Coupled-Field Response; Phonons and Thermal Properties / Finite Element Method; Transport Measurements
 - 注目論文：[Observation of universal thermopolarization effect in insulators (arXiv:2605.17224)](https://arxiv.org/abs/2605.17224)
+- DOI（arXiv版）　[10.48550/arXiv.2605.17224](https://doi.org/10.48550/arXiv.2605.17224)
+- ライセンス（[arXiv:2605.17224v1](https://arxiv.org/abs/2605.17224v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 
 ---

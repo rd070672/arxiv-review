@@ -4,6 +4,8 @@
 - トピック: バンドギャップ予測グラフニューラルネットワークのDFTと実験汎化問題
 - タグ: Semiconductors and Electronic Materials / Charge, Orbital, and Spin Order; Defects and Impurities / Machine Learning; Surrogate Modeling
 - 注目論文: arXiv:2604.25568 — Wang et al., "Benchmarking bandgap prediction in semiconductors under experimental and realistic evaluation settings" (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.25568](https://doi.org/10.48550/arXiv.2604.25568)
+- ライセンス（[arXiv:2604.25568v1](https://arxiv.org/abs/2604.25568v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数: 6
 
 ---
@@ -37,6 +39,10 @@
 ## 3. 注目論文の核心
 
 WangらのRealMat-BaG論文 [arXiv:2604.25568] の核心は、**「実験的評価設定」と「現実的評価設定」という二つの新しい評価軸**を同時に導入し、GNNバンドギャップ予測の汎化能力を初めて系統的に定量化した点にある。
+
+![青は訓練、橙は評価用データを表す。未知の材料群への予測では、訓練データとの類似性が性能評価に影響する。](figures/2604.25568/review-2026-05_bandgap-GNN-benchmark.svg)
+
+青は訓練、橙は評価用データを表す。未知の材料群への予測では、訓練データとの類似性が性能評価に影響する。（[主論文](https://arxiv.org/abs/2604.25568v1)に基づく解説用の模式図）
 
 #### 従来評価の問題点
 

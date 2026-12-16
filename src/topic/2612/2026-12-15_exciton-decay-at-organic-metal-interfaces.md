@@ -4,6 +4,8 @@
 
 - 執筆日　2026-12-15
 - 注目論文　[Unveiling the ultrafast multicomponent decay dynamics of Frenkel excitons at an organic semiconductor/metal interface](https://arxiv.org/abs/2612.18786)
+- DOI（arXiv版）　[10.48550/arXiv.2612.18786](https://doi.org/10.48550/arXiv.2612.18786)
+- ライセンス（[arXiv:2612.18786v1](https://arxiv.org/abs/2612.18786v1)）　[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - 著者　Wibke Bronsch（Freie Universität Berlin 物理学部および Halle-Berlin-Regensburg Cluster of Excellence CCE、Elettra - Sincrotrone Trieste）、Kristof Zielke、Malte Wansleben、Sebastian Baum、Cornelius Gahl、Martin Weinelt（Freie Universität Berlin 物理学部および Halle-Berlin-Regensburg Cluster of Excellence CCE）、Ebrahim Ghanbari、Thorsten Wagner（Johannes Kepler University Linz 実験物理学研究所）
 - タグ　α-セキシチオフェン、金単結晶、有機半導体・金属界面、フレンケル励起子、励起子拡散、励起子同士の消滅、差分反射分光、時間分解二光子光電子分光
 - 参照論文　6本

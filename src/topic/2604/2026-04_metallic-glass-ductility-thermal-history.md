@@ -4,6 +4,8 @@
 - **トピック**: バルクメタリックガラスの延性-脆性転移と熱履歴・微量添加による構造制御
 - **タグ**: Structure and Microstructure / Defects and Impurities / Bulk Alloys / Molecular Dynamics / TEM
 - **注目論文**: Sun et al., "Linking Thermal History to Shear Band Interaction and Macroscopic Ductility in Metallic Glasses," arXiv:2512.20121 (2025)
+- DOI（arXiv版）　[10.48550/arXiv.2512.20121](https://doi.org/10.48550/arXiv.2512.20121)
+- ライセンス（[arXiv:2512.20121v1](https://arxiv.org/abs/2512.20121v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 6
 
 ---
@@ -41,6 +43,10 @@ Pd40Ni40P20などの基準組成にFeを数at.%添加すると脆化し、Coを�
 ---
 
 ## 3. 注目論文の核心
+
+![熱履歴に伴う構造の変化が、せん断帯の発生と相互作用を通じて延性に影響する。](figures/2512.20121/review-2026-04_metallic-glass-ductility-thermal-history.svg)
+
+熱履歴に伴う構造の変化が、せん断帯の発生と相互作用を通じて延性に影響する。（[主論文](https://arxiv.org/abs/2512.20121v1)に基づく解説用の模式図）
 
 ### 何を問い、どう調べたか
 

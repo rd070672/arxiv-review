@@ -4,6 +4,8 @@
 - **トピック**: エピタキシャル酸化ハフニウム（HfO₂）薄膜における二種類の強誘電相——菱面体晶 R 相（R3m）と極性斜方晶 OIII 相（Pca2₁）——の構造的同定と、強誘電性の物理的起源
 - **タグ**: Devices and Functional Materials / Thin Films and Interfaces; Phase Transitions / Synchrotron Measurements; First-Principles Calculations
 - **注目論文**: Johanna van Gent Gonzalez et al., "Disentangling the ferroelectric phases of epitaxial hafnia," arXiv:2604.15081 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.15081](https://doi.org/10.48550/arXiv.2604.15081)
+- ライセンス（[arXiv:2604.15081v1](https://arxiv.org/abs/2604.15081v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 6本
 
 ---

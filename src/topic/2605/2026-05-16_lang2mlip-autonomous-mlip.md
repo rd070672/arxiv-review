@@ -4,6 +4,8 @@
 - トピック: 大規模言語モデル（LLM）によるマルチエージェントシステムを用いた機械学習原子間ポテンシャルの自律的構築と、複雑な固体電解質界面系への応用
 - タグ: Computation and Theory / Surrogate Modeling; Inverse Design / Machine Learning; Molecular Dynamics
 - 注目論文: [Lang2MLIP: End-to-End Language-to-Machine Learning Interatomic Potential Development with Autonomous Agentic Workflows](https://arxiv.org/abs/2605.14527) (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2605.14527](https://doi.org/10.48550/arXiv.2605.14527)
+- ライセンス（[arXiv:2605.14527v1](https://arxiv.org/abs/2605.14527v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数: 8
 
 ---
@@ -49,6 +51,10 @@ Universal MLIP（MatterSim、MACE-MP-0など）の登場により、一つのモ
 ---
 
 ## 3. 注目論文の概説
+
+![対象とする物質や用途を指定し、学習に使っていない配置に対する予測を照合する。](figures/2605.14527/review-2026-05-16_lang2mlip-autonomous-mlip.svg)
+
+対象とする物質や用途を指定し、学習に使っていない配置に対する予測を照合する。（[主論文](https://arxiv.org/abs/2605.14527v1)に基づく解説用の模式図）
 
 ### 研究の背景と目的
 

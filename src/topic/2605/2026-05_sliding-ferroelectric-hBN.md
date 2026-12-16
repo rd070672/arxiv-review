@@ -4,6 +4,8 @@
 - **トピック**: 二次元スライディング強誘電体における超高速分極スイッチング機構の機械学習分子動力学による解明
 - **タグ**: Electronic Structure, Low-Dimensional Materials, Phase Transitions, Machine Learning, Molecular Dynamics
 - **注目論文**: arXiv:2604.27342（Wang, Chen, Mizoguchi, 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2604.27342](https://doi.org/10.48550/arXiv.2604.27342)
+- ライセンス（[arXiv:2604.27342v1](https://arxiv.org/abs/2604.27342v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7
 
 ---
@@ -38,6 +40,10 @@ h-BN（絶縁体）と MoS₂（半導体）、WTe₂（金属性半金属）で
 ## 3. 注目論文の核心
 
 Wang, Chen, Mizoguchi（arXiv:2604.27342, 2026年4月30日）は、「AB 積層二層 h-BN における電場駆動分極スイッチングを、機械学習ポテンシャルとグラフニューラルネットワークを組み合わせた完全データ駆動型 MD で初めて大規模に再現した」論文である。
+
+![ボルン有効電荷の予測精度と、経路積分から求めた分極の検証。](figures/2604.27342/source-1-fig2.png)
+
+原論文の図2　ボルン有効電荷の予測精度と、経路積分から求めた分極の検証。　Wang, Yinan、Chen, Poyen、Mizoguchi, Teruyasu、[arXiv:2604.27342v1](https://arxiv.org/abs/2604.27342v1)、[Fig. 2（PDF 8ページ）](https://arxiv.org/pdf/2604.27342v1#page=8)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
 
 **方法の革新性**
 

@@ -4,6 +4,9 @@
 - **トピック**: 反強磁性体におけるバルクハウゼンノイズ——弱いランダム場無秩序が誘起する磁化バーストのスケール不変性と多重フラクタル動力学
 - **タグ**: Magnetism and Spin / Magnetic Domains and Domain Walls; Nonequilibrium and Dynamic Response / Monte Carlo
 - **注目論文**: arXiv:2602.14713 — B. Tadić, "Antiferromagnetic Barkhausen noise induced by weak random-field disorder", *Phys. Rev. B* **113**, 104201 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2602.14713](https://doi.org/10.48550/arXiv.2602.14713)
+- DOI（掲載誌）　[10.1103/ym7r-kzdl](https://doi.org/10.1103/ym7r-kzdl)
+- ライセンス（[arXiv:2602.14713v1](https://arxiv.org/abs/2602.14713v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - **参照論文数**: 7
 
 ---

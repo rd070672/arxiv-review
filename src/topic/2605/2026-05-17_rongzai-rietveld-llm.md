@@ -4,6 +4,8 @@
 - トピック: 大規模言語モデルと専門知識ベースを組み合わせた中性子回折解析エージェントの設計と中性子散乱施設への実装
 - タグ: Measurement and Spectroscopy / Neutron Scattering / Machine Learning
 - 注目論文: Rongzai agent: A Large Language Model-Based Autonomous Assistant for Rietveld Refinement of Neutron Diffraction Data ([arXiv:2605.13911](https://arxiv.org/abs/2605.13911))
+- DOI（arXiv版）　[10.48550/arXiv.2605.13911](https://doi.org/10.48550/arXiv.2605.13911)
+- ライセンス（[arXiv:2605.13911v1](https://arxiv.org/abs/2605.13911v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数: 7本
 
 ---
@@ -44,6 +46,10 @@ opXRD（Hollarek et al., 2025）が構築した公開実験回折データベー
 実際の材料研究では、単相の試料を測定できるとは限らない。複数の結晶相が混在する多相試料、固溶体、アモルファス相を含む系、超構造相、さらには磁気構造が重畳した系など、現実の試料は多種多様な複雑さを持つ。多相試料のリートベルト精密化では、各相の構造モデルを同時に精密化しながら重量分率（weight fraction）も求める必要があり、パラメータ数は一段と増大する。また中性子回折特有の課題として、非干渉性散乱（incoherent scattering）によるフラットな背景の増大（特に水素を含む試料で顕著）や、低い散乱断面積による統計精度の制約もある。こうした複雑な系に対してAIが本当に専門家水準の判断を再現できるかどうかは、現時点では検証が不十分であり、今後の体系的評価が求められる。
 
 ## 3. 注目論文の概説
+
+![構造パラメータを更新し、測定と計算の整合性だけでなく得られた構造の妥当性も確かめる。](figures/2605.13911/review-2026-05-17_rongzai-rietveld-llm.svg)
+
+構造パラメータを更新し、測定と計算の整合性だけでなく得られた構造の妥当性も確かめる。（[主論文](https://arxiv.org/abs/2605.13911v1)に基づく解説用の模式図）
 
 ### 研究目的とシステムアーキテクチャ
 

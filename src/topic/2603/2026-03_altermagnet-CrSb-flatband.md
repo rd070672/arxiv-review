@@ -3,6 +3,8 @@
 - **執筆日**: 2026-03-28
 - **トピック**: 交替磁性・電荷-スピン秩序競合・フラットバンド・スピン-フォノン結合
 - **注目論文**: A. Korshunov et al., "Flat band driven competing charge and spin instabilities in the altermagnet CrSb," arXiv:2603.25317 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.25317](https://doi.org/10.48550/arXiv.2603.25317)
+- ライセンス（[arXiv:2603.25317v1](https://arxiv.org/abs/2603.25317v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 9 本
 
 ---

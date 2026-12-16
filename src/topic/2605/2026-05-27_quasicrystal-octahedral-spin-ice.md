@@ -4,6 +4,8 @@
 - 要旨：Tsai型1/1近似結晶Cd₆Tbにおいて、Ising的Tb³⁺磁気モーメントが傾いた頂点共有八面体ネットワーク上に配置し、2つの異なる伝播ベクトルを持つ非コプレーナーな多重k磁気秩序を形成することが中性子回折とミュオンスピン回転実験によって初めて解明された。注目すべき点は、全Tbモーメントの1/3のみが完全な長距離秩序を示し、残り2/3は磁気秩序と共存するマイクロ秒スケールのスピン揺らぎを示すという「磁気フラグメンテーション」の候補状態である。この発見は、準結晶に固有のイコサヘドラル幾何学が生む幾何学的フラストレーションにより、従来のパイロクロアスピンアイスとは異なる新しい「八面体スピンアイス」物理が準結晶関連材料で約20 Kという比較的高温で実現しうることを示す、初の実験的証拠として注目される。
 - タグ：Magnetism and Spin, Spin Liquids and Quantum Many-Body Systems, Low-Temperature Properties, Neutron Scattering, Extreme Condition Measurements
 - 注目論文：[arXiv:2605.26044](https://arxiv.org/abs/2605.26044) — Woodland et al., "Magnetic ground state of a prototype quasicrystal approximant: a candidate for octahedral spin ice physics" (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2605.26044](https://doi.org/10.48550/arXiv.2605.26044)
+- ライセンス（[arXiv:2605.26044v1](https://arxiv.org/abs/2605.26044v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7本
 
 ---
@@ -43,6 +45,10 @@
 ---
 
 ## 3. 注目論文の仮説と成果
+
+![頂点を共有する構造で競合する相互作用を考える。右は向きの自由度を示す例で、実測した磁気構造ではない。](figures/2605.26044/review-2026-05-27_quasicrystal-octahedral-spin-ice.svg)
+
+頂点を共有する構造で競合する相互作用を考える。右は向きの自由度を示す例で、実測した磁気構造ではない。（[主論文](https://arxiv.org/abs/2605.26044v1)に基づく解説用の模式図）
 
 ### 研究目的と材料系
 

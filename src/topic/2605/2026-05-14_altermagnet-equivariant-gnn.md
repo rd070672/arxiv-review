@@ -4,6 +4,8 @@
 - トピック：対称性に基づく深層学習が量子物質の未開拓相を体系的に探索する
 - タグ：Computation and Theory / Topological Properties; Magnetism and Spin / Machine Learning; First-Principles Calculations
 - 注目論文：[Machine Learning and Deep Learning in Quantum Materials: Symmetry, Topology, and the Rise of Altermagnets](https://arxiv.org/abs/2604.15985)（Hassani-Vasmejani et al., arXiv:2604.15985, 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2604.15985](https://doi.org/10.48550/arXiv.2604.15985)
+- ライセンス（[arXiv:2604.15985v1](https://arxiv.org/abs/2604.15985v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7
 
 ---

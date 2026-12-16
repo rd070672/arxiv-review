@@ -4,6 +4,8 @@
 - **トピック**: X線磁気円二色性（XMCD）・X線磁気線形二色性（XMLD）による交替磁性の実験検証
 - **タグ**: Magnetism and Spin / Charge, Orbital, and Spin Order; Spin-Orbit Interaction / Synchrotron Measurements; First-Principles Calculations
 - **注目論文**: Zezhong Li et al., "X-ray magnetic circular dichroism evidence of intrinsic d-wave altermagnetism in rutile-structure NiF₂," arXiv:2603.03694 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.03694](https://doi.org/10.48550/arXiv.2603.03694)
+- ライセンス（[arXiv:2603.03694v1](https://arxiv.org/abs/2603.03694v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照関連論文数**: 8
 
 ---
@@ -35,6 +37,10 @@
 ---
 
 ## 3. 注目論文の核心：何が前進し、何がまだ仮説か
+
+![磁化の総和と左右の円偏光に対する吸収差は異なる量であり、磁気対称性との対応を調べる。](figures/2603.03694/review-2026-03_XMCD-altermagnetism.svg)
+
+磁化の総和と左右の円偏光に対する吸収差は異なる量であり、磁気対称性との対応を調べる。（[主論文](https://arxiv.org/abs/2603.03694v1)に基づく解説用の模式図）
 
 ### それ以前には何が分かっていたか
 
@@ -110,13 +116,13 @@ Ishiiらのヘマタイト研究[2603.00442]は異なる戦略で分離問題に
 
 2025年にYamasakiら[2504.16461]が整備した一般化総和則の枠組みは、こうした実験的知見の理論的基盤を与える。彼らは「スピンのない（spinless）多極子」と「スピンを持つ（spinful）多極子」の完全基底を用いてXMCDとXMLDの総和則を再定式化した。この枠組みによれば、従来の総和則における ⟨T_z⟩ 項（異方的磁気双極子）は磁気多極子展開の中で自然に導出され、交替磁性のXMCDは「励起状態の磁気双極子モーメント」として表現できる。これはXMCDが「基底状態の正味の磁化」ではなく「励起状態の磁気多極子」を測定していることを意味する。
 
-![ヘマタイトの結晶・磁気構造とXMCDスペクトル（arXiv:2603.00442, CC BY 4.0）](figures/2603.00442/Fig1_crystal_magnetic_structure.png)
+![ヘマタイトの結晶・磁気構造とXMCDスペクトル（arXiv:2603.00442v1, CC BY 4.0）](figures/2603.00442/Fig1_crystal_magnetic_structure.png)
 
-*図1：ヘマタイトα-Fe₂O₃の結晶構造と磁気構造。ネールベクトルの向きの違い（N∥[1̄10]とN∥[11̄2]）に対応して異なる磁気点群（2′/m′と2/m）を持つ。（出典：Ishiiら[2603.00442], CC BY 4.0）*
+*図1：ヘマタイトα-Fe₂O₃の結晶構造と磁気構造。ネールベクトルの向きの違い（N∥[1̄10]とN∥[11̄2]）に対応して異なる磁気点群（2′/m′と2/m）を持つ。（出典：Ishiiら、[arXiv:2603.00442v1](https://arxiv.org/abs/2603.00442v1)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）*
 
-![ヘマタイトのXASおよびXMCDスペクトル（arXiv:2603.00442, CC BY 4.0）](figures/2603.00442/Fig2_XAS_XMCD_spectra.png)
+![ヘマタイトのXASおよびXMCDスペクトル（arXiv:2603.00442v1, CC BY 4.0）](figures/2603.00442/Fig2_XAS_XMCD_spectra.png)
 
-*図2：ヘマタイトのFe L₂,₃端でのXASおよびXMCDスペクトル。特徴的な振動構造が交替磁性固有の信号であることを示す。（出典：Ishiiら[2603.00442], CC BY 4.0）*
+*図2：ヘマタイトのFe L₂,₃端でのXASおよびXMCDスペクトル。特徴的な振動構造が交替磁性固有の信号であることを示す。（出典：Ishiiら、[arXiv:2603.00442v1](https://arxiv.org/abs/2603.00442v1)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)）*
 
 ### 複数の物質系での整合性と矛盾点
 

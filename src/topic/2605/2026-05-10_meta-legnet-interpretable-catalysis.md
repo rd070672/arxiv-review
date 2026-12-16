@@ -4,6 +4,8 @@
 - トピック：解釈可能な機械学習による表面吸着エネルギー予測と触媒設計加速
 - タグ：Computation and Theory / Thin Films and Interfaces; Surrogate Modeling / Machine Learning; First-Principles Calculations
 - 注目論文：Meta-LegNet: A Transferable and Interpretable Framework for Surface Adsorption Prediction via Self-Defined Adsorption-Environment Learning (arXiv:2605.04102)
+- DOI（arXiv版）　[10.48550/arXiv.2605.04102](https://doi.org/10.48550/arXiv.2605.04102)
+- ライセンス（[arXiv:2605.04102v1](https://arxiv.org/abs/2605.04102v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7
 
 ---
@@ -49,6 +51,10 @@ OC20で学習したモデルがOC22（酸化物系）でそのまま高精度を
 ---
 
 ## 3. 注目論文の概説
+
+![吸着エネルギーの予測に対して、周囲の元素と局所配位のどちらが寄与するかを調べる。](figures/2605.04102/review-2026-05-10_meta-legnet-interpretable-catalysis.svg)
+
+吸着エネルギーの予測に対して、周囲の元素と局所配位のどちらが寄与するかを調べる。（[主論文](https://arxiv.org/abs/2605.04102v1)に基づく解説用の模式図）
 
 ### Meta-LegNetの問い
 

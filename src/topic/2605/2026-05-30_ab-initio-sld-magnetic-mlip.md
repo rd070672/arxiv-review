@@ -4,6 +4,8 @@
 - **要旨**: 磁性材料の機械学習ポテンシャル（magnetic MLIP）を正確に構築するためには、スピンと格子が強く結合した物理的に現実的な訓練データが必要である。本記事では、VASPに統合された完全第一原理スピン-格子動力学（SLD）フレームワークを提案した論文（arXiv:2605.01781）を核に、磁性 MLIP の訓練データ生成問題を起点として、この分野の現在地と今後の展望を論じる。
 - **タグ**: main-area: Computation and Theory / sub-area: Magnetism and Spin; Molecular Dynamics; Machine Learning Interatomic Potential / method-tag: Constrained-Moment DFT; Spin-Lattice Dynamics; Machine Learning
 - **anchor 論文**: [A Fully Ab-Initio Spin-Lattice Dynamics Framework for Magnetic Materials](https://arxiv.org/abs/2605.01781) (arXiv:2605.01781, cond-mat.mtrl-sci, 2026-05-03)
+- DOI（arXiv版）　[10.48550/arXiv.2605.01781](https://doi.org/10.48550/arXiv.2605.01781)
+- ライセンス（[arXiv:2605.01781v1](https://arxiv.org/abs/2605.01781v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7 本
 - **この記事の中心的な問い**: 磁性材料の機械学習ポテンシャルを「物理的に信頼できる」ものにするためには、どのような訓練データが必要か。第一原理スピン-格子動力学はその答えを与えるのか。
 
@@ -44,6 +46,10 @@ arXiv:2605.01781 "A Fully Ab-Initio Spin-Lattice Dynamics Framework for Magnetic
 ## 3. どこまで分かったのか
 
 本論文の主要な結論は、技術的には比較的堅固な基盤の上に立っている。拘束磁気モーメント DFT 自体は、量子化学・物性物理の計算で 10 年以上使われてきた確立された手法であり、VASP への統合実装も既存の枠組みの自然な拡張である。4 材料での検証も、強磁性、非共線反強磁性、フラストレーション系という多様なケースをカバーしており、特定の材料系への過適合という懸念は少ない。
+
+![スピンの向きと原子位置をともに時間発展させる。色はスピンの向き、破線の円は変位前の位置を示す。](figures/2605.01781/review-2026-05-30_ab-initio-sld-magnetic-mlip.svg)
+
+スピンの向きと原子位置をともに時間発展させる。色はスピンの向き、破線の円は変位前の位置を示す。（[主論文](https://arxiv.org/abs/2605.01781v1)に基づく解説用の模式図）
 
 BiFeO₃ での訓練データ比較実験は特に説得力がある。同じ 600 個の原子配置を使って、訓練データのスピン配置だけを「物理的に相関したもの（SLD 由来）」か「ランダムなもの」かで切り替えるという制御実験であり、他の条件を同一にした比較である。エネルギー MAE の 1 桁改善はこの文脈では非常に大きな改善であり、訓練データの質が予測精度に決定的な影響を与えることを示している。
 

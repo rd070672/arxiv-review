@@ -1,9 +1,12 @@
 # フォノン水力学的熱流の指標：Fourier則を超える熱輸送
 
 - 執筆日：2026-05-24
-- 要旨：固体中の熱を担うフォノンが粘性流体のように集団ドリフトする「フォノン水力学」は、グラファイトでの室温第二音速観測を機に急速に注目を集めている。本稿では、第一原理計算から得られる熱伝導率比 $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$ がフォノン水力学の低コスト指標として機能することを示したMalviya & Ravichandran (arXiv:2605.17947, 2026) を核に、関連する実験・理論・計算の研究を統合的に読み解く。従来のRTAおよびCallaway近似がフォノン水力学を系統的に過小評価すること、BZサンプリング収束が指標の定量的信頼性に直結することを整理し、新材料探索・デバイス応用・2D系への展開という観点から今後の課題を論じる。
+- 要旨：固体中の熱を担うフォノンが粘性流体のように集団ドリフトする「フォノン水力学」は、グラファイトでの室温第二音速観測を機に急速に注目を集めている。本稿では、第一原理計算から得られる熱伝導率比 $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$ がフォノン水力学の低コスト指標として機能することを示したMalviya & Ravichandran (arXiv:2605.17947v1, 2026) を核に、関連する実験・理論・計算の研究を統合的に読み解く。従来のRTAおよびCallaway近似がフォノン水力学を系統的に過小評価すること、BZサンプリング収束が指標の定量的信頼性に直結することを整理し、新材料探索・デバイス応用・2D系への展開という観点から今後の課題を論じる。
 - タグ：Phonons and Thermal Properties, Thermal Transport, First-Principles Calculations
-- 注目論文：Malviya & Ravichandran, "Indicators for phonon hydrodynamics from first principles predictions of thermal conductivity," [arXiv:2605.17947](https://arxiv.org/abs/2605.17947) (2026)
+- 注目論文：Malviya & Ravichandran, "Indicators for phonon hydrodynamics from first principles predictions of thermal conductivity," [arXiv:2605.17947v1](https://arxiv.org/abs/2605.17947v1) (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2605.17947](https://doi.org/10.48550/arXiv.2605.17947)
+- ライセンス（[arXiv:2605.17947v1](https://arxiv.org/abs/2605.17947v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 図の出典　主論文の図は初版（v1）の利用条件に基づく。
 - 参照論文数：8本
 
 ---
@@ -22,7 +25,7 @@ $$\mathbf{J} = -\kappa \nabla T$$
 
 この急速な進展の背後には二つの強いドライビングフォースがある。第一は、低消費電力・高集積電子デバイスにおける熱管理問題の深刻化であり、ナノスケールでは従来のFourier則に基づく熱設計が限界を迎えている。第二は、高性能計算機の発展による第一原理フォノン輸送計算の実用化であり、材料をゼロから計算で設計する「熱伝導設計」が現実的な選択肢となった。
 
-グラファイトでの発見は、同種の現象を示す新材料の探索を強く動機付けた。しかし「この材料はフォノン水力学を示すか？」を第一原理計算から事前判定するための計算指標が未整備であったことが、大規模スクリーニングの障壁となっていた。この問題に正面から取り組んだのが今回の注目論文（arXiv:2605.17947）であり、第一原理計算から得られる低コストの水力学指標を提案している。
+グラファイトでの発見は、同種の現象を示す新材料の探索を強く動機付けた。しかし「この材料はフォノン水力学を示すか？」を第一原理計算から事前判定するための計算指標が未整備であったことが、大規模スクリーニングの障壁となっていた。この問題に正面から取り組んだのが今回の注目論文（arXiv:2605.17947v1）であり、第一原理計算から得られる低コストの水力学指標を提案している。
 
 ---
 
@@ -42,7 +45,7 @@ $$\kappa_\mathrm{RTA} = \frac{1}{V}\sum_\lambda C_{0\lambda} v_\lambda^2 \tau_\l
 
 ここで $V$ は結晶体積、$C_{0\lambda}$ は体積比熱、$v_\lambda$ は群速度、$\tau_\lambda$ は緩和時間である。N散乱は準運動量を保存するため本来は熱抵抗に直接貢献しないが、RTAではN散乱をU散乱と同様に「抵抗的」として扱う。その結果、N散乱が支配的な超高熱伝導材料（ダイヤモンド、cBN、グラファイト等）での $\kappa$ を大幅に過小評価する。
 
-Callaway近似は N散乱とU散乱の散乱行列を分離し、ドリフト項を修正した半近似的手法である。しかし Callaway 近似もやはり衝突行列の対角成分のみに依存する構造を持つため、off-diagonal 要素が生み出す集団ドリフトモードを正確に捉えられない。Malviya & Ravichandran（PRB 2023）はボロンヒ素（BAs）・ボロンアンチモナイド（BSb）での計算で Callaway 近似が質的に誤った予測を与えることを示しており、arXiv:2605.17947 はこの認識をさらに広い文脈で深化させた。
+Callaway近似は N散乱とU散乱の散乱行列を分離し、ドリフト項を修正した半近似的手法である。しかし Callaway 近似もやはり衝突行列の対角成分のみに依存する構造を持つため、off-diagonal 要素が生み出す集団ドリフトモードを正確に捉えられない。Malviya & Ravichandran（PRB 2023）はボロンヒ素（BAs）・ボロンアンチモナイド（BSb）での計算で Callaway 近似が質的に誤った予測を与えることを示しており、arXiv:2605.17947v1 はこの認識をさらに広い文脈で深化させた。
 
 ### 材料スクリーニングのための計算指標の欠如
 
@@ -56,7 +59,7 @@ Callaway近似は N散乱とU散乱の散乱行列を分離し、ドリフト項
 
 ## 3. 注目論文の概説
 
-**論文情報：** Malviya, N. & Ravichandran, N.K., "Indicators for phonon hydrodynamics from first principles predictions of thermal conductivity," arXiv:2605.17947, cond-mat.mtrl-sci (2026). ライセンス：CC BY 4.0。
+**論文情報：** Malviya, N. & Ravichandran, N.K., "Indicators for phonon hydrodynamics from first principles predictions of thermal conductivity," arXiv:2605.17947v1, cond-mat.mtrl-sci (2026). ライセンス：CC BY 4.0。
 
 ### 研究目的と対象材料
 
@@ -84,7 +87,7 @@ $$\frac{v_\lambda \cdot \nabla f^0_\lambda}{f^0_\lambda(f^0_\lambda+1)} = -\sum_
 
 ![Figure 1: 10BP at 50K, BZ grid dependence](figures/2605.17947/fig1.png)
 
-*図1（arXiv:2605.17947 Fig. 1、CC BY 4.0）：(a) $^{10}$BP at 50 K での熱伝導率 $\kappa$ vs. BZグリッドサイズ。Full LPBEは粗いグリッドで収束せず、値もRTA・Callawayを大幅に上回る。(b) 衝突行列固有モードの $\kappa$ への累積寄与。粗いグリッドの full LPBE ではドリフト的固有モード（小さい固有値）への集中が著しい。*
+*図1（arXiv:2605.17947v1 Fig. 1、CC BY 4.0）：(a) $^{10}$BP at 50 K での熱伝導率 $\kappa$ vs. BZグリッドサイズ。Full LPBEは粗いグリッドで収束せず、値もRTA・Callawayを大幅に上回る。(b) 衝突行列固有モードの $\kappa$ への累積寄与。粗いグリッドの full LPBE ではドリフト的固有モード（小さい固有値）への集中が著しい。*
 
 Fig. 1(a) は $^{10}$BP at 50 K において、BZグリッドサイズに対する三種解法の $\kappa$ の変化を示す。RTA と Callaway 近似は $17^3$ という粗いグリッドですでに収束しているのに対し、full LPBE は $35^3$ でもなお収束途上であり、かつその値はRTA・Callaway の2〜3倍以上に達する。この差は、非対角要素が生み出す集団ドリフトモードをRTA・Callawayが見落としていることによる。
 
@@ -94,7 +97,7 @@ Fig. 1(b) では、衝突行列 $\Omega$ の固有値に対する $\kappa_\mathr
 
 ![Figure 2: Indicator ratio for 3D materials](figures/2605.17947/fig2.png)
 
-*図2（arXiv:2605.17947 Fig. 2、CC BY 4.0）：(a) Si at 60 K、$^{10}$BP at 50・60 K、同位体富化ダイヤモンド at 80・100 K について、BZグリッドサイズ vs. $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$。収束値が大きいほど水力学的輸送が強い。(b) BZグリッド収束後の固有スペクトル解析。*
+*図2（arXiv:2605.17947v1 Fig. 2、CC BY 4.0）：(a) Si at 60 K、$^{10}$BP at 50・60 K、同位体富化ダイヤモンド at 80・100 K について、BZグリッドサイズ vs. $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$。収束値が大きいほど水力学的輸送が強い。(b) BZグリッド収束後の固有スペクトル解析。*
 
 Fig. 2(a) が本論文の最重要図である。Siでは $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA} \approx 1$（拡散的輸送）であるのに対し、$^{10}$BP (60 K) と富化ダイヤモンド (100 K) ではこの比が $\sim 4$ に達する。BZグリッドを細かくするとこの比は収束値に向けて減少する。収束値が大きいほど、その材料・温度での水力学的輸送が強いことを示す。
 
@@ -104,7 +107,7 @@ Fig. 2(b) では固有スペクトルとの対応を示す。$\kappa_\mathrm{LPB
 
 ![Figure 3: 2D graphene results](figures/2605.17947/fig3.png)
 
-*図3（arXiv:2605.17947 Fig. 3、CC BY 4.0）：懸架単層グラフェン at 150 K・200 K での $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$ と固有スペクトル。フレキシュラルフォノンの anharmonic renormalization を含めると比率が大幅に増大する。*
+*図3（arXiv:2605.17947v1 Fig. 3、CC BY 4.0）：懸架単層グラフェン at 150 K・200 K での $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$ と固有スペクトル。フレキシュラルフォノンの anharmonic renormalization を含めると比率が大幅に増大する。*
 
 Fig. 3 は懸架単層グラフェンでの結果を示す。フレキシュラル（面外）フォノン（ZAモード）の anharmonic renormalization を含めると、150 K・200 K のいずれでも $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$ が大きく、強い水力学的特性を示す。繰り込みを含まない場合には大幅に異なる結果が得られており、2D材料では flexural phonon の特殊な分散関係と繰り込み効果の正確な取り扱いが不可欠である。
 
@@ -144,9 +147,9 @@ Machida et al.（arXiv:2402.14870, 2024）は、黒リン（BP）・アンチモ
 
 Kremeyer et al.（arXiv:2310.18793, 2024）は超高速電子散漫散乱（Ultrafast Electron Diffuse Scattering, UEDS）を用いたフォノン輸送の新プローブ手法を提案した。UEDSは時間・運動量・フォノン分枝の分解能をもち、グラファイトでのBTE計算と組み合わせることで弾道的・拡散的・水力学的輸送の各状態でのフォノン占有数の時間変化を計算できる。この手法は collision matrix の固有スペクトルと実験を直接対応付ける新たな診断ツールとして期待される。
 
-### arXiv:2605.17947 の位置づけ
+### arXiv:2605.17947v1 の位置づけ
 
-この研究史の中で arXiv:2605.17947 は以下のように位置づけられる。グラファイト実験（Huberman 2019, Ding 2022, Xie 2026）が提起した「次の候補材料は何か？」という問いに計算的に応答しようとする。Callaway近似の限界（Malviya & Ravichandran, PRB 2023）という先行知見を出発点に、より広い材料・温度への一般化を試みる。固有スペクトル解析という高コスト手法を、計算コストの低い $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$ 比に対応付けるという概念的進歩を達成する。
+この研究史の中で arXiv:2605.17947v1 は以下のように位置づけられる。グラファイト実験（Huberman 2019, Ding 2022, Xie 2026）が提起した「次の候補材料は何か？」という問いに計算的に応答しようとする。Callaway近似の限界（Malviya & Ravichandran, PRB 2023）という先行知見を出発点に、より広い材料・温度への一般化を試みる。固有スペクトル解析という高コスト手法を、計算コストの低い $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$ 比に対応付けるという概念的進歩を達成する。
 
 ---
 
@@ -300,7 +303,7 @@ $\mathbf{G} \neq \mathbf{0}$ の場合が Umklapp（U）散乱である（"Umkla
 
 ## 参考論文一覧
 
-1. Malviya, N. & Ravichandran, N.K., "Indicators for phonon hydrodynamics from first principles predictions of thermal conductivity," cond-mat.mtrl-sci (2026). [arXiv:2605.17947](https://arxiv.org/abs/2605.17947) **【注目論文】** 第一原理計算から $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$ をフォノン水力学の低コスト指標として提案した論文。
+1. Malviya, N. & Ravichandran, N.K., "Indicators for phonon hydrodynamics from first principles predictions of thermal conductivity," cond-mat.mtrl-sci (2026). [arXiv:2605.17947v1](https://arxiv.org/abs/2605.17947v1) **【注目論文】** 第一原理計算から $\kappa_\mathrm{LPBE}/\kappa_\mathrm{RTA}$ をフォノン水力学の低コスト指標として提案した論文。
 
 2. Huberman, S. et al., "Observation of second sound in graphite at temperatures above 100 K," Science 364, 375 (2019). [arXiv:1901.09160](https://arxiv.org/abs/1901.09160) グラファイトで100 K以上での第二音速を直接観測した実験的ランドマーク論文。
 

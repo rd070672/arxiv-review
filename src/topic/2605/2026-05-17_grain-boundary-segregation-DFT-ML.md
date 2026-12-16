@@ -4,6 +4,8 @@
 - トピック：フェライト系鉄鋼の粒界に偏析する軽元素（H、He、B、C、N、O、P、S）を密度汎関数理論で網羅的に計算し、粒界脆化／強化の機構を解明するとともに、機械学習ポテンシャルの訓練データ基盤を構築する試み
 - タグ：Electronic Structure / Defects and Impurities; Bulk Alloys / First-Principles Calculations; Machine Learning
 - 注目論文：Han Lin Mai et al., "Grain boundary segregation of light elements and their effects on cohesion in ferritic steels," arXiv:2605.01181 (2026) [https://arxiv.org/abs/2605.01181](https://arxiv.org/abs/2605.01181)
+- DOI（arXiv版）　[10.48550/arXiv.2605.01181](https://doi.org/10.48550/arXiv.2605.01181)
+- ライセンス（[arXiv:2605.01181v1](https://arxiv.org/abs/2605.01181v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

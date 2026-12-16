@@ -4,6 +4,8 @@
 - **要旨**: Eu₅Sn₂As₆というEu²⁺系Zintl半導体において、磁場印加により電気抵抗が最大60万%以上低下する「巨大磁気抵抗（CMR）」が実現することが明らかにされてきた。2026年5月に発表されたCairnsらの論文（arXiv:2605.06649）は、この現象の背後にあるフォノン熱伝導率の劇的な磁場依存性と磁気伸縮の測定を通じて、従来のダブル交換やヤーン・テラー機構とは全く異なる「交換ひずみ（exchange striction）」メカニズムの重要性を示した。スピン配置の縮退解消がフォノン散乱の減少と熱伝導率の回復をもたらすという新しい枠組みは、Eu系Zintl化合物全体にわたるCMRの統一的な理解への道を開く可能性がある。
 - **タグ**: Magnetism and Spin / Magnetostriction and Magnetoelasticity / High-Magnetic-Field Properties / Transport Measurements / Neutron Scattering
 - **注目論文**: [arXiv:2605.06649](https://arxiv.org/abs/2605.06649) — Cairns et al., "Colossal Magnetoresistance and Phonon Driven Exchange Dynamics in Eu₅Sn₂As₆" (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2605.06649](https://doi.org/10.48550/arXiv.2605.06649)
+- ライセンス（[arXiv:2605.06649v1](https://arxiv.org/abs/2605.06649v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本
 
 ---
@@ -37,6 +39,10 @@ Eu₅Sn₂As₆は、その複雑な非共線的反強磁性構造のため、�
 ---
 
 ## 3. 注目論文の仮説と成果
+
+![磁場によるスピン相関の変化が、伝導電子の散乱と電気抵抗にどう反映されるかを調べる。](figures/2605.06649/review-2026-05-28_phonon-driven-exchange-dynamics.svg)
+
+磁場によるスピン相関の変化が、伝導電子の散乱と電気抵抗にどう反映されるかを調べる。（[主論文](https://arxiv.org/abs/2605.06649v1)に基づく解説用の模式図）
 
 ### 研究目的と材料
 

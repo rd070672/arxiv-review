@@ -4,6 +4,9 @@
 - **トピック**: twisted-Fe3GeTe2-magic-angle-THE
 - **タグ**: Magnetism and Spin / Skyrmions; Low-Dimensional Materials / Transport Measurements
 - **注目論文**: arXiv:2603.14192 — "Emergent giant topological Hall effect in twisted Fe₃GeTe₂ metallic system", *Nature Communications* **17**, 2931 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.14192](https://doi.org/10.48550/arXiv.2603.14192)
+- DOI（掲載誌）　[10.1038/s41467-026-69454-5](https://doi.org/10.1038/s41467-026-69454-5)
+- ライセンス（[arXiv:2603.14192v1](https://arxiv.org/abs/2603.14192v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照関連論文数**: 6
 
 ---
@@ -42,6 +45,10 @@ Fe₃GeTe₂やFe₃GaTe₂は、理想的なバルク構造では空間群 $P6_
 ---
 
 ## 3. 注目論文の核心
+
+![層の局所的な重なり方と、非共線的な磁気構造に由来するホール応答との関係を調べる。](figures/2603.14192/review-2026-04_twisted-Fe3GeTe2-magic-angle.svg)
+
+層の局所的な重なり方と、非共線的な磁気構造に由来するホール応答との関係を調べる。（[主論文](https://arxiv.org/abs/2603.14192v1)に基づく解説用の模式図）
 
 ### 何が分かっていたか
 

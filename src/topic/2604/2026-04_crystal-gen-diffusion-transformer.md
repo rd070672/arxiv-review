@@ -4,6 +4,8 @@
 - **トピック**: crystal-generation-diffusion-transformer
 - **タグ**: Computation and Theory / Nanostructures; Phase Transitions / Machine Learning; Inverse Design
 - **注目論文**: Tin Hadži Veljković et al., "Crystalite: A Lightweight Transformer for Efficient Crystal Modeling," arXiv:2604.02270 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.02270](https://doi.org/10.48550/arXiv.2604.02270)
+- ライセンス（[arXiv:2604.02270v2](https://arxiv.org/abs/2604.02270v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照関連論文数**: 6
 
 ---
@@ -43,6 +45,10 @@
 ## 3. 注目論文の核心
 
 **Crystalite**（arXiv:2604.02270、Veljković et al., 2026）は、この3つの問いのうち特に①と②に正面から向き合い、「等変GNNなしで状態最先端の結晶生成が可能」という命題を実証した論文である。
+
+![拡散モデルの生成過程では、位置や元素の情報を段階的に復元して結晶候補を得る。](figures/2604.02270/review-2026-04_crystal-gen-diffusion-transformer.svg)
+
+拡散モデルの生成過程では、位置や元素の情報を段階的に復元して結晶候補を得る。（[主論文](https://arxiv.org/abs/2604.02270v2)に基づく解説用の模式図）
 
 ### アーキテクチャの概要
 

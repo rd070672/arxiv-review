@@ -4,6 +4,8 @@
 - **トピック:** 二層ニッケル酸化物（La₃Ni₂O₇）薄膜における3D ARPES測定が明らかにしたdz²軌道の三次元分散と強結合超伝導ギャップ
 - **タグ:** Superconductivity and Strongly Correlated Systems / Electronic Structure; Thin Films and Interfaces / Synchrotron Measurements; First-Principles Calculations
 - **注目論文:** "Three-Dimensional Electronic Structures in Superconducting Ruddlesden-Popper Bilayer Nickelate Films" (arXiv:2604.08430, 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.08430](https://doi.org/10.48550/arXiv.2604.08430)
+- ライセンス（[arXiv:2604.08430v2](https://arxiv.org/abs/2604.08430v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数:** 6本
 
 ---

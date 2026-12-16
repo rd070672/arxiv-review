@@ -4,6 +4,8 @@
 - **トピック**: スピン超固体相における巨大磁気熱量効果と金属系固体冷媒への展開
 - **タグ**: Magnetism and Spin / Phase Transitions; Spin Liquids and Quantum Many-Body Systems / Monte Carlo; Neutron Scattering
 - **注目論文**: Xi et al., "RKKY-dipolar Interactions and 3D Spin Supersolid on Stacked Triangular Lattice," arXiv:2603.24446 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.24446](https://doi.org/10.48550/arXiv.2603.24446)
+- ライセンス（[arXiv:2603.24446v1](https://arxiv.org/abs/2603.24446v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 8本
 
 ---

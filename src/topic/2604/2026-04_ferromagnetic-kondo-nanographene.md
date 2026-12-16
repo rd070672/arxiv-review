@@ -4,6 +4,8 @@
 - **トピック**: 強磁性近藤効果、多チャンネル近藤、ナノグラフェン分子スピン系
 - **タグ**: Superconductivity and Strongly Correlated Systems / Low-Temperature Properties; Low-Dimensional Materials / STM/STS
 - **注目論文**: E. Turco et al., "Observation of the Ferromagnetic 近藤 Effect," arXiv:2604.07174 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.07174](https://doi.org/10.48550/arXiv.2604.07174)
+- ライセンス（[arXiv:2604.07174v2](https://arxiv.org/abs/2604.07174v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 8
 
 ---

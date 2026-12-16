@@ -4,6 +4,9 @@
 - トピック：単層から バルクにかけて激変する VSe₂ の電荷密度波秩序を，複数のフォノン不安定性の競合という視点から統一的に理解する
 - タグ：Electronic Structure / Low-Dimensional Materials / Phase Transitions / First-Principles Calculations / Phonons and Thermal Properties
 - 注目論文：[Multiple Softening Q-vectors Driving a Cascade of CDW Phases in 1T-VSe₂ (arXiv:2605.13458)](https://arxiv.org/abs/2605.13458)
+- DOI（arXiv版）　[10.48550/arXiv.2605.13458](https://doi.org/10.48550/arXiv.2605.13458)
+- DOI（掲載誌）　[10.1016/j.mtphys.2026.102245](https://doi.org/10.1016/j.mtphys.2026.102245)
+- ライセンス（[arXiv:2605.13458v1](https://arxiv.org/abs/2605.13458v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7
 
 ---
@@ -47,6 +50,10 @@ VSe₂ 単層に固有の強磁性が存在するという理論予測（Mermin-
 ---
 
 ## 3. 注目論文の概説
+
+![異なる波数の格子振動が不安定になると、温度によって選ばれる変調の周期も変わり得る。](figures/2605.13458/review-2026-05-23_VSe2-CDW-cascade.svg)
+
+異なる波数の格子振動が不安定になると、温度によって選ばれる変調の周期も変わり得る。（[主論文](https://arxiv.org/abs/2605.13458v1)に基づく解説用の模式図）
 
 ### 研究目的と対象材料
 

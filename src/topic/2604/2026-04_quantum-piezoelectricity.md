@@ -4,6 +4,8 @@
 - トピック：共役ポリマーにおける巨大圧電効果に対する量子イオン揺らぎの影響
 - Multiphysics and Coupled Phenomena / Coupled-Field Response / Low-Dimensional Materials / First-Principles Calculations
 - 注目論文：arXiv:2603.14472（Villani, Monacelli, Barone, Mauri, 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2603.14472](https://doi.org/10.48550/arXiv.2603.14472)
+- ライセンス（[arXiv:2603.14472v1](https://arxiv.org/abs/2603.14472v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

@@ -4,6 +4,8 @@
 - トピック：機械学習による材料物性予測において、予測精度と解釈性を同時に実現するため、組成情報のみから解析的な数式を自動探索するシンボリック回帰フレームワークの最新展開
 - タグ：Computation and Theory / Surrogate Modeling / Machine Learning
 - 注目論文：Yang Huang, Jingrun Chen, "Composition-Weighted Symbolic Regression for General-Purpose Property Prediction," arXiv:2605.02267 (2026) [https://arxiv.org/abs/2605.02267]
+- DOI（arXiv版）　[10.48550/arXiv.2605.02267](https://doi.org/10.48550/arXiv.2605.02267)
+- ライセンス（[arXiv:2605.02267v1](https://arxiv.org/abs/2605.02267v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7
 
 ---

@@ -4,6 +4,9 @@
 - **トピック**: 強磁性薄膜における磁気弾性波の新機構と磁気弾性定数の第一原理計算・材料設計
 - **タグ**: Magnetism and Spin / Magnetostriction and Magnetoelasticity / Magnons and Spin Dynamics / Thin Films and Interfaces / First-Principles Calculations
 - **注目論文**: Yoshida et al., "Magnetoelastic Waves in Ferromagnetic Thin Films Mediated by Dipolar Interactions," arXiv:2604.22523 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.22523](https://doi.org/10.48550/arXiv.2604.22523)
+- DOI（掲載誌）　[10.35848/1347-4065/ae7521](https://doi.org/10.35848/1347-4065/ae7521)
+- ライセンス（[arXiv:2604.22523v2](https://arxiv.org/abs/2604.22523v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7
 
 ---

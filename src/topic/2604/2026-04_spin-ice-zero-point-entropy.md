@@ -4,6 +4,8 @@
 - **トピック**: spin-ice-zero-point-entropy
 - **タグ**: Magnetism and Spin / Spin Liquids and Quantum Many-Body Systems; Low-Temperature Properties / Extreme Condition Measurements
 - **注目論文**: Syzranov & Ramirez, "A footprint of zero-point entropy in higher-temperature magnetic thermodynamics," arXiv:2604.00115 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.00115](https://doi.org/10.48550/arXiv.2604.00115)
+- ライセンス（[arXiv:2604.00115v1](https://arxiv.org/abs/2604.00115v1)）　[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - **参照関連論文数**: 7本
 
 ---

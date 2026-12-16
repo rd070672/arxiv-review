@@ -7,6 +7,8 @@
   - sub-area: Phase Transitions; Nonequilibrium and Dynamic Response; Structure and Microstructure
   - method-tag: Machine Learning; Phase-Field Method; Surrogate Modeling
 - **anchor論文**: [Physics-informed operator learning for transferable energy-dissipative microstructure dynamics](https://arxiv.org/abs/2605.07279) (arXiv:2605.07279)
+- DOI（arXiv版）　[10.48550/arXiv.2605.07279](https://doi.org/10.48550/arXiv.2605.07279)
+- ライセンス（[arXiv:2605.07279v1](https://arxiv.org/abs/2605.07279v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 粗大化などエネルギー散逸的なミクロ組織ダイナミクスを物理法則の情報を使って学習するニューラル演算子はどのように設計すべきか、また従来手法との差はどこにあるか。
 
@@ -63,6 +65,10 @@ PFNet は以下の条件変化にわたって安定した自己回帰ロール�
 ---
 
 ## 3. どこまで分かったのか
+
+![微細組織の時間発展を予測するPFNetの構成。物理モデルの情報がどこで使われるかを示す。](figures/2605.07279/source-1-fig1.png)
+
+原論文の図1　微細組織の時間発展を予測するPFNetの構成。物理モデルの情報がどこで使われるかを示す。　Xiong, Jie、Wu, Yue、Zhou, Xuewei ほか、[arXiv:2605.07279v1](https://arxiv.org/abs/2605.07279v1)、[Fig. 1（PDF 8ページ）](https://arxiv.org/pdf/2605.07279v1#page=8)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
 
 ### 競合研究との比較
 

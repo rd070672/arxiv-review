@@ -4,6 +4,8 @@
 - **トピック**: photostriction-BaTiO3-thermalized-carriers
 - **タグ**: Multiphysics and Coupled Phenomena / Coupled-Field Response; Nonequilibrium Phase Transitions / First-Principles Calculations; Pump-Probe Measurements
 - **注目論文**: Vitali-Derrien et al., "Giant photostriction in lead-free ferroelectric stemming from photo-excited thermalized carriers," arXiv:2604.08218 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.08218](https://doi.org/10.48550/arXiv.2604.08218)
+- ライセンス（[arXiv:2604.08218v1](https://arxiv.org/abs/2604.08218v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6
 
 ---

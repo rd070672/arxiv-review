@@ -4,6 +4,9 @@
 - **トピック**: DMFTインピュリティソルバーのニューラルネットワークサロゲート
 - **タグ**: Computation and Theory / Spin Liquids and Quantum Many-Body Systems; Phase Transitions / Machine Learning; Surrogate Modeling
 - **注目論文**: Nain et al., "Neural network as low-cost surrogates for impurity solvers in quantum embedding methods," arXiv:2603.25557 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.25557](https://doi.org/10.48550/arXiv.2603.25557)
+- DOI（掲載誌）　[10.1103/9ndg-shty](https://doi.org/10.1103/9ndg-shty)
+- ライセンス（[arXiv:2603.25557v2](https://arxiv.org/abs/2603.25557v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6
 
 ---

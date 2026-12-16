@@ -4,6 +4,9 @@
 - **トピック**: ZIFの多形選択メカニズムを、機械学習分類器と反応性分子動力学シミュレーションを組み合わせて解明した研究
 - **タグ**: Materials Synthesis and Processing / Phase Transitions; Nanostructures / Machine Learning; Molecular Dynamics
 - **注目論文**: arXiv:2604.28106 — Emilio Méndez, Rocio Semino, "Machine Learning and Molecular Simulations Reveal Mechanisms of ZIFs Polymorph Selection" (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.28106](https://doi.org/10.48550/arXiv.2604.28106)
+- DOI（掲載誌）　[10.1002/smll.75427](https://doi.org/10.1002/smll.75427)
+- ライセンス（[arXiv:2604.28106v1](https://arxiv.org/abs/2604.28106v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 6
 
 ---

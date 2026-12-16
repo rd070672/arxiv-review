@@ -4,6 +4,8 @@
 - **トピック**: GST系（Ge₂Sb₂Te₅）相変化材料のアモルファス緩和と結晶化機構
 - **タグ**: Nonequilibrium and Dynamic Response / Phase Transitions; Nonequilibrium Phase Transitions / Molecular Dynamics; Machine Learning
 - **注目論文**: arXiv:2603.01559 — *Percolation-driven β-relaxation enables resonant acceleration of crystallization in amorphous phase-change materials*, Liu, Gao, Jiang, Zhou, Luebben, Zhao, Lu, Müller, Boettger, Wang, Yu & Wei (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.01559](https://doi.org/10.48550/arXiv.2603.01559)
+- ライセンス（[arXiv:2603.01559v1](https://arxiv.org/abs/2603.01559v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照関連論文数**: 8本
 
 ---
@@ -43,6 +45,10 @@ PCM デバイスの性能向上には、SET スイッチングをより速く・
 ---
 
 ## 3. 注目論文の核心：何が前進し、何がまだ仮説か
+
+![小さな原子集団の運動が空間的につながることと、結晶化の加速との関係を考える。](figures/2603.01559/review-2026-04_GST-beta-relaxation-percolation.svg)
+
+小さな原子集団の運動が空間的につながることと、結晶化の加速との関係を考える。（[主論文](https://arxiv.org/abs/2603.01559v1)に基づく解説用の模式図）
 
 ### β 緩和の発見以前と以後
 

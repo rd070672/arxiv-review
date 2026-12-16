@@ -4,6 +4,8 @@
 - トピック：組成加重シンボリック回帰による汎用材料特性予測
 - タグ：Computation and Theory / Semiconductors and Electronic Materials / Machine Learning / Surrogate Modeling
 - 注目論文：arXiv:2605.02267 "Composition-Weighted Symbolic Regression for General-Purpose Property Prediction"
+- DOI（arXiv版）　[10.48550/arXiv.2605.02267](https://doi.org/10.48550/arXiv.2605.02267)
+- ライセンス（[arXiv:2605.02267v1](https://arxiv.org/abs/2605.02267v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

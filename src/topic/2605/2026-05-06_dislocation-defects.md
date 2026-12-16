@@ -4,6 +4,9 @@
 - トピック：ペロブスカイト酸化物SrTiO3の転位コアにおける酸素空孔の動的進化と、イオン性結晶の塑性変形との内在的連成
 - タグ：Structure and Microstructure / Defects and Impurities; Phase Transitions / TEM; Molecular Dynamics
 - 注目論文：Kang et al., "Oxygen Vacancies at Dislocation Core Modulate Plasticity in Strontium Titanate", arXiv:2605.00801, Acta Materialia 313 (2026) 122283
+- DOI（arXiv版）　[10.48550/arXiv.2605.00801](https://doi.org/10.48550/arXiv.2605.00801)
+- DOI（掲載誌）　[10.1016/j.actamat.2026.122283](https://doi.org/10.1016/j.actamat.2026.122283)
+- ライセンス（[arXiv:2605.00801v1](https://arxiv.org/abs/2605.00801v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - 参照論文数：5
 
 ---
@@ -31,6 +34,10 @@
 ## 3. 注目論文の核心
 
 2026年5月にActa Materialiaに発表されたKangら（2605.00801）の研究は、SrTiO3単結晶の変形誘起転位ループに対して収差補正STEMとEELSを組み合わせ、転位コアの化学状態を原子分解能で直接観察した初めての研究として注目される。著者らは、機械的に誘起された⟨110⟩{1-10}転位ループにおいて、刃状（edge）転位コアの解離（dissociation）構造を明らかにし、さらに転位ループのグライド距離と酸素空孔密度の間に明確な相関を見出した。
+
+![格子面の終端付近で酸素空孔が転位の動きやすさに与える影響を調べる。破線の輪は空孔を表す。](figures/2605.00801/review-2026-05-06_dislocation-defects.svg)
+
+格子面の終端付近で酸素空孔が転位の動きやすさに与える影響を調べる。破線の輪は空孔を表す。（[主論文](https://arxiv.org/abs/2605.00801v1)に基づく解説用の模式図）
 
 具体的には、グライド距離が短い「短ループ」の刃状転位コアではTiが還元状態（Ti3+/Ti4+比が上昇）にあり、O欠乏が顕著であった。一方、より遠くまで滑った「長ループ」の刃状コアおよび螺旋（screw）成分は、バルクとほぼ同等の化学量論性を保っていた。この対比は、O欠乏が転位コアの平衡状態として決まるのではなく、転位の運動（グライド）過程において動的に生成されることを示唆している。
 

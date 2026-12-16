@@ -4,6 +4,8 @@
 - **トピック**：PINNs を用いたフォノンボルツマン輸送方程式の多重スケール求解と逆問題解析
 - **タグ**：Computation and Theory / Phonons and Thermal Properties / Nonequilibrium Phase Transitions / PINNs / Machine Learning / Surrogate Modeling
 - **注目論文**：Roberto Riganti, Luca Dal Negro, "A Unified Multiscale Auxiliary PINN Framework for Generalized Phonon Transport," arXiv:2603.28932 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.28932](https://doi.org/10.48550/arXiv.2603.28932)
+- ライセンス（[arXiv:2603.28932v2](https://arxiv.org/abs/2603.28932v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照関連論文数**：7 本
 
 ---
@@ -43,6 +45,10 @@
 ---
 
 ## 3. 注目論文の核心：何が前進し、何がまだ仮説か
+
+![平均自由行程と試料寸法の比に応じて、弾道的な輸送と拡散的な輸送が現れる。](figures/2603.28932/review-2026-04_PINNs-phonon-BTE.svg)
+
+平均自由行程と試料寸法の比に応じて、弾道的な輸送と拡散的な輸送が現れる。（[主論文](https://arxiv.org/abs/2603.28932v2)に基づく解説用の模式図）
 
 ### MTNet とは何か
 

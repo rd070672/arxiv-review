@@ -4,6 +4,8 @@
 - 要旨：本記事では、対称性保護トポロジカル秩序（SPT秩序）に基づく「テレジスタ（telesistor）」と呼ばれるテレポーテーション型量子トランジスタを核に、従来の量子ビット回路モデルを超えた新しい普遍量子計算アーキテクチャを解説する。テレジスタはクラスター状態などのSPT秩序を持つ多体系の基底状態として定義され、能動的な誤り訂正なしに高忠実度なクリフォードゲートを実現する。この物理的保護の上に安定化符号を乗せることで普遍量子計算が可能となる。関連研究として、テレポーテーションとSPT秩序の等価性の理論的証明、断熱的量子トランジスタとの比較、Haldane相の量子プロセッサ上での実証実験、双曲型クラスター状態による新しい誤り耐性MBQC、量子逐次回路の枠組みを取り上げ、量子計算のアーキテクチャ設計における論点を俯瞰する。
 - タグ：Electronic Structure / Topological Properties; Spin Liquids and Quantum Many-Body Systems / First-Principles Calculations; Monte Carlo
 - 注目論文：[Towards transistor-based quantum computing (arXiv:2605.21045)](https://arxiv.org/abs/2605.21045)
+- DOI（arXiv版）　[10.48550/arXiv.2605.21045](https://doi.org/10.48550/arXiv.2605.21045)
+- ライセンス（[arXiv:2605.21045v1](https://arxiv.org/abs/2605.21045v1)）　[CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/)
 - 参照論文数：6本
 
 ---

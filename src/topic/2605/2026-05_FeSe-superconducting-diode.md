@@ -4,6 +4,8 @@
 - トピック：FeSe のネマティック双晶ドメインを制御することで実現したプログラマブル超伝導ダイオード効果
 - Superconductivity and Strongly Correlated Systems / Phase Transitions; Devices and Functional Materials / Transport Measurements
 - 注目論文：R. D. H. Hinlopen et al., "Programmable superconducting diode from nematic domain control in FeSe", arXiv:2604.26631 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.26631](https://doi.org/10.48550/arXiv.2604.26631)
+- ライセンス（[arXiv:2604.26631v2](https://arxiv.org/abs/2604.26631v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

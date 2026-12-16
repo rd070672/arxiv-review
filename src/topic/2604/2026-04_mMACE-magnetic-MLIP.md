@@ -4,6 +4,8 @@
 - トピック：mMACE（magnetic MACE）——磁性材料向け等変MLIPの新展開
 - タグ：Computation and Theory / Magnetism and Spin; Low-Dimensional Materials / Machine Learning; First-Principles Calculations
 - 注目論文：arXiv:2604.08143「Equivariant Many-body Message Passing Interatomic Potentials for Magnetic Materials」
+- DOI（arXiv版）　[10.48550/arXiv.2604.08143](https://doi.org/10.48550/arXiv.2604.08143)
+- ライセンス（[arXiv:2604.08143v1](https://arxiv.org/abs/2604.08143v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照関連論文数：6
 
 ---

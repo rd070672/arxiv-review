@@ -4,6 +4,9 @@
 - **トピック**: スライディング強誘電性と位相的秩序の共存——γ-Bi₄X₄族が示す三次元強誘電トポロジカル絶縁体
 - **タグ**: Electronic Structure / Topological Properties / Low-Dimensional Materials / First-Principles Calculations
 - **注目論文**: Sheng et al., "Three-dimensional topological ferroelectrics" (arXiv:2604.23969, 2026-04-27)
+- DOI（arXiv版）　[10.48550/arXiv.2604.23969](https://doi.org/10.48550/arXiv.2604.23969)
+- DOI（掲載誌）　[10.1103/nwyq-3t1f](https://doi.org/10.1103/nwyq-3t1f)
+- ライセンス（[arXiv:2604.23969v1](https://arxiv.org/abs/2604.23969v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 5
 
 ---
@@ -41,6 +44,10 @@ Bi₄X₄族はα相（弱いトポロジカル絶縁体）およびβ相（高�
 ---
 
 ## 3. 注目論文の核心
+
+![分極に関わる結晶構造の変化と、電子状態のトポロジーの関係を調べる。](figures/2604.23969/review-2026-04_ferroelectric-topological-insulator.svg)
+
+分極に関わる結晶構造の変化と、電子状態のトポロジーの関係を調べる。（[主論文](https://arxiv.org/abs/2604.23969v1)に基づく解説用の模式図）
 
 ### 何を提案したのか
 

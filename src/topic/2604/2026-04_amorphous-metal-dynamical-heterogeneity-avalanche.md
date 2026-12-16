@@ -4,6 +4,8 @@
 - **トピック**: 過冷却金属ガラス形成液体における動的不均一性とゼロ温度アバランシェ臨界
 - **タグ**: Nonequilibrium and Dynamic Response / Phase Transitions; Nonequilibrium Phase Transitions / Molecular Dynamics
 - **注目論文**: arXiv:2604.03573 — *Zero-temperature Avalanche Criticality Governing Dynamical Heterogeneity in Supercooled Liquids*, Oyama, Hara, Kawasaki & Kim (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.03573](https://doi.org/10.48550/arXiv.2604.03573)
+- ライセンス（[arXiv:2604.03573v1](https://arxiv.org/abs/2604.03573v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 8本
 
 ---

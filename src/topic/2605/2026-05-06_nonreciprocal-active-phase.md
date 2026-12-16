@@ -4,6 +4,8 @@
 - トピック: 非相反カーン・ヒリアード方程式と活性多成分混合系における定常パターンの共存条件
 - タグ: Nonequilibrium and Dynamic Response / Nonequilibrium Phase Transitions; Phase Transitions / Monte Carlo; Molecular Dynamics
 - 注目論文: Luo et al. "Coexistence of patterned phases in chemically active multicomponent mixtures" arXiv:2604.26346 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.26346](https://doi.org/10.48550/arXiv.2604.26346)
+- ライセンス（[arXiv:2604.26346v1](https://arxiv.org/abs/2604.26346v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数: 7
 
 ---
@@ -33,6 +35,10 @@
 ## 3. 注目論文の核心
 
 注目論文 "Coexistence of patterned phases in chemically active multicomponent mixtures" (Luo et al., arXiv:2604.26346, Apr. 29, 2026) の中心的な貢献は、「化学的に活性な多成分混合系に対してリャプノフ汎関数を構成し、それを最小化することで共存パターンの数を支配する一般化ギブス相律を導出した」という点にある。
+
+![反応と拡散が競合する系では、濃度の異なる領域がさまざまな空間パターンをつくる。](figures/2604.26346/review-2026-05-06_nonreciprocal-active-phase.svg)
+
+反応と拡散が競合する系では、濃度の異なる領域がさまざまな空間パターンをつくる。（[主論文](https://arxiv.org/abs/2604.26346v1)に基づく解説用の模式図）
 
 #### 論文が解いた問題
 

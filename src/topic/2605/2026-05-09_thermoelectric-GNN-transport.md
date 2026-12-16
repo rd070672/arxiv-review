@@ -4,6 +4,9 @@
 - **トピック**: 結晶構造からのマルチスケールGNNによる熱電輸送係数予測と高スループット材料スクリーニング
 - **タグ**: Devices and Functional Materials, Thermoelectric Conversion, Machine Learning
 - **注目論文**: [arXiv:2512.06697] Yuxuan Zeng et al., "Learning Thermoelectric Transport from Crystal Structures via Multiscale Graph Neural Network" (Dec 2025, rev. Apr 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2512.06697](https://doi.org/10.48550/arXiv.2512.06697)
+- DOI（掲載誌）　[10.1103/m8nb-bbp8](https://doi.org/10.1103/m8nb-bbp8)
+- ライセンス（[arXiv:2512.06697v3](https://arxiv.org/abs/2512.06697v3)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - **参照論文数**: 7本
 
 ---

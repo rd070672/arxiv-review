@@ -7,6 +7,8 @@
   - sub-area: Nonequilibrium and Dynamic Response; Thin Films and Interfaces; Defects and Impurities
   - method-tag: Machine Learning; Molecular Dynamics; Surrogate Modeling
 - **anchor論文**: [Bridging Atomistic Simulation and Experimental Processing Timescales with Goal-Directed Deep Reinforcement Learning](https://arxiv.org/abs/2605.16214) (arXiv:2605.16214)
+- DOI（arXiv版）　[10.48550/arXiv.2605.16214](https://doi.org/10.48550/arXiv.2605.16214)
+- ライセンス（[arXiv:2605.16214v1](https://arxiv.org/abs/2605.16214v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 強化学習エージェントに原子配置を「操作させる」ことで、従来の増強サンプリング法が要求する手作りの反応座標なしに稀な反応経路を発見できるか、また等変ネットワーク設計はこのアプローチにどう貢献するか。
 
@@ -63,6 +65,10 @@ O2 分子のシリコン乾式酸化は半導体デバイス製造の中核プ�
 ---
 
 ## 3. どこまで分かったのか
+
+![目標に向かう複数の遷移から経路を選ぶ。障壁の高さを評価すると、異なる時間尺度の過程を比較できる。](figures/2605.16214/review-2026-05-30_RL-goal-directed-atomistic-timescale.svg)
+
+目標に向かう複数の遷移から経路を選ぶ。障壁の高さを評価すると、異なる時間尺度の過程を比較できる。（[主論文](https://arxiv.org/abs/2605.16214v1)に基づく解説用の模式図）
 
 ### 結果の位置づけ
 

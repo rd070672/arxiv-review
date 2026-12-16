@@ -4,6 +4,8 @@
 - トピック：窒素ドープグラフェン担持デュアルアトム触媒における配位環境の制御が、水素発生・酸素発生反応の二機能性を同時に実現する仕組みと、その第一原理計算・機械学習による解明
 - Computation and Theory / Nanostructures / Thin Films and Interfaces / First-Principles Calculations / Machine Learning
 - 注目論文：[arXiv:2605.00609](https://arxiv.org/abs/2605.00609) Coordination Engineering of Dual-Atom Catalysts for Overall Water Splitting: Mechanistic Insights from Constant-Potential First-Principles and Machine Learning (Li et al., 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2605.00609](https://doi.org/10.48550/arXiv.2605.00609)
+- ライセンス（[arXiv:2605.00609v1](https://arxiv.org/abs/2605.00609v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7
 
 ---
@@ -67,6 +69,10 @@ $$\Delta G_i(U) = \Delta G_i(U=0) - eU$$
 DAC の実用化において見落とされがちな問題として、触媒の構造安定性がある。窒素ドープグラフェン担持 DAC では、金属原子の種類（遷移金属の全組み合わせで数百種以上）と配位環境（C/N 原子の配列パターン）の組み合わせにより、候補構造の数が膨大になる。Yin et al.（arXiv:2503.19445）は、DAC/NG の安定性を予測するために 61 万件以上の候補構造を対象にしたグラフ畳み込みネットワーク＋能動学習フレームワーク（LOCAL）を開発し、全 DFT 計算のわずか 2.7%（約 16,700 件）を実際に計算するだけで高精度な安定性予測（平均絶対誤差 0.15 eV）を達成した。この研究は、活性のスクリーニングと並行して安定性の評価が必要であることを示しており、注目論文が活性のみに焦点を当てている点に対する補完的視座を与える。安定性と活性の両立は今後の DAC 設計における本質的な問いであり続ける。
 
 ## 3. 注目論文の概説
+
+![金属中心の組み合わせや周囲の配位原子を変えたとき、吸着の強さがどう変わるかを比較する。](figures/2605.00609/review-2026-05-16_dual-atom-catalyst-ML.svg)
+
+金属中心の組み合わせや周囲の配位原子を変えたとき、吸着の強さがどう変わるかを比較する。（[主論文](https://arxiv.org/abs/2605.00609v1)に基づく解説用の模式図）
 
 ### 研究目的と対象系
 

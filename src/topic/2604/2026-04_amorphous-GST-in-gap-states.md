@@ -4,6 +4,8 @@
 - **トピック**: amorphous-GST-in-gap-states
 - **タグ**: Computation and Theory / Phase Transitions; Defects and Impurities / Machine Learning; Molecular Dynamics
 - **注目論文**: [arXiv:2602.15446](https://arxiv.org/abs/2602.15446) — Omar Abou El Kheir, Marco Bernasconi, "On the origin of in-gap states in amorphous Ge₂Sb₂Te₅" (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2602.15446](https://doi.org/10.48550/arXiv.2602.15446)
+- ライセンス（[arXiv:2602.15446v1](https://arxiv.org/abs/2602.15446v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6本
 
 ---

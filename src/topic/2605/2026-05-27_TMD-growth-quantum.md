@@ -4,6 +4,9 @@
 - 要旨：遷移金属ダイカルコゲナイド（TMD）の結晶成長は単なる試料作製の前工程ではなく、化学ポテンシャル・過飽和度・質量輸送条件を通じて相安定性・欠陥密度・多型選択を熱力学的・速度論的に決定する境界条件である。本稿では、2604.19110が提示した統合的成長フレームワークを核として、CVD核形成モデル（2311.15007）、TaTe₂多型制御（2301.06445）、1T-TaS₂における欠陥と電荷密度波の関係（2303.00256）、CDW三次元ドメイン相関（2508.17839）、ミスフィット層化合物を介した電荷移動制御（2605.18317）、VSe₂における結晶純度とCDW（2001.08020）を有機的に組み合わせ、「成長条件が有効ハミルトニアンを決める」という命題を多角的に検証する。学部4年生が相図・核形成理論・欠陥形成エネルギーの基礎から理解できるよう丁寧に解説する。
 - Materials Synthesis and Processing, Low-Dimensional Materials, Defects and Impurities, Transport Measurements
 - 注目論文：[arXiv:2604.19110](https://arxiv.org/abs/2604.19110) "Controlling Quantum Materials by Growth: Thermodynamics, Kinetics, and Defect Engineering in Transition Metal Dichalcogenides"
+- DOI（arXiv版）　[10.48550/arXiv.2604.19110](https://doi.org/10.48550/arXiv.2604.19110)
+- DOI（掲載誌）　[10.1039/D6CE00245E](https://doi.org/10.1039/D6CE00245E)
+- ライセンス（[arXiv:2604.19110v1](https://arxiv.org/abs/2604.19110v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7
 
 ---

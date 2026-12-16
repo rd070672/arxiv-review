@@ -4,6 +4,8 @@
 - **トピック**: 自己修復材料 / ビトリマー / 動的共有結合高分子
 - **タグ**: Materials Synthesis and Processing / Phase Transitions; Energy-Efficient Functionality / Molecular Dynamics; Machine Learning
 - **注目論文**: Zhao et al., *Ultra-stretchable and Self-Healable Vitrimers with Tuneable Damping and Mechanical Response*, arXiv:2503.03701 (2025)
+- DOI（arXiv版）　[10.48550/arXiv.2503.03701](https://doi.org/10.48550/arXiv.2503.03701)
+- ライセンス（[arXiv:2503.03701v2](https://arxiv.org/abs/2503.03701v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6本
 
 ---

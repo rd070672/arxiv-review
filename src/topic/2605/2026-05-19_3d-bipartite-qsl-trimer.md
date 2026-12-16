@@ -4,6 +4,8 @@
 - トピック：スピントライマーからなる三次元二部格子において、微視的に弱い異方性が有効相互作用レベルで劇的に増幅され、ゼロ磁場・最低温度まで磁気秩序を示さないギャップレス量子スピン液体が実現することを多種の実験プローブで実証した研究
 - タグ：Magnetism and Spin / Spin Liquids and Quantum Many-Body Systems; Low-Temperature Properties / Neutron Scattering; Extreme Condition Measurements
 - 注目論文：[Quantum spin liquid on a 3D bipartite lattice of spin trimers stabilized by enhanced effective anisotropy (arXiv:2605.06752)](https://arxiv.org/abs/2605.06752)
+- DOI（arXiv版）　[10.48550/arXiv.2605.06752](https://doi.org/10.48550/arXiv.2605.06752)
+- ライセンス（[arXiv:2605.06752v1](https://arxiv.org/abs/2605.06752v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 
 ---

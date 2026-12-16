@@ -4,6 +4,8 @@
 - トピック：電力変換器に使われる磁性コアの鉄損（ヒステリシス損＋渦電流損）を、フーリエニューラル演算子（FNO）とResNetを組み合わせた Res-FNO によって高精度に予測する研究。任意波形・マイナーループ・リンギングを含む複雑な励磁条件下での損失推定に従来の Steinmetz 方程式が限界を迎える中、データ駆動型演算子学習がどこまで問題を解けるか、物理制約との融合はどう有効かを考察する。
 - タグ：Devices and Functional Materials / Iron Loss and Energy Dissipation; Magnetic Domains and Domain Walls / Machine Learning; Surrogate Modeling
 - 注目論文：arXiv:2604.04150「Res-FNO: Residual Fourier Neural Operator for Magnetic Hysteresis Modeling」
+- DOI（arXiv版）　[10.48550/arXiv.2604.04150](https://doi.org/10.48550/arXiv.2604.04150)
+- ライセンス（[arXiv:2604.04150v1](https://arxiv.org/abs/2604.04150v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：6
 
 ---
@@ -37,6 +39,10 @@
 ## 3. 注目論文の核心
 
 arXiv:2604.04150「Res-FNO: Residual Fourier Neural Operator for Magnetic Hysteresis Modeling」（2026年4月）は、電力磁性材料における磁気ヒステリシス挙動を、FNO に残差接続を組み込んだ Res-FNO で学習することを提案した論文である。
+
+![励磁波形に対する磁化応答を予測し、ヒステリシスループの面積から一周期の損失を評価する。](figures/2604.04150/review-2026-05-06_magnetic-hysteresis-ml.svg)
+
+励磁波形に対する磁化応答を予測し、ヒステリシスループの面積から一周期の損失を評価する。（[主論文](https://arxiv.org/abs/2604.04150v1)に基づく解説用の模式図）
 
 **背景と動機**　FNO は Kovachki ら（2021）が提案した演算子学習の枠組みであり、関数空間から関数空間へのマッピング（演算子）をニューラルネットワークで近似する。磁気ヒステリシスの文脈では、入力波形 B(t) という時間関数から、H(t)（磁界）や損失 P という出力関数・スカラーへの写像を学ぶことに相当する。FNO は入力をフーリエ変換して周波数領域でのフィルタリングを学習し、逆変換するという構造を持つため、時系列の長距離依存性（ヒステリシスのパス依存性）を効率よく捉えられると期待される。
 

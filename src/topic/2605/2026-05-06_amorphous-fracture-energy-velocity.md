@@ -4,6 +4,8 @@
 - トピック: アモルファス材料（シリカガラス・金属ガラス）における動的破壊エネルギーの亀裂速度依存性とその原子スケール起源、剪断帯を媒介とした破壊開始機構の普遍性
 - タグ: Structure and Microstructure / Defects and Impurities; Nonlinear Response / Molecular Dynamics; Machine Learning
 - 注目論文: Guren et al., "Energy dissipation at the atomic scale explains how fracture energy depends on crack velocity in silica glass," arXiv:2605.03457 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2605.03457](https://doi.org/10.48550/arXiv.2605.03457)
+- ライセンス（[arXiv:2605.03457v1](https://arxiv.org/abs/2605.03457v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数: 6
 
 ---

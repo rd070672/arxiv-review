@@ -4,6 +4,8 @@
 - トピック：低密度二次元バイレイヤー電子系において、古典的には縮退した複数の結晶配置のうち、量子ゼロ点エネルギーが特定の30度ねじれ構造（準結晶配置）を選択的に安定化するという新しい量子相選択機構の解明
 - タグ：Superconductivity and Strongly Correlated Systems / Spin Liquids and Quantum Many-Body Systems; Low-Dimensional Materials / Monte Carlo; First-Principles Calculations
 - 注目論文：Liang Fu et al., "Quantum Electron Quasicrystal" [arXiv:2605.06302](https://arxiv.org/abs/2605.06302)
+- DOI（arXiv版）　[10.48550/arXiv.2605.06302](https://doi.org/10.48550/arXiv.2605.06302)
+- ライセンス（[arXiv:2605.06302v1](https://arxiv.org/abs/2605.06302v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 
 ---

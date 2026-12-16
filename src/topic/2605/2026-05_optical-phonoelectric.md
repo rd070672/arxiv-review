@@ -4,6 +4,8 @@
 - トピック：光学フォノンの非線形整流による超高速電気分極誘起（光フォノン電気効果）
 - Phonons and Thermal Properties / Nonequilibrium and Dynamic Response / Coupled-Field Response / Pump-Probe Measurements
 - 注目論文：arXiv:2604.27524「The optical phonoelectric effect」(Choi, Först, Fechner, Buzzi, Cavalleri et al., 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.27524](https://doi.org/10.48550/arXiv.2604.27524)
+- ライセンス（[arXiv:2604.27524v1](https://arxiv.org/abs/2604.27524v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7
 
 ---
@@ -41,6 +43,10 @@ Cavalleriグループが最近示した光誘起超伝導（2405.00848）では�
 ## 3. 注目論文の核心
 
 **論文概要**：arXiv:2604.27524「The optical phonoelectric effect」(Jiwon Choi, Michael Först, Michael Fechner, Michele Buzzi, Andrea Cavalleri ら, Max-Planck Institute for the Structure and Dynamics of Matter, Hamburg, 2026年4月30日投稿)
+
+![光で励起した振動が他の格子自由度に結合し、変位の時間平均に寄与する条件を調べる。](figures/2604.27524/review-2026-05_optical-phonoelectric.svg)
+
+光で励起した振動が他の格子自由度に結合し、変位の時間平均に寄与する条件を調べる。（[主論文](https://arxiv.org/abs/2604.27524v1)に基づく解説用の模式図）
 
 非中心対称絶縁体 **BPO₄（ホウリン酸）** を舞台とし、IR活性フォノンへの共鳴mid-IRポンプ励起が巨視的な電気分極を誘起することを実験的・理論的に示した論文である。この現象を著者らは「光フォノン電気効果」と命名した。
 

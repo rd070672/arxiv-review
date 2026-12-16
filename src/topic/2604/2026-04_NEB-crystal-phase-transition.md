@@ -4,6 +4,8 @@
 - **トピック**: NEB法による固固相転移の経路計算と核形成機構
 - **タグ**: Structure and Microstructure / Phase Transitions; Nonequilibrium Phase Transitions / First-Principles Calculations; Machine Learning
 - **注目論文**: arXiv:2510.16721 "Scalable cell filter nudged elastic band (CFNEB) for large-scale transition-path calculations"
+- DOI（arXiv版）　[10.48550/arXiv.2510.16721](https://doi.org/10.48550/arXiv.2510.16721)
+- ライセンス（[arXiv:2510.16721v1](https://arxiv.org/abs/2510.16721v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照関連論文数**: 7
 
 ---
@@ -47,6 +49,10 @@ NEB法が直接与えるのはポテンシャルエネルギーの鞍点であ�
 ---
 
 ## 3. 注目論文の核心：何が前進し、何がまだ仮説か
+
+![原子位置とセル形状を変化させ、初期構造と最終構造を結ぶ低い障壁の経路を探す。](figures/2510.16721/review-2026-04_NEB-crystal-phase-transition.svg)
+
+原子位置とセル形状を変化させ、初期構造と最終構造を結ぶ低い障壁の経路を探す。（[主論文](https://arxiv.org/abs/2510.16721v1)に基づく解説用の模式図）
 
 ### CFNEB法の提案（arXiv:2510.16721）
 

@@ -4,6 +4,8 @@
 - トピック：拡散モデルを用いた無機結晶の逆設計において、結晶構造変数とBader電荷・局所状態密度などの電子的記述子を共有スコアネットワークで同時にノイズ除去することで、物性条件付き生成の成功率と構造品質の両立を実現した研究、およびその周辺の生成モデル研究の潮流
 - タグ：Computation and Theory, Inverse Design, Machine Learning, First-Principles Calculations
 - 注目論文：Ibuki Okuda, Izumi Takahara, Teruyasu Mizoguchi, "Inverse Materials Design via Joint Generation of Crystal Structures and Local Electronic Descriptors," arXiv:2605.01286 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2605.01286](https://doi.org/10.48550/arXiv.2605.01286)
+- ライセンス（[arXiv:2605.01286v1](https://arxiv.org/abs/2605.01286v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

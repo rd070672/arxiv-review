@@ -4,6 +4,8 @@
 - トピック：自律型材料探索（Self-Driving Laboratory）の限界と、製造制約を初期段階から組み込む「Born-Qualified」開発戦略の提案
 - タグ：Materials Synthesis and Processing, Inverse Design, Energy-Efficient Functionality, Machine Learning, Surrogate Modeling
 - 注目論文：S. R. Spurgeon et al., "Born-Qualified: An Autonomous Framework for Deploying Advanced Energy and Electronic Materials," arXiv:2605.00639 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2605.00639](https://doi.org/10.48550/arXiv.2605.00639)
+- ライセンス（[arXiv:2605.00639v1](https://arxiv.org/abs/2605.00639v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7
 
 ---
@@ -33,6 +35,10 @@
 ---
 
 ## 3. 注目論文の核心
+
+![材料単体の性能に加え、製造や実装で生じる制約も探索の初期から扱う。](figures/2605.00639/review-2026-05-09_born-qualified-autonomous-materials.svg)
+
+材料単体の性能に加え、製造や実装で生じる制約も探索の初期から扱う。（[主論文](https://arxiv.org/abs/2605.00639v1)に基づく解説用の模式図）
 
 ### 「死の谷」という構造的問題
 

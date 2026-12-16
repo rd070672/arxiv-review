@@ -4,6 +4,8 @@
 - トピック：モアレ強誘電体における超低障壁スライディングとドメイン壁ピニング転移の機械学習分子動力学による解明
 - Devices and Functional Materials, Low-Dimensional Materials, Memory and Information Functionality, Machine Learning, Molecular Dynamics
 - 注目論文：[2604.20277] Domain-Wall-Mediated Ultralow-Barrier Sliding and Pinning in Ferroelectric Moiré Superlattices Revealed by Machine Learning (Li et al., 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.20277](https://doi.org/10.48550/arXiv.2604.20277)
+- ライセンス（[arXiv:2604.20277v1](https://arxiv.org/abs/2604.20277v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7
 
 ---

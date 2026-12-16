@@ -4,6 +4,8 @@
 - トピック：LLMと象徴回帰を組み合わせた自律型走査プローブ顕微鏡実験による物理法則の自律的発見
 - タグ：Measurement and Spectroscopy / Sensing; Phase Transitions / Machine Learning; STM/STS
 - 注目論文：[LLM-Guided Open Hypothesis Learning from Autonomous Scanning Probe Microscopy Experiments](https://arxiv.org/abs/2605.06839)（Slautin, Pratiush, Liu, Barakati, Kalinin, 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2605.06839](https://doi.org/10.48550/arXiv.2605.06839)
+- ライセンス（[arXiv:2605.06839v1](https://arxiv.org/abs/2605.06839v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 
 ---
@@ -45,6 +47,10 @@
 ---
 
 ## 3. 注目論文の概説
+
+![ベイズ最適化での探索と、仮説そのものを拡張する探索の違い。](figures/2605.06839/source-1-fig1.png)
+
+原論文の図1　ベイズ最適化での探索と、仮説そのものを拡張する探索の違い。　Slautin, Boris、Pratiush, Utkarsh、Liu, Yu ほか、[arXiv:2605.06839v1](https://arxiv.org/abs/2605.06839v1)、[Fig. 1（PDF 3ページ）](https://arxiv.org/pdf/2605.06839v1#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
 
 ### 研究目的と対象材料
 

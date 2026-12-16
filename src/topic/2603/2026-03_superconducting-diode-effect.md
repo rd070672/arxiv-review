@@ -4,6 +4,9 @@
 - **トピック**: 超伝導ダイオード効果（SDE）における渦糸機構と内因性機構の比較・統合
 - **タグ**: Superconductivity and Strongly Correlated Systems / Nonequilibrium and Dynamic Response; Devices and Functional Materials / Phase-Field Method
 - **注目論文**: Jiong Li, Ji Jiang, Qing-Hu Chen, "Vortex-driven superconducting diode effect in asymmetric multilayer heterostructures," *Communications Physics* **9**, 49 (2026). [arXiv:2603.25147]
+- DOI（arXiv版）　[10.48550/arXiv.2603.25147](https://doi.org/10.48550/arXiv.2603.25147)
+- DOI（掲載誌）　[10.1038/s42005-025-02481-8](https://doi.org/10.1038/s42005-025-02481-8)
+- ライセンス（[arXiv:2603.25147v1](https://arxiv.org/abs/2603.25147v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 6本
 
 ---

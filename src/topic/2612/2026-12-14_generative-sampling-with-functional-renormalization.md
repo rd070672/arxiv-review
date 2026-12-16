@@ -6,6 +6,8 @@
 
 - 執筆日　2026年12月14日
 - 注目論文　[Data-Free Generative Sampling from Functional Renormalization Group](https://arxiv.org/abs/2612.18298)（2026年12月11日投稿、v1）
+- DOI（arXiv版）　[10.48550/arXiv.2612.18298](https://doi.org/10.48550/arXiv.2612.18298)
+- ライセンス（[arXiv:2612.18298v1](https://arxiv.org/abs/2612.18298v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 著者　Kanta Masuki（東京大学大学院理学系研究科物理学専攻）、Yuto Ashida（同専攻、東京大学 Institute for Physics of Intelligence）
 - タグ　統計物理、相転移、格子場理論、汎関数くりこみ群、生成モデル、モンテカルロ法
 - 参照論文　8本（注目論文1本、関連論文7本）

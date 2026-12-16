@@ -4,6 +4,9 @@
 - トピック：機械学習力場（ML force-field）を用いた遍歴電子磁石のランダウ・リフシッツ・ギルバート（LLG）方程式シミュレーション高精度・大規模化
 - タグ：Magnetism and Spin / Magnons and Spin Dynamics / Nonequilibrium and Dynamic Response / LLG Simulation / Machine Learning / Surrogate Modeling
 - 注目論文：arXiv:2604.11513「Machine-learning modeling of magnetization dynamics in quasi-equilibrium and driven metallic spin systems」（Gia-Wei Chern, Yunhao Fan, Sheng Zhang, Puhan Zhang）
+- DOI（arXiv版）　[10.48550/arXiv.2604.11513](https://doi.org/10.48550/arXiv.2604.11513)
+- DOI（掲載誌）　[10.1016/j.jmmm.2026.173898](https://doi.org/10.1016/j.jmmm.2026.173898)
+- ライセンス（[arXiv:2604.11513v1](https://arxiv.org/abs/2604.11513v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7本
 
 ---
@@ -35,6 +38,10 @@
 ## 3. 注目論文の核心
 
 注目論文（arXiv:2604.11513）は、Gia-Wei Chernらがまとめたレビュー論文であり、遍歴電子磁石のLLGシミュレーションに向けたML力場フレームワークの現状を包括的に俯瞰している。以下では、その主要な貢献を三段階に分けて整理する。
+
+![電子状態から学習した磁気的な力を利用し、磁化の向きが時間とともにどう変わるかを予測する。](figures/2604.11513/review-2026-05-06_llg-surrogate-model.svg)
+
+電子状態から学習した磁気的な力を利用し、磁化の向きが時間とともにどう変わるかを予測する。（[主論文](https://arxiv.org/abs/2604.11513v1)に基づく解説用の模式図）
 
 ### 3.1 Behler-Parrinelloアーキテクチャのスピン系への拡張
 

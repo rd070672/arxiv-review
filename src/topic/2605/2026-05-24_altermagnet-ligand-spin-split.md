@@ -4,6 +4,9 @@
 - トピック：ゼロ正味磁化でスピン分裂を示す「交替磁性体」の微視的起源を、インターカレート型遷移金属ダイカルコゲナイドCo₁/₄NbSe₂を舞台に第一原理計算とWannierモデルで解明する
 - タグ：Magnetism and Spin / Orbital Physics; Low-Dimensional Materials / First-Principles Calculations
 - 注目論文：Camerano, Bisti, Profeta, "Ligand-mediated Origin of Altermagnetic Spin-Splitting" [arXiv:2605.21284](https://arxiv.org/abs/2605.21284) (2026-05-20)
+- DOI（arXiv版）　[10.48550/arXiv.2605.21284](https://doi.org/10.48550/arXiv.2605.21284)
+- DOI（掲載誌）　[10.1103/s83n-w474](https://doi.org/10.1103/s83n-w474)
+- ライセンス（[arXiv:2605.21284v2](https://arxiv.org/abs/2605.21284v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：6
 
 ---
@@ -49,6 +52,10 @@ NbSe₂自身は超伝導体（Tc ≈ 7 K）であり、インターカレート
 ## 3. 注目論文の概説
 
 **論文情報：** L. Camerano, F. Bisti, G. Profeta, "Ligand-mediated Origin of Altermagnetic Spin-Splitting," arXiv:2605.21284 (2026年5月20日提出、8ページ)
+
+![配位子を介した電子の移動と、結晶中でスピン分裂が現れる方向の関係を調べる。](figures/2605.21284/review-2026-05-24_altermagnet-ligand-spin-split.svg)
+
+配位子を介した電子の移動と、結晶中でスピン分裂が現れる方向の関係を調べる。（[主論文](https://arxiv.org/abs/2605.21284v2)に基づく解説用の模式図）
 
 ### 研究目的と対象材料
 

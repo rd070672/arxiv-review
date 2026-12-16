@@ -4,6 +4,8 @@
 - トピック：アントペロブスカイト非共線反強磁性体Mn₃NiNおよびMn₃GaN薄膜のポンプ-プローブ実験による磁気秩序の超高速ダイナミクス解析と、磁気光学信号から磁気・非磁気成分を定量分離する方法論の確立
 - タグ：Magnetism and Spin / Nonequilibrium and Dynamic Response / Thin Films and Interfaces / Pump-Probe Response / Pump-Probe Measurements
 - 注目論文：Kimak et al., "Disentangling magnetic and optical contributions in ultrafast dynamics of antiperovskite non-collinear antiferromagnets," arXiv:2605.06233 [cond-mat.mtrl-sci] (2026). https://arxiv.org/abs/2605.06233
+- DOI（arXiv版）　[10.48550/arXiv.2605.06233](https://doi.org/10.48550/arXiv.2605.06233)
+- ライセンス（[arXiv:2605.06233v1](https://arxiv.org/abs/2605.06233v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 
 ---

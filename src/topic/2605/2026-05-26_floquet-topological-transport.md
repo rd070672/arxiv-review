@@ -5,6 +5,9 @@
 
 - タグ: Nonequilibrium and Dynamic Response / Topological Properties; Nonequilibrium Phase Transitions / Transport Measurements
 - 注目論文: [Quantized Transport in Floquet Topological Insulators, arXiv:2605.13066](https://arxiv.org/abs/2605.13066)
+- DOI（arXiv版）　[10.48550/arXiv.2605.13066](https://doi.org/10.48550/arXiv.2605.13066)
+- DOI（掲載誌）　[10.1103/9y1p-g6f7](https://doi.org/10.1103/9y1p-g6f7)
+- ライセンス（[arXiv:2605.13066v1](https://arxiv.org/abs/2605.13066v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数: 7本
 
 ---
@@ -48,6 +51,10 @@ Floquet系における量子輸送の理解は、複数の深い概念的課題�
 ## 3. 注目論文の仮説と成果
 
 Kumariら（arXiv:2605.13066, 2026年5月）は、「周期駆動されたトポロジカル系に結合された静的フェルミオンリザーバーとのドランスポートを、Floquet NEGF形式で精密に研究する」という目的のもとで、ストリップ形状（帯状）のFloquet系における量子輸送を数値的・解析的に詳しく調べた。
+
+![周期駆動の下で境界に沿う伝導が生じることと、輸送量が量子化される条件を分けて考える。](figures/2605.13066/review-2026-05-26_floquet-topological-transport.svg)
+
+周期駆動の下で境界に沿う伝導が生じることと、輸送量が量子化される条件を分けて考える。（[主論文](https://arxiv.org/abs/2605.13066v1)に基づく解説用の模式図）
 
 **研究対象と手法**
 

@@ -4,6 +4,8 @@
 - **トピック**: CrSBr 磁性van der Waals半導体 / 超強束縛励起子 / 時間分解ARPES（tr-ARPES）/ 励起子–マグノン結合
 - **タグ**: Nonequilibrium and Dynamic Response / Excitons and Photoinduced Response; Magnons and Spin Dynamics / Pump-Probe Measurements
 - **注目論文**: arXiv:2603.26294 — *Ultrafast Formation and Annihilation of Strongly Bound, Anisotropic Excitons*, Lloyd et al. (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.26294](https://doi.org/10.48550/arXiv.2603.26294)
+- ライセンス（[arXiv:2603.26294v2](https://arxiv.org/abs/2603.26294v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 7本
 
 ---

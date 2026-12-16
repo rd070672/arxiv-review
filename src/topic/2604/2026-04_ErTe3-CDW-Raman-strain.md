@@ -4,6 +4,9 @@
 - **トピック**: 希土類三テルル化物 ErTe₃ における電荷密度波秩序の本質：ひずみ下ラマン散乱による対称性論争の決着
 - **タグ**: Electronic Structure / Charge, Orbital, and Spin Order; Low-Dimensional Materials / Synchrotron Measurements; Extreme Condition Measurements
 - **注目論文**: Freitas et al., arXiv:2604.08440 (2026) — "Revealing the nature of the charge density wave order of ErTe₃ via Raman scattering under anisotropic strain"
+- DOI（arXiv版）　[10.48550/arXiv.2604.08440](https://doi.org/10.48550/arXiv.2604.08440)
+- DOI（掲載誌）　[10.1103/2ypb-byqq](https://doi.org/10.1103/2ypb-byqq)
+- ライセンス（[arXiv:2604.08440v2](https://arxiv.org/abs/2604.08440v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 7本
 
 ---

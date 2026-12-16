@@ -4,6 +4,8 @@
 - **要旨**: 冷却原子量子シミュレーターは日々膨大な画像データを生成し、機械学習による自動解析が急速に普及している。しかしその判断根拠が不透明なことは科学的信頼性を損なう。本論文（arXiv:2605.18689）は NIST の Spielman・Zwolak が、二つの具体的実験タスク——BEC 吸収イメージングのリファレンス再構成とソリトン波の種類分類——を題材に「量子気体実験の ML は説明可能か？」という問いを定量的に論じた。特に注目すべきは第二のタスクで、物理的特徴量に基づくガラスボックスモデル（EBM: Explainable Boosting Machine）がブラックボックスの CNN を均衡精度 94.3% 対 87.0% で上回ったという事実だ。「解釈可能性は性能と必ずトレードオフになる」という前提が崩れることを実データで示した点は、AI for Science における重要な示唆をもつ。
 - **タグ**: `main-area: AI-for-quantum-science` / `sub-area: cold-atom-imaging; BEC-soliton; explainable-AI` / `method-tag: EBM; CNN; PCA-optimal-linear; image-denoising`
 - **anchor 論文**: [arXiv:2605.18689](https://arxiv.org/abs/2605.18689) — I. B. Spielman, J. P. Zwolak (NIST/UMD), 2026-05-19
+- DOI（arXiv版）　[10.48550/arXiv.2605.18689](https://doi.org/10.48550/arXiv.2605.18689)
+- ライセンス（[arXiv:2605.18689v1](https://arxiv.org/abs/2605.18689v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 物理的知識に基づく設計と EBM という「ガラスボックス」手法は、量子気体実験データの解析でブラックボックスモデルを性能面でも凌駕できるか。そして「ML の解釈可能性」とは実験物理学においてどのように定義・達成されるか。
 
@@ -112,6 +114,10 @@ $$r_t^{(i)} = -\frac{\partial}{\partial z}\ell(y^{(i)}, z)\bigg|_{z=F_{t-1}(\mat
 ---
 
 ## 3. どこまで分かったのか
+
+![粒子分布のどの特徴が機械学習の判断に寄与したかを、実験条件と対応づけて検証する。](figures/2605.18689/review-2026-05-30_explainable-ML-quantum-gas-experiments.svg)
+
+粒子分布のどの特徴が機械学習の判断に寄与したかを、実験条件と対応づけて検証する。（[主論文](https://arxiv.org/abs/2605.18689v1)に基づく解説用の模式図）
 
 ### リファレンス再構成の定量評価
 

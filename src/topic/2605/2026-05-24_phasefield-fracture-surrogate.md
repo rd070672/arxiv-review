@@ -4,6 +4,8 @@
 - トピック: 脆性破壊のフェーズフィールドシミュレーションを模倣する機械学習サロゲートの性能を体系的にベンチマーク評価した研究
 - タグ: Computation and Theory, Defects and Impurities, Nonlinear Response, Phase-Field Method, Surrogate Modeling, Machine Learning
 - 注目論文: Towards Robust Surrogate Models: Benchmarking Machine Learning Approaches to Expediting Phase Field Simulations of Brittle Fracture [[arXiv:2507.07237](https://arxiv.org/abs/2507.07237)]
+- DOI（arXiv版）　[10.48550/arXiv.2507.07237](https://doi.org/10.48550/arXiv.2507.07237)
+- ライセンス（[arXiv:2507.07237v2](https://arxiv.org/abs/2507.07237v2)）　[CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)
 - 参照論文数: 8
 
 ---

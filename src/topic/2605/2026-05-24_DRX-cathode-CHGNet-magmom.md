@@ -4,6 +4,9 @@
 - トピック: 充放電サイクルで誘起されるDRX→δ相変態のMn価数変化をCHGNetの電荷情報付き分子動力学シミュレーションで追跡する
 - タグ: Devices and Functional Materials / Phase Transitions; Charge Orbital and Spin Order / Machine Learning; Molecular Dynamics
 - 注目論文: [Modeling phase transformations in Mn-rich disordered rocksalt cathodes with machine learning interatomic potentials (arXiv:2506.20605)](https://arxiv.org/abs/2506.20605)
+- DOI（arXiv版）　[10.48550/arXiv.2506.20605](https://doi.org/10.48550/arXiv.2506.20605)
+- DOI（掲載誌）　[10.1103/mk2d-tjyj](https://doi.org/10.1103/mk2d-tjyj)
+- ライセンス（[arXiv:2506.20605v2](https://arxiv.org/abs/2506.20605v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数: 6
 
 ---

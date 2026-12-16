@@ -3,6 +3,8 @@
 - **執筆日**: 2026-03-28
 - **トピック**: La₃Ni₂O₇ における極性チェッカーボード電荷秩序と圧力誘起高温超伝導の競合
 - **注目論文**: R. Misawa et al., "Polar, checkerboard charge order in bilayer nickelate La₃Ni₂O₇", arXiv:2603.25119 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.25119](https://doi.org/10.48550/arXiv.2603.25119)
+- ライセンス（[arXiv:2603.25119v2](https://arxiv.org/abs/2603.25119v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 7
 
 ---

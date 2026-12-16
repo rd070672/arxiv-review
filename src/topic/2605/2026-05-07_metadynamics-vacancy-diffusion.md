@@ -4,6 +4,8 @@
 - トピック: 結晶中の欠陥拡散・相変態に対するメタダイナミクス拡張サンプリング法
 - タグ: Computation and Theory / Defects and Impurities; Phase Transitions / Molecular Dynamics; Machine Learning
 - 注目論文: arXiv:2604.09007 — "Metadynamics for Vacancy Dynamics in Crystals," Toyoura & Yamada (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.09007](https://doi.org/10.48550/arXiv.2604.09007)
+- ライセンス（[arXiv:2604.09007v5](https://arxiv.org/abs/2604.09007v5)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数: 7
 
 ---
@@ -37,6 +39,10 @@
 ---
 
 ## 3. 注目論文の核心
+
+![空孔を介した原子の移動を、配置の自由エネルギーと遷移障壁から考える。](figures/2604.09007/review-2026-05-07_metadynamics-vacancy-diffusion.svg)
+
+空孔を介した原子の移動を、配置の自由エネルギーと遷移障壁から考える。（[主論文](https://arxiv.org/abs/2604.09007v5)に基づく解説用の模式図）
 
 ### 空孔の「位置」を定義するという難問
 

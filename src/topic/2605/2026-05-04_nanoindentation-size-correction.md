@@ -4,6 +4,8 @@
 - トピック：機械学習と物理ガイド付きデータ拡張によるナノインデンテーション押し込みサイズ効果補正
 - タグ：Measurement and Spectroscopy / Structure and Microstructure; Bulk Alloys / Machine Learning
 - 注目論文：arXiv:2604.27775
+- DOI（arXiv版）　[10.48550/arXiv.2604.27775](https://doi.org/10.48550/arXiv.2604.27775)
+- ライセンス（[arXiv:2604.27775v4](https://arxiv.org/abs/2604.27775v4)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：6
 
 ---
@@ -41,6 +43,10 @@ MLがブラックボックスとして機能することへの懸念は、材料
 ---
 
 ## 3. 注目論文の核心
+
+![同じ材料で圧子の進入深さを変える。硬さの見かけの深さ依存性を補正することが目的である。](figures/2604.27775/review-2026-05-04_nanoindentation-size-correction.svg)
+
+同じ材料で圧子の進入深さを変える。硬さの見かけの深さ依存性を補正することが目的である。（[主論文](https://arxiv.org/abs/2604.27775v4)に基づく解説用の模式図）
 
 ### 何が問題だったか
 

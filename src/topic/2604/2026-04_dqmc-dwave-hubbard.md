@@ -4,6 +4,8 @@
 - **トピック**: ドープHubbard模型のd波超伝導とDQMCにおける符号問題の克服
 - **タグ**: Superconductivity and Strongly Correlated Systems / Spin Liquids and Quantum Many-Body Systems; Phase Transitions / Monte Carlo
 - **注目論文**: Wang & Lin, "Sign-Free Evidence for a d-Wave Superfluid Stiffness Dome in the Doped Hubbard Model," arXiv:2604.01737 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.01737](https://doi.org/10.48550/arXiv.2604.01737)
+- ライセンス（[arXiv:2604.01737v1](https://arxiv.org/abs/2604.01737v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照関連論文数**: 7
 
 ---
@@ -49,6 +51,10 @@ cuprate 実験では転移温度 $T_c$ と超流動密度 $\rho_s(0)$ が比例�
 ## 3. 注目論文の核心：何が前進し、何がまだ仮説か
 
 Wang と Lin の論文（2604.01737）が達成した最大の前進は、DQMC の伝播行列に**行列対数（matrix logarithm）** を適用することで「乗法的な符号問題」を「加法的な揺らぎ」に変換し、符号に依存しない有効ハミルトニアン $K_\text{eff}$ を構成したことである。
+
+![ドーピングに伴う超流動応答を調べる。右の符号はd波対称性の方向依存性を示す。](figures/2604.01737/review-2026-04_dqmc-dwave-hubbard.svg)
+
+ドーピングに伴う超流動応答を調べる。右の符号はd波対称性の方向依存性を示す。（[主論文](https://arxiv.org/abs/2604.01737v1)に基づく解説用の模式図）
 
 ### $K_\text{eff}$ の構成原理：対数が符号問題を消す
 

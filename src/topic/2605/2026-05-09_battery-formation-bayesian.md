@@ -4,6 +4,8 @@
 - トピック：多目的ベイズ最適化を用いたナトリウムイオン電池フォーメーション最適化の自律的閉ループ実験フレームワーク
 - タグ：Devices and Functional Materials / Energy-Efficient Functionality; Sensing / Machine Learning
 - 注目論文：Tosato et al., "Accelerating battery research with an AI interface between FINALES and Kadi4Mat," arXiv:2605.00909v1 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2605.00909](https://doi.org/10.48550/arXiv.2605.00909)
+- ライセンス（[arXiv:2605.00909v1](https://arxiv.org/abs/2605.00909v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - 参照論文数：6
 
 ---

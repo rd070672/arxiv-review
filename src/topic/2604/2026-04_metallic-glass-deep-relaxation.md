@@ -4,6 +4,8 @@
 - **トピック**: 金属ガラスの深部緩和とガラス転移の性質 ── 過剰熱容量ピークとインタースティシャル理論
 - **タグ**: Nonequilibrium and Dynamic Response / Bulk Alloys / Phase Transitions / Transport Measurements / Molecular Dynamics
 - **注目論文**: arXiv:2503.04443 — Makarov et al., "On the nature of the glass transition in metallic glasses after deep relaxation" (2025)
+- DOI（arXiv版）　[10.48550/arXiv.2503.04443](https://doi.org/10.48550/arXiv.2503.04443)
+- ライセンス（[arXiv:2503.04443v1](https://arxiv.org/abs/2503.04443v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 6
 
 ---

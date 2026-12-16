@@ -4,6 +4,9 @@
 - トピック：DFT が与える三次元電子密度スカラー場を、結晶グラフではなく量子力学的情報を担う高次元入力として直接用い、弾性率・形成エネルギー・Debye 温度を予測する物理認識型表現学習の方法論と意義
 - タグ：Computation and Theory / Electronic Structure / Machine Learning / Surrogate Modeling / First-Principles Calculations
 - 注目論文：[Physics Aware Representation Learning on Electronic Charge Density for Materials Property Prediction](https://arxiv.org/abs/2605.07227)（Kammampati Sai Kumar, Albert Linda, Shubham Kumar Maurya, Somnath Bhowmick, arXiv:2605.07227, 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2605.07227](https://doi.org/10.48550/arXiv.2605.07227)
+- DOI（掲載誌）　[10.1021/acs.jcim.6c00235](https://doi.org/10.1021/acs.jcim.6c00235)
+- ライセンス（[arXiv:2605.07227v1](https://arxiv.org/abs/2605.07227v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7
 
 ---

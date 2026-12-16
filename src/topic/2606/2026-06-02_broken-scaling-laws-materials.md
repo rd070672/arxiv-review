@@ -5,6 +5,9 @@
 
 - materials-informatics, neural-scaling-laws, dielectric-function, graph-neural-network, optical-properties, metals, data-efficiency, AI-for-Science
 - anchor論文：[Broken neural scaling laws in materials science](https://arxiv.org/abs/2602.05702)
+- DOI（arXiv版）　[10.48550/arXiv.2602.05702](https://doi.org/10.48550/arXiv.2602.05702)
+- DOI（掲載誌）　[10.1103/wv8r-7zr1](https://doi.org/10.1103/wv8r-7zr1)
+- ライセンス（[arXiv:2602.05702v1](https://arxiv.org/abs/2602.05702v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - 参照論文数：7本
 - 著者：Max Großmann, Malte Grunert, Erich Runge（テクニッシュ・ウニベルジテート・イルメナウ、物理学・マイクロナノ技術研究所）
 
@@ -43,6 +46,10 @@ LLMのスケーリング研究における重要な洞察の一つは「Chinchil
 ## 3. 注目論文の仮説・方法・主要成果
 
 Großmannら（2026）の研究の出発点は、「材料科学の機械学習モデルもNSLに従うはずだが、データの特殊性によって何らかの偏差が生じるかもしれない」という仮説であった。これを検証するために、彼らはまず大規模なデータセットを構築し、次にそのデータセット上で制御された条件でGNNのスケーリング挙動を測定した。
+
+![材料群の広がりとデータ点の数は異なる。誤差が減る割合が変わると単一のべき則では記述できない。](figures/2602.05702/review-2026-06-02_broken-scaling-laws-materials.svg)
+
+材料群の広がりとデータ点の数は異なる。誤差が減る割合が変わると単一のべき則では記述できない。（[主論文](https://arxiv.org/abs/2602.05702v1)に基づく解説用の模式図）
 
 ### データセット：201,361件の誘電関数
 

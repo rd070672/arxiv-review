@@ -4,6 +4,8 @@
 - **トピック**: 高エントロピー合金（HEA）中の表面偏析・侵入型欠陥・粒界偏析の原子スケール構造を、機械学習ポテンシャル（MLIP）と並列モンテカルロサンプリングによって探索する手法の最前線
 - **タグ**: Computation and Theory / Bulk Alloys; Defects and Impurities / Monte Carlo; Machine Learning
 - **注目論文**: arXiv:2603.08855（Siya Zhu & Raymundo Arroyave, 2026）
+- DOI（arXiv版）　[10.48550/arXiv.2603.08855](https://doi.org/10.48550/arXiv.2603.08855)
+- ライセンス（[arXiv:2603.08855v1](https://arxiv.org/abs/2603.08855v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照論文数**: 6本（注目論文1 + 関連論文5）
 
 ---

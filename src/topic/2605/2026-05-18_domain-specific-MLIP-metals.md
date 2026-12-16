@@ -4,6 +4,8 @@
 - トピック：合金設計を加速する機械学習原子間ポテンシャルの精度・効率トレードオフと、ドメイン特化戦略による突破口
 - タグ：Computation and Theory / Bulk Alloys; Phase Transitions / Machine Learning; Molecular Dynamics
 - 注目論文：[A domain-specific machine learning potential model for metallic materials spanning 53 elements](https://www.nature.com/articles/s41524-026-02072-3)（npj Computational Materials, 2026）
+- DOI（掲載誌）　[10.1038/s41524-026-02072-3](https://doi.org/10.1038/s41524-026-02072-3)
+- ライセンス（掲載誌版）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - 参照論文数：8本
 
 ---

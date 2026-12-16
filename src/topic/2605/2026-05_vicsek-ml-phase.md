@@ -4,6 +4,8 @@
 - トピック：ヴィクセックモデルの相図を機械学習で描く：集団運動の秩序-無秩序転移を解剖する
 - タグ：Nonequilibrium and Dynamic Response / Nonequilibrium Phase Transitions / Machine Learning
 - 注目論文：arXiv:2604.28167「Mapping the Phase Diagram of the Vicsek Model with Machine Learning」Bai & Le (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.28167](https://doi.org/10.48550/arXiv.2604.28167)
+- ライセンス（[arXiv:2604.28167v2](https://arxiv.org/abs/2604.28167v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6本
 
 ---

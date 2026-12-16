@@ -4,6 +4,8 @@
 - 要旨：無限層ニッケル酸化物超伝導体 Nd0.85Sr0.15NiO2 の自由膜に圧力を加えると超伝導転移温度 Tc が単調に増加し、90 GPa 近傍で液体窒素温度に迫ることが最近の実験で示された。本稿では、この現象を理論的に解明した注目論文（arXiv:2605.24565）を核に、第一原理計算に基づく7軌道有効モデルと揺らぎ交換（FLEX）近似によって Tc 上昇の機構を詳しく解説する。鍵となる知見は「Ni 1価に由来する過剰に強い電子相関（大きな U/|t| 比）が Tc を抑制しており、圧力がこの比を減少させることで超伝導を増強する」という描像である。ニッケル酸化物と銅酸化物の比較・d 波対称性の証拠・今後の展望についても包括的に論じる。
 - タグ：Superconductivity and Strongly Correlated Systems / Thin Films and Interfaces; Low-Temperature Properties / First-Principles Calculations; Transport Measurements
 - 注目論文：[Seki et al., "Theoretical study of superconductivity in freestanding infinite-layer nickelate membranes under pressure: mitigation of excess correlation enhances Tc", arXiv:2605.24565 (2026)](https://arxiv.org/abs/2605.24565)
+- DOI（arXiv版）　[10.48550/arXiv.2605.24565](https://doi.org/10.48550/arXiv.2605.24565)
+- ライセンス（[arXiv:2605.24565v2](https://arxiv.org/abs/2605.24565v2)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - 参照論文数：7
 
 ---

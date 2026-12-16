@@ -4,6 +4,8 @@
 - **トピック**: 電気熱量効果（ECE）／弛緩型強誘電体における極性フラストレーション戦略
 - **タグ**: Devices and Functional Materials / Phase Transitions; Coupled-Field Response / First-Principles Calculations; Neutron Scattering
 - **注目論文**: Feng Li et al., "Robust Electrocaloric Performance Enabled by Highly-Polar Frustrated Nanodomains in NaNbO₃-Based Ferrodistortive Relaxor," arXiv:2602.21520 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2602.21520](https://doi.org/10.48550/arXiv.2602.21520)
+- ライセンス（[arXiv:2602.21520v1](https://arxiv.org/abs/2602.21520v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照関連論文数**: 10本
 
 ---
@@ -49,6 +51,10 @@ ECE の実験的評価には、断熱温度変化を直接計測する「直接�
 ## 3. 注目論文の核心：何が前進し、何がまだ仮説か
 
 2026 年 2 月に投稿された Feng Li らの論文（arXiv:2602.21520）は、「**広温度帯と高 ECE を同時に実現する**」という目標に対して、従来と全く異なる設計思想からアプローチした点で注目に値する。
+
+![電場を加えたときに分極の配向が変化する。配向の自由度と電気熱量応答の関係を調べる。](figures/2602.21520/review-2026-04_electrocaloric-polar-frustration.svg)
+
+電場を加えたときに分極の配向が変化する。配向の自由度と電気熱量応答の関係を調べる。（[主論文](https://arxiv.org/abs/2602.21520v1)に基づく解説用の模式図）
 
 ### 何が達成されたのか
 

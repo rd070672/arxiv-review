@@ -4,6 +4,9 @@
 - **トピック**: クラスターモット絶縁体Nb₃Cl₈における励起子の次元性依存分散——フラットバンド・強相関・層間結合が織りなす異常な光学応答
 - **タグ**: Superconductivity and Strongly Correlated Systems / Excitons and Photoinduced Response; Low-Dimensional Materials / Measurement and Spectroscopy; First-Principles Calculations
 - **注目論文**: Z. Su et al., "Dimensionality-Dependent Exciton Dispersion in a Single-Band Mott Insulator," *Phys. Rev. Lett.* **136**, 106502 (2026); arXiv:2603.22695
+- DOI（arXiv版）　[10.48550/arXiv.2603.22695](https://doi.org/10.48550/arXiv.2603.22695)
+- DOI（掲載誌）　[10.1103/1z8v-hvkf](https://doi.org/10.1103/1z8v-hvkf)
+- ライセンス（[arXiv:2603.22695v1](https://arxiv.org/abs/2603.22695v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 8本
 
 ---

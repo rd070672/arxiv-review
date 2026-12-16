@@ -4,6 +4,8 @@
 - **トピック**: フォノン熱ホール効果・電荷パドル・トポロジカル絶縁体
 - **タグ**: Phonons and Thermal Properties / Thermal Transport; Topological Properties / Transport Measurements
 - **注目論文**: R. Sharma, Y. Wang, Y. Ando, A. Rosch, T. Lorenz, "Microscopic origin of an exceptionally large phonon thermal Hall effect from charge puddles in a topological insulator," arXiv:2602.05569 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2602.05569](https://doi.org/10.48550/arXiv.2602.05569)
+- ライセンス（[arXiv:2602.05569v1](https://arxiv.org/abs/2602.05569v1)）　[CC BY-NC-ND 4.0](https://creativecommons.org/licenses/by-nc-nd/4.0/)
 - **参照関連論文数**: 7
 
 ---

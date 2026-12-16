@@ -4,6 +4,9 @@
 - トピック：強化学習による等価回路モデル自動生成と電気化学インピーダンス分光の自律解析
 - タグ：Measurement and Spectroscopy / Sensing / Devices and Functional Materials / Machine Learning
 - 注目論文：arXiv:2604.27266「AutoREC: A software platform for developing reinforcement learning agents for equivalent circuit model generation from electrochemical impedance spectroscopy data」
+- DOI（arXiv版）　[10.48550/arXiv.2604.27266](https://doi.org/10.48550/arXiv.2604.27266)
+- DOI（掲載誌）　[10.1016/j.commatsci.2026.115242](https://doi.org/10.1016/j.commatsci.2026.115242)
+- ライセンス（[arXiv:2604.27266v4](https://arxiv.org/abs/2604.27266v4)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6本
 
 ---

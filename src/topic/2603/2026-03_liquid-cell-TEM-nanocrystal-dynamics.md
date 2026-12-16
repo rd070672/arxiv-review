@@ -4,6 +4,9 @@
 - **トピック**: 液中電子顕微鏡・深層学習ノイズ除去・ナノ結晶動的構造・可逆的結晶化揺らぎ・溶解ダイナミクス
 - **タグ**: Measurement and Spectroscopy / Nanostructures; Nonequilibrium and Dynamic Response / TEM; Machine Learning
 - **注目論文**: S. Kang et al., "Visualizing Millisecond Atomic Dynamics of Nanocrystals in Liquid," arXiv:2603.24776 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.24776](https://doi.org/10.48550/arXiv.2603.24776)
+- DOI（掲載誌）　[10.1021/jacs.6c08238](https://doi.org/10.1021/jacs.6c08238)
+- ライセンス（[arXiv:2603.24776v1](https://arxiv.org/abs/2603.24776v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 5本
 
 ---

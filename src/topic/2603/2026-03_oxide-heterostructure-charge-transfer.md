@@ -6,7 +6,11 @@
   - main-area: 電子構造
   - sub-area: ヘテロ構造 / 薄膜・界面
   - method-tag: 放射光計測 / 第一原理計算
-- **注目論文**: A. K. Jaiswal et al., "Interfacial charge-transfer in 3d/5d complex oxide heterostructures," arXiv:2603.25514 (2026)
+- **注目論文**: A. K. Jaiswal et al., "Interfacial charge-transfer in 3d/5d complex oxide heterostructures," arXiv:2603.25514v1 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.25514](https://doi.org/10.48550/arXiv.2603.25514)
+- DOI（掲載誌）　[10.1002/smsc.70445](https://doi.org/10.1002/smsc.70445)
+- ライセンス（[arXiv:2603.25514v1](https://arxiv.org/abs/2603.25514v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
+- 図の出典　主論文の図は初版（v1）の利用条件に基づく。
 - **参照関連論文数**: 5 本
 
 ---
@@ -274,7 +278,7 @@ $$
 
 ## 9. まとめと今後の論点
 
-本稿では，Jaiswal らの最新研究（arXiv:2603.25514）を核に，3d/5d 複合酸化物ヘテロ界面における界面電荷移動（ICT）の物理を解説した。この研究の本質的な貢献は，次の三点に集約される。
+本稿では，Jaiswal らの最新研究（arXiv:2603.25514v1）を核に，3d/5d 複合酸化物ヘテロ界面における界面電荷移動（ICT）の物理を解説した。この研究の本質的な貢献は，次の三点に集約される。
 
 **① 電気陰性度差が ICT の主駆動力**：SrIrO₃ と 4 種の 3d ペロブスカイトの系統比較から，ICT 量が電気陰性度差 $\Delta\chi$ と線形に相関することを初めて実験的に実証した。これにより，材料テーブルを参照するだけで ICT の大きさを事前予測できる「材料設計指針」が確立された。
 
@@ -306,4 +310,4 @@ Os（オスミウム）酸化物（SrOsO₃）や Re（レニウム）酸化物�
 
 ---
 
-> **ライセンス表記（図について）**: 注目論文 arXiv:2603.25514 の図は Creative Commons Attribution 4.0 International (CC BY 4.0) ライセンスの下で使用。© 2026 A. K. Jaiswal et al.
+> **ライセンス表記（図について）**: 注目論文 arXiv:2603.25514v1 の図は Creative Commons Attribution 4.0 International (CC BY 4.0) ライセンスの下で使用。© 2026 A. K. Jaiswal et al.

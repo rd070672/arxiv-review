@@ -4,6 +4,8 @@
 - **トピック**: grain-boundary-self-pinning-KMC
 - **タグ**: Structure and Microstructure / Defects and Impurities; Phase Transitions / Monte Carlo
 - **注目論文**: arXiv:2602.10353 — "Self-pinning mechanism for grain boundary stabilization" (Hussein & Mishin, 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2602.10353](https://doi.org/10.48550/arXiv.2602.10353)
+- ライセンス（[arXiv:2602.10353v1](https://arxiv.org/abs/2602.10353v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 7本
 
 ---

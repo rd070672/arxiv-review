@@ -4,6 +4,9 @@
 - トピック：遷移金属ダイカルコゲナイドヘテロ二層膜における格子熱伝導率の大きさ・方向制御とリラクソン描像
 - Phonons and Thermal Properties / Thermal Transport; Low-Dimensional Materials / First-Principles Calculations
 - 注目論文：arXiv:2604.25576
+- DOI（arXiv版）　[10.48550/arXiv.2604.25576](https://doi.org/10.48550/arXiv.2604.25576)
+- DOI（掲載誌）　[10.1088/2053-1583/aeaa68](https://doi.org/10.1088/2053-1583/aeaa68)
+- ライセンス（[arXiv:2604.25576v1](https://arxiv.org/abs/2604.25576v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7
 
 ---

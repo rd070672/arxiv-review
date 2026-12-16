@@ -4,6 +4,8 @@
 - トピック：条件付き生成モデルを用いたMAXフェーズ材料の逆設計と新規組成探索
 - Computation and Theory / Inverse Design / Machine Learning / Surrogate Modeling
 - 注目論文：Swain et al., "Conditional Generative Models Enable Targeted Exploration of MAX Phase Design Space", arXiv:2604.27709 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.27709](https://doi.org/10.48550/arXiv.2604.27709)
+- ライセンス（[arXiv:2604.27709v1](https://arxiv.org/abs/2604.27709v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

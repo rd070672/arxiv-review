@@ -4,6 +4,8 @@
 - トピック：トランスフォーマーで統計力学を解く：スピン系の機械学習サンプリングの最前線
 - タグ：Computation and Theory / Phase Transitions; Spin Liquids and Quantum Many-Body Systems / Machine Learning
 - 注目論文：arXiv:2604.27738 "Sampling two-dimensional spin systems with transformers"
+- DOI（arXiv版）　[10.48550/arXiv.2604.27738](https://doi.org/10.48550/arXiv.2604.27738)
+- ライセンス（[arXiv:2604.27738v1](https://arxiv.org/abs/2604.27738v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6
 
 ---

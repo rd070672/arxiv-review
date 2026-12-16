@@ -4,6 +4,8 @@
 - トピック：CoFeB/NiFe 二層膜のらせん磁化状態が生み出す非相反スピン波伝搬と，その周波数シフトを支配する層間交換相互作用の物理的起源
 - タグ：Magnetism and Spin / Thin Films and Interfaces / Magnons and Spin Dynamics / Transport Measurements
 - 注目論文：Negrete et al., "Nonreciprocal spin waves of helical magnetization states in CoFeB/NiFe bilayers," arXiv:2604.00922 (2026) [https://arxiv.org/abs/2604.00922](https://arxiv.org/abs/2604.00922)
+- DOI（arXiv版）　[10.48550/arXiv.2604.00922](https://doi.org/10.48550/arXiv.2604.00922)
+- ライセンス（[arXiv:2604.00922v1](https://arxiv.org/abs/2604.00922v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7
 
 ---

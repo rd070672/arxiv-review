@@ -4,6 +4,8 @@
 - トピック：局所・大域情報を同時に扱う新しいGNNアーキテクチャ（CrysFracGNN）が、Mo-Nb-Ta-W系高エントロピー合金のエネルギー予測でDFT精度に匹敵する性能を示し、AIによる合金設計加速の可能性を示した。
 - タグ：Computation and Theory / Bulk Alloys / Machine Learning; First-Principles Calculations
 - 注目論文：Kotama & Huang, "Crystal Fractional Graph Neural Network for Energy Prediction of High-Entropy Alloys," arXiv:2605.08103 (2026) [https://arxiv.org/abs/2605.08103](https://arxiv.org/abs/2605.08103)
+- DOI（arXiv版）　[10.48550/arXiv.2605.08103](https://doi.org/10.48550/arXiv.2605.08103)
+- ライセンス（[arXiv:2605.08103v1](https://arxiv.org/abs/2605.08103v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 
 ---

@@ -4,6 +4,8 @@
 - トピック：アモルファス固体（金属ガラス）における塑性変形とトポロジカル欠陥
 - タグ：Structure and Microstructure / Defects and Impurities; Bulk Alloys / Molecular Dynamics
 - 注目論文：Baggioli, Falk, Kob, "Topological Defects in Amorphous Solids" (arXiv:2604.07061, 2026)
+- DOI（arXiv版）　[10.48550/arXiv.2604.07061](https://doi.org/10.48550/arXiv.2604.07061)
+- ライセンス（[arXiv:2604.07061v2](https://arxiv.org/abs/2604.07061v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7
 
 ---

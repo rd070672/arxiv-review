@@ -6,6 +6,9 @@
 タグ: AI-for-science, solid-state-synthesis, machine-learning-interatomic-potential, Onsager-transport, ion-correlations, cellular-automaton, Ba-Ti-O, kinetic-selectivity
 
 - アンカー論文：[Ion correlations explain kinetic selectivity in diffusion-limited solid-state synthesis reactions (Nature Materials 2026)](https://doi.org/10.1038/s41563-026-02596-5)、arXiv版：[arXiv:2501.08560](https://arxiv.org/abs/2501.08560)
+- DOI（arXiv版）　[10.48550/arXiv.2501.08560](https://doi.org/10.48550/arXiv.2501.08560)
+- DOI（掲載誌）　[10.1038/s41563-026-02596-5](https://doi.org/10.1038/s41563-026-02596-5)
+- ライセンス（[arXiv:2501.08560v2](https://arxiv.org/abs/2501.08560v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：7本
 - 著者：Vir Karan・Max C. Gallant・Yuxing Fei・Gerbrand Ceder・Kristin A. Persson（カリフォルニア大学バークレー校 / Lawrence Berkeley National Laboratory）
 
@@ -40,6 +43,10 @@
 固相合成実験は、「温度T・加熱時間t・出発組成x」という三次元の実験パラメータ空間を持つ。これらを網羅的に実験するのは非現実的であり、AIによる事前予測と絞り込みが求められる。Karan et al.のフレームワークは、「与えられた加熱プロファイルと前駆体組成に対し、どの相がいつどれほど形成されるか」を時間・温度の関数として予測する。「この種の完全な4次元予測（相、量、時間、温度）がどの系で、どの程度の精度で可能か」という問いは、AIを固相合成設計に実際に使えるかを判断する重要な評価軸である。
 
 ## 3. 注目論文の仮説・方法・主要成果
+
+![二つの前駆体の反応界面。イオンが固体内を移動して生成相が形成される過程を示す。](figures/2501.08560/source-2-fig1.png)
+
+原論文の図1　二つの前駆体の反応界面。イオンが固体内を移動して生成相が形成される過程を示す。　Karan, Vir、Gallant, Max C.、Fei, Yuxing ほか、[arXiv:2501.08560v2](https://arxiv.org/abs/2501.08560v2)、[Fig. 1（PDF 3ページ）](https://arxiv.org/pdf/2501.08560v2#page=3)、[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)。原図を改変せず転載。
 
 ### 研究目的と核心仮説
 

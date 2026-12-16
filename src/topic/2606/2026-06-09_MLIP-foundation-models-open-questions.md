@@ -5,6 +5,8 @@
 
 - AI-for-science, MLIP-foundation-model, universal-potential, long-range-interaction, benchmark, OOD-generalization, scalability, Matbench-Discovery
 - anchor論文：[Six Open Questions in Machine-Learned Interatomic Potential Foundation Models](https://arxiv.org/abs/2606.07327)
+- DOI（arXiv版）　[10.48550/arXiv.2606.07327](https://doi.org/10.48550/arXiv.2606.07327)
+- ライセンス（[arXiv:2606.07327v2](https://arxiv.org/abs/2606.07327v2)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：8本
 - 著者名：Isabel Creed, Tim Rein, Ingvars Vitenburgs, Wojciech G. Stark, Viktor Ellingsson, Ahmed Y. Ismail, Guangyu Liu, Yuchen Lou, Bradley A. A. Martin, Cyprien Bone, Matthew A. H. Walker, Mueen Taj, Shirui Wang, Kelvin Wong, Ruiqi Wu, Prakriti Kayastha, Bingqing Cheng, Aditi Krishnapriyan, Michele Ceriotti, Marcel F. Langer, Jarvist Moore Frost, Alex M. Ganose, Venkat Kapil, Keith T. Butler（英国・スイス・米国の複数機関）
 

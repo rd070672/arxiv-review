@@ -7,6 +7,8 @@
   - sub-area: Surrogate Modeling; Defects and Impurities; Nonequilibrium and Dynamic Response
   - method-tag: Machine Learning; Molecular Dynamics; Surrogate Modeling
 - **anchor論文**: [Uncertainty-aware Machine Learning Interatomic Potentials via Learned Functional Perturbations](https://arxiv.org/abs/2605.19939) (arXiv:2605.19939)
+- DOI（arXiv版）　[10.48550/arXiv.2605.19939](https://doi.org/10.48550/arXiv.2605.19939)
+- ライセンス（[arXiv:2605.19939v2](https://arxiv.org/abs/2605.19939v2)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: MLIPの不確かさをアンサンブルなしに確率的に定量化できるか、そしてその「校正された不確かさ」が能動学習・シミュレーション信頼性にどう貢献するか。
 
@@ -65,6 +67,10 @@ $$\text{CRPS}(P, y) = \int_{-\infty}^{\infty} [F(x) - \mathbf{1}(x \geq y)]^2 dx
 ---
 
 ## 3. どこまで分かったのか
+
+![同一の配置に対してポテンシャルを変動させ、予測の広がりが誤差を反映するか検証する。](figures/2605.19939/review-2026-05-30_uncertainty-aware-MLIP-CRPS.svg)
+
+同一の配置に対してポテンシャルを変動させ、予測の広がりが誤差を反映するか検証する。（[主論文](https://arxiv.org/abs/2605.19939v2)に基づく解説用の模式図）
 
 ### 結果の信頼性と限界
 

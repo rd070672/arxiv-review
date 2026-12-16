@@ -7,6 +7,8 @@
   - sub-area: Spin Liquids and Quantum Many-Body Systems; Phase Transitions
   - method-tag: Neural Quantum States; Variational Monte Carlo; Machine Learning
 - **anchor論文**: [Parallel Scan Recurrent Neural Quantum States for Scalable Variational Monte Carlo](https://arxiv.org/abs/2605.13807) (arXiv:2605.13807)
+- DOI（arXiv版）　[10.48550/arXiv.2605.13807](https://doi.org/10.48550/arXiv.2605.13807)
+- ライセンス（[arXiv:2605.13807v1](https://arxiv.org/abs/2605.13807v1)）　[arXiv 非独占的配信許諾](https://arxiv.org/licenses/nonexclusive-distrib/1.0/)
 - **参照論文数**: 7本
 - **この記事の中心的な問い**: 並列スキャンアルゴリズムは RNN-NQS のスケーラビリティ問題をどのように解決するか、そして現在の NQS の最前線にある「熱力学的極限への到達」という目標においてどんな役割を担うか。
 
@@ -88,6 +90,10 @@ $$\log |\psi(\boldsymbol{\sigma})|^2 = \sum_{t=1}^{N} \log p(\sigma_t | \sigma_1
 ---
 
 ## 3. どこまで分かったのか
+
+![サイト列を複数の区間に分け、部分的な計算結果を並列にまとめる考え方を示す。](figures/2605.13807/review-2026-05-30_PSR-NQS-scalable-variational-Monte-Carlo.svg)
+
+サイト列を複数の区間に分け、部分的な計算結果を並列にまとめる考え方を示す。（[主論文](https://arxiv.org/abs/2605.13807v1)に基づく解説用の模式図）
 
 ### 精度とスケールのトレードオフ
 

@@ -4,6 +4,8 @@
 - **トピック**: 準結晶の電子構造への第一原理アプローチ：高次元からの射影と密度汎関数理論の融合
 - **タグ**: Electronic Structure / Topological Properties; Phase Transitions / First-Principles Calculations
 - **注目論文**: Nop et al., "Cut-and-Project Density Functional Theory for Quasicrystals", arXiv:2603.14590 (2026)
+- DOI（arXiv版）　[10.48550/arXiv.2603.14590](https://doi.org/10.48550/arXiv.2603.14590)
+- ライセンス（[arXiv:2603.14590v1](https://arxiv.org/abs/2603.14590v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - **参照関連論文数**: 8
 
 ---

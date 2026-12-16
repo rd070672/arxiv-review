@@ -4,6 +4,8 @@
 - トピック：渦-反渦対の巨視的配置から顕微的スピン配置を生成的ニューラルネットワークで再構成し、BKT転移近傍の熱力学量と位相的構造を定量検証する
 - タグ：Magnetism and Spin / Topological Properties; Spin Liquids and Quantum Many-Body Systems / Machine Learning; Monte Carlo
 - 注目論文：[Reconstruction of spin structures from topological charge distributions via generative neural network systems (arXiv:2605.00732)](https://arxiv.org/abs/2605.00732)
+- DOI（arXiv版）　[10.48550/arXiv.2605.00732](https://doi.org/10.48550/arXiv.2605.00732)
+- ライセンス（[arXiv:2605.00732v1](https://arxiv.org/abs/2605.00732v1)）　[CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)
 - 参照論文数：6本
 
 ---
