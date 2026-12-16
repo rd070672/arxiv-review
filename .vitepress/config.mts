@@ -1,5 +1,6 @@
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
+import { fields, labelArticle } from './fields.mjs'
 import { groupHomeArticles } from './home-articles.mjs'
 import { mathRendering } from './math-cache.mjs'
 
@@ -27,6 +28,8 @@ export default defineConfig({
       md.core.ruler.before('block', 'home-articles', (state) => {
         if (state.env.relativePath === 'index.md' && state.env.frontmatter?.layout === 'home') {
           state.src = groupHomeArticles(state.src)
+        } else if (/^(topic|review|focus|survey|summary)\//.test(state.env.relativePath ?? '')) {
+          state.src = labelArticle(state.src, state.env.relativePath.replace(/\.md$/, ''))
         }
       })
     },
@@ -82,7 +85,13 @@ export default defineConfig({
     darkModeSwitchLabel: '表示モード',
     nav: [
       { text: 'ホーム', link: '/' },
+      { text: '最近の記事', link: '/#recent' },
       { text: '過去の記事', link: '/#articles' },
+      {
+        text: '分野別記事',
+        activeMatch: '^/fields/',
+        items: fields.map(({ id, name }) => ({ text: name, link: '/fields/' + id }))
+      },
       { text: 'このサイトについて', link: '/about' },
       { text: '更新履歴', link: '/changelog' },
     ],

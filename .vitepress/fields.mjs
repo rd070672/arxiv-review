@@ -1,0 +1,78 @@
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
+import assigned from './article-fields.json' with { type: 'json' }
+
+// IDs stay stable in URLs, while names are shared by menus and badges.
+export const fields = [
+  ['magnetism', '磁性', /磁性|磁気|磁化|スピン|マグノン|磁壁|磁場|磁石|強磁|反強磁|磁歪/g],
+  ['superconductivity', '超伝導', /超伝導|クーパー対|ジョセフソン|超流動|ニッケレート|BCS/g],
+  ['quantum', '量子物性', /量子|電子|バンド|励起子|絶縁体|トポロジ|軌道|強相関|半導体|分極|光学/g],
+  ['materials', '材料科学', /材料|合金|結晶|金属|構造|界面|酸化物|薄膜|電池|触媒|弾性|転位|ガラス|塑性|合成/g],
+  ['transport', '熱・輸送', /熱|輸送|拡散|伝導率|電流|フォノン|格子振動|電気抵抗|流体|流れ/g],
+  ['measurement', '計測', /計測|測定|観測|分光|顕微鏡|回折|光電子|中性子|X線|散乱|実験|検出|ARPES/g],
+  ['learning', '機械学習', /機械学習|深層学習|ニューラル|強化学習|生成モデル|情報学|AI|MLIP|GNN|LLM|予測|学習/g],
+  ['statistical', '統計物理', /統計|揺らぎ|ゆらぎ|相転移|臨界|集団|非平衡|エントロピー|動力学|細胞|緩和|確率|乱雑|モンテカルロ|ソフトマター/g]
+].map(([id, name, match]) => ({ id, name, match }))
+
+const byName = new Map(fields.map(field => [field.name, field]))
+const cache = new Map()
+export function articleFields(slug, source) {
+  const names = assigned[slug]
+  if (names) {
+    if (names.length !== 3 || new Set(names).size !== 3 || names.some(name => !byName.has(name))) {
+      throw new Error('分野ラベルを確認してください ' + slug)
+    }
+    return names.map(name => byName.get(name))
+  }
+  if (source === undefined) {
+    if (cache.has(slug)) return cache.get(slug)
+    if (!/^(topic|review|focus|summary|survey)\/[\w./-]+$/.test(slug) || slug.includes('..')) {
+      throw new Error('記事パスを確認してください ' + slug)
+    }
+    source = readFileSync(resolve('src', slug + '.md'), 'utf8')
+  }
+  // New articles, including handwritten ones, get labels without a database on CI.
+  const title = source.match(/^# (.+)$/m)?.[1] ?? ''
+  const tags = source.split('\n', 35).filter(l => /タグ|トピック|分野/.test(l)).join(' ')
+  const scores = fields.map(field => {
+    const hits = text => new Set(text.match(field.match)).size
+    return { field, score: 12 * hits(title) + 5 * hits(tags) + hits(source.slice(0, 4500)) }
+  })
+  // In sparse metadata, prefer broad fields to a highly specific subject.
+  for (const [index, bonus] of [[3, .3], [7, .2], [2, .1]]) scores[index].score += bonus
+  const result = scores.sort((a,b) => b.score - a.score).slice(0,3).map(x => x.field)
+  cache.set(slug, result)
+  return result
+}
+
+export function badge(field, secondary = false) {
+  return '<span class="field-badge field-' + field.id + (secondary ? ' secondary' : '') + '">' + field.name + '</span>'
+}
+
+export function labelArticle(source, slug) {
+  const [primary, ...secondary] = articleFields(slug, source)
+  const link = (field, muted) => '[' + badge(field, muted) + '](/fields/' + field.id + ')'
+  const row = '<span class="field-caption">主要ラベル</span> ' + link(primary, false) +
+    ' <span class="field-caption sub">副ラベル</span> ' + secondary.map(f => link(f, true)).join(' ')
+  const lines = source.split(/\r?\n/)
+  const firstSection = lines.findIndex(l => l.startsWith('## '))
+  const top = lines.slice(0, firstSection < 0 ? 36 : firstSection)
+  const author = top.findIndex(l => /^[-*] (?:\*\*)?著者(?:名)?(?:\*\*)?[：:　 ]/.test(l))
+  const tag = top.findIndex(l => /^(?:[-*] )?(?:\*\*)?タグ(?:\*\*)?[：:　 ]|^- (?:AI-for-science|materials-informatics),/.test(l))
+  if (author >= 0) {
+    if (tag >= 0 && tag < author) {
+      const [original] = lines.splice(tag, 1)
+      lines.splice(author, 0, '- ' + row, '- ' + original.replace(/^- /,'').replace(/^(?!タグ)/,'タグ：'))
+    } else {
+      lines.splice(author+1, 0, '- ' + row)
+    }
+  } else if (tag >= 0) {
+    lines.splice(tag, 0, '- ' + row)
+  } else {
+    const meta = top.findIndex(l => /^(?:[-*] )?(?:\*\*)?(執筆日|作成日|対象期間)/.test(l))
+    const bullet = lines[meta]?.match(/^[-*] /)?.[0]
+    if (bullet) lines.splice(meta+1, 0, bullet + row)
+    else lines.splice(meta >= 0 ? meta+1 : Math.max(0, top.findIndex(l => l.startsWith('# '))+1), 0, '', row, '')
+  }
+  return lines.join('\n')
+}

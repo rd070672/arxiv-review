@@ -109,3 +109,97 @@
 .vp-doc {
   line-break: strict;
 }
+
+/* Article fields */
+.field-magnetism { --field: #b63159; }
+.field-superconductivity { --field: #6044b2; }
+.field-quantum { --field: #245cba; }
+.field-materials { --field: #996011; }
+.field-transport { --field: #ac4515; }
+.field-measurement { --field: #0e7380; }
+.field-learning { --field: #4753a4; }
+.field-statistical { --field: #25734c; }
+.dark .field-magnetism { --field: #ffa2b7; }
+.dark .field-superconductivity { --field: #c6acff; }
+.dark .field-quantum { --field: #8bc5ff; }
+.dark .field-materials { --field: #f6d175; }
+.dark .field-transport { --field: #ffae7e; }
+.dark .field-measurement { --field: #6ce1df; }
+.dark .field-learning { --field: #b0baff; }
+.dark .field-statistical { --field: #8bdfa1; }
+.vp-doc .field-badge {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 .6em;
+  min-height: 1.95em;
+  font-size: .77rem;
+  font-weight: 650;
+  letter-spacing: .025em;
+  line-height: 1.35;
+  border-radius: 6px;
+  white-space: nowrap;
+  vertical-align: middle;
+  color: var(--field);
+  background: color-mix(in srgb, var(--field) 13%, transparent);
+  border: 1px solid color-mix(in srgb, var(--field) 30%, transparent);
+}
+.vp-doc .field-badge.secondary {
+  border-color: var(--vp-c-divider);
+  background: var(--vp-c-bg-soft);
+  color: var(--vp-c-text-2);
+  font-weight: 500;
+}
+.vp-doc .field-caption {
+  color: var(--vp-c-text-2);
+  font-size: .85rem;
+  white-space: nowrap;
+}
+.field-caption.sub { margin-left: .65em; }
+.vp-doc a:has(> .field-badge) { text-decoration: none; }
+.vp-doc a:is(:hover,:focus-visible) > .field-badge {
+  border-color: var(--field);
+  color: var(--field);
+}
+.vp-doc li > a:has(> .field-badge + span) {
+  display: grid;
+  grid-template-columns: 5.65em minmax(0, 1fr);
+  gap: .8em;
+  align-items: start;
+  color: var(--vp-c-text-1);
+  line-height: 1.8;
+  text-decoration: none;
+}
+.vp-doc li > a > .field-badge:has(+ span) { margin-top: .2em; }
+.vp-doc li > a:is(:hover,:focus-visible) > .field-badge + span {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
+#recent, #articles { scroll-margin-top: calc(var(--vp-nav-height) + 12px); }
+.field-page .vp-doc h1 { margin-bottom: 12px; }
+.field-page .vp-doc h1 + p { color: var(--vp-c-text-2); font-size: .9rem; }
+.field-page .vp-doc p:has(> .field-badge) {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid var(--vp-c-divider);
+}
+.field-page .vp-doc h3 { font-size: .9rem; color: var(--vp-c-text-2); }
+.field-page .vp-doc ul { list-style: none; padding: 0; }
+.field-page .vp-doc li { margin: 0; padding: 8px 0; }
+@media (max-width: 600px) {
+  .vp-doc li > a:has(> .field-badge + span) { grid-template-columns: 4.85em minmax(0, 1fr); gap: .6em; }
+  .vp-doc .field-badge { font-size: .72rem; }
+  .vp-doc .field-caption.sub { margin-left: .2em; }
+}
+@media (min-width: 768px) and (max-width: 1179px) {
+  .VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink,.VPFlyout > button) {
+    font-size: 13px;
+    padding-inline: 6px;
+    white-space: nowrap;
+  }
+  .VPNavBar .VPNavBarSearch .DocSearch-Button { width: 36px; padding: 0; justify-content: center; }
+  .VPNavBar .VPNavBarSearch :is(.DocSearch-Button-Placeholder,.DocSearch-Button-Keys) { display: none; }
+}

@@ -11,7 +11,14 @@ export default {
       // https://vitepress.dev/guide/extending-default-theme#layout-slots
     })
   },
-  enhanceApp({ app, router, siteData }) {
-    // ...
+  enhanceApp() {
+    if (typeof document !== 'undefined') {
+      document.addEventListener('click', event => {
+        const link = (event.target as Element)?.closest?.('a')
+        if (link?.hash === '#recent') {
+          document.querySelector<HTMLDetailsElement>('details#recent')?.setAttribute('open', '')
+        }
+      }, true)
+    }
   }
 } satisfies Theme

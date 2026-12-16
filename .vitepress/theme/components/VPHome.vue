@@ -56,7 +56,7 @@ import { VPHomeHero, VPHomeFeatures } from 'vitepress/theme'
   }
 }
 .home-articles {
-  max-width: 896px;
+  max-width: 1056px;
   margin: 0 auto;
   padding: 8px 24px 56px;
   line-break: strict;
