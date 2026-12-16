@@ -447,7 +447,7 @@ export default defineConfig({
     ],
 
     footer: {
-      message: '<a href="/privacy">プライバシーポリシー</a>',
+      message: 'Amazonのアソシエイトとして、Bussei Reviewは適格販売により収入を得ています。<br><a href="/privacy">プライバシーポリシー</a>',
       copyright: '© 2026 - Bussei.jp. All rights reserved.',
     },
   },

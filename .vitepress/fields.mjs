@@ -1,6 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import assigned from './article-fields.json' with { type: 'json' }
+import journals from './journals.json' with { type: 'json' }
 
 // IDs stay stable in URLs, while names are shared by menus and badges.
 export const fields = [
@@ -49,14 +50,33 @@ export function badge(field, secondary = false) {
   return '<span class="field-badge field-' + field.id + (secondary ? ' secondary' : '') + '">' + field.name + '</span>'
 }
 
+// Keep the reviewed version and legacy topic data in the source. Only format
+// the opening metadata, never captions, citations or the article body.
+function articleHeader(lines) {
+  const top = lines.filter(line =>
+    !/^[-*] (?:\*\*)?トピック(?:\*\*)?[：:　 ]/.test(line) &&
+    !/^[-*] (?:\*\*)?掲載誌(?:\*\*)?[：:　 ]*\s*(?:情報なし|不明|未掲載|未確認|なし|N\/A|-)?\s*$/i.test(line)
+  ).map(line => line.replace(
+    /^- ライセンス（(?:\[arXiv:[\d.v]+\]\(https:\/\/arxiv\.org\/abs\/[\d.v]+\)|掲載誌版)）　/,
+    '- ライセンス　'
+  ))
+  // Crossref container titles verified for previously published reviews.
+  if (!top.some(line => /^[-*] (?:\*\*)?掲載誌(?:\*\*)?[：:　 ]/.test(line))) {
+    const i = top.findIndex(line => line.startsWith('- DOI（掲載誌）'))
+    const doi = top[i]?.match(/\[(10\.[^\]]+)\]/)?.[1]
+    const name = doi && journals[doi.toLowerCase()]
+    if (name) top.splice(i, 0, '- 掲載誌　' + name)
+  }
+  return top
+}
+
 export function labelArticle(source, slug) {
-  const [primary, ...secondary] = articleFields(slug, source)
-  const link = (field, muted) => '[' + badge(field, muted) + '](/fields/' + field.id + ')'
-  const row = '<span class="field-caption">主要ラベル</span> ' + link(primary, false) +
-    ' <span class="field-caption sub">副ラベル</span> ' + secondary.map(f => link(f, true)).join(' ')
-  const lines = source.split(/\r?\n/)
-  const firstSection = lines.findIndex(l => l.startsWith('## '))
-  const top = lines.slice(0, firstSection < 0 ? 36 : firstSection)
+  const row = 'ラベル：' + articleFields(slug, source)
+    .map(field => '[' + badge(field) + '](/fields/' + field.id + ')').join(' ')
+  const body = source.split(/\r?\n/)
+  const firstSection = body.findIndex(l => l.startsWith('## '))
+  const top = articleHeader(body.splice(0, firstSection < 0 ? 36 : firstSection))
+  const lines = top.concat(body)
   const author = top.findIndex(l => /^[-*] (?:\*\*)?著者(?:名)?(?:\*\*)?[：:　 ]/.test(l))
   const tag = top.findIndex(l => /^(?:[-*] )?(?:\*\*)?タグ(?:\*\*)?[：:　 ]|^- (?:AI-for-science|materials-informatics),/.test(l))
   if (author >= 0) {

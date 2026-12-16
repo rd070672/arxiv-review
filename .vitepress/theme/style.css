@@ -111,6 +111,11 @@
   line-break: strict;
 }
 
+/* Keep transparent paper figures legible without editing the original files. */
+.vp-doc img:not(.book-ad img) {
+  background-color: #fff;
+}
+
 /* Article fields */
 .vp-doc .field-badge {
   display: inline-flex;
@@ -135,12 +140,6 @@
   color: var(--vp-c-text-2);
   font-weight: 500;
 }
-.vp-doc .field-caption {
-  color: var(--vp-c-text-2);
-  font-size: .85rem;
-  white-space: nowrap;
-}
-.field-caption.sub { margin-left: .65em; }
 .vp-doc a:has(> .field-badge) { text-decoration: none; }
 .vp-doc a:is(:hover,:focus-visible) > .field-badge {
   border-color: var(--vp-c-brand-1);
@@ -177,7 +176,6 @@
 @media (max-width: 600px) {
   .vp-doc li > a:has(> .field-badge + span) { grid-template-columns: 4.85em minmax(0, 1fr); gap: .6em; }
   .vp-doc .field-badge { font-size: .72rem; }
-  .vp-doc .field-caption.sub { margin-left: .2em; }
 }
 /* Keep the last menu's accessible name and show its full label on mobile. */
 .VPNavBarMenu .VPNavBarMenuGroup:last-child .button .text {
@@ -217,7 +215,6 @@
   border-radius: 12px;
   background: var(--vp-c-bg-soft);
 }
-.vp-doc .book-ad p { margin: 16px 0 0; line-height: 1.75; }
 .vp-doc .book-ad .book-ad-label {
   display: flex;
   align-items: center;
@@ -257,9 +254,4 @@
 }
 .vp-doc .book-ad-link:is(:hover, :focus-visible) .book-ad-action {
   text-decoration-thickness: 2px;
-}
-.vp-doc .book-ad-disclosure {
-  padding-top: 12px;
-  border-top: 1px solid var(--vp-c-divider);
-  font-size: .875rem;
 }

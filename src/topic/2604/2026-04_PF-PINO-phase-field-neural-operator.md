@@ -302,6 +302,4 @@ PF-PINOが実証したことで、現在かなり確からしくなっている�
       <span class="book-ad-action">Amazon.co.jpで書籍を見る <span aria-hidden="true">→</span></span>
     </span>
   </a>
-  <p>図2の樹枝状結晶は、どのような方程式から生まれるのでしょうか。本書の第4・5章では純物質と二元合金の凝固を、第9章では図3に関連する結晶粒の成長を扱います。</p>
-  <p class="book-ad-disclosure">Amazonのアソシエイトとして、Bussei Reviewは適格販売により収入を得ています。</p>
 </aside>
