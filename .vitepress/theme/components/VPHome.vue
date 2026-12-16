@@ -47,7 +47,6 @@ const { frontmatter } = useData()
   inset: 0 0 auto;
   z-index: -1;
   height: min(100%, clamp(570px, 47vw, 740px));
-  filter: grayscale(1);
   background:
     linear-gradient(180deg, rgb(0 0 0 / 24%), transparent 35%, transparent 55%, #101010),
     linear-gradient(90deg, rgb(0 0 0 / 50%), transparent 65%),
