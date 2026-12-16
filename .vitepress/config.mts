@@ -81,7 +81,7 @@ export default defineConfig({
 
   // https://vitepress.dev/reference/default-theme-config
   themeConfig: {
-    siteTitle: 'Bussei',
+    siteTitle: 'Bussei.jp',
     search: {
       provider: 'local',
       options: {
