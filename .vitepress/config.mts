@@ -110,6 +110,7 @@ export default defineConfig({
         items: fields.map(({ id, name }) => ({ text: name, link: '/fields/' + id }))
       },
       { text: '♡ お気に入り', link: '/favorites' },
+      { text: 'ランキング', link: '/ranking' },
       { text: 'bussei.wiki', link: 'https://bussei.wiki/' },
       {
         text: 'その他',

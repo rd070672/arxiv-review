@@ -8,6 +8,10 @@ on:
   push:
     branches: [main]
 
+  # Refresh cumulative likes even on days without a new review (05:23 JST).
+  schedule:
+    - cron: '23 20 * * *'
+
   # Allows you to run this workflow manually from the Actions tab
   workflow_dispatch:
 
@@ -52,6 +56,10 @@ jobs:
           key: mathjax-${{ runner.os }}-${{ hashFiles('package-lock.json', '.vitepress/math-cache.mjs') }}-${{ hashFiles('src/**/*.md') }}
           restore-keys: |
             mathjax-${{ runner.os }}-${{ hashFiles('package-lock.json', '.vitepress/math-cache.mjs') }}-
+      - name: Refresh article ranking
+        timeout-minutes: 8
+        continue-on-error: true
+        run: node .vitepress/update-ranking.mjs
       - name: Build with VitePress
         env:
           MATH_CACHE: disk

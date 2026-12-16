@@ -1,7 +1,7 @@
 import { readFileSync } from 'node:fs'
 import { entriesFromHome } from '../.vitepress/home-articles.mjs'
 
-// Only the favorites page needs the full catalog. Links always come from the site.
+// Favorites and ranking use the same titles, fields and links as the home page.
 export default {
   watch: ['./index.md'],
   load() {

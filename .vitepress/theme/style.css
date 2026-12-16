@@ -197,8 +197,6 @@
 @media (min-width: 768px) and (max-width: 1279px) {
   .VPNavBar .VPNavBarExtra { display: none; }
   .VPNavBar :is(.VPNavBarAppearance, .VPNavBarSocialLinks) { display: flex; }
-}
-@media (min-width: 768px) and (max-width: 1179px) {
   .VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink,.VPFlyout > button) {
     font-size: 13px;
     padding-inline: 6px;
@@ -206,6 +204,18 @@
   }
   .VPNavBar .VPNavBarSearch .DocSearch-Button { width: 36px; padding: 0; justify-content: center; }
   .VPNavBar .VPNavBarSearch :is(.DocSearch-Button-Placeholder,.DocSearch-Button-Keys) { display: none; }
+}
+@media (min-width: 768px) and (max-width: 855px) {
+  .VPNavBar .wrapper { padding-inline: 16px; }
+}
+@media (min-width: 960px) and (max-width: 1023px) {
+  .VPNavBar.has-sidebar .container .content { padding-right: 16px; }
+}
+@media (min-width: 768px) and (max-width: 855px), (min-width: 960px) and (max-width: 1023px) {
+  .VPNavBar .VPNavBarSearch { padding-left: 8px; }
+  .VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink,.VPFlyout > button) {
+    padding-inline: 4px;
+  }
 }
 
 .vp-doc .book-ad {
