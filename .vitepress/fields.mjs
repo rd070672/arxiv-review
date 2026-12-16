@@ -50,39 +50,48 @@ export function badge(field, secondary = false) {
   return '<span class="field-badge field-' + field.id + (secondary ? ' secondary' : '') + '">' + field.name + '</span>'
 }
 
-// Keep the reviewed version and legacy topic data in the source. Only format
-// the opening metadata, never captions, citations or the article body.
+// Limit punctuation changes to known opening fields. A value can itself
+// contain colons, Markdown emphasis, arXiv IDs and URLs.
+const headerField = /^(\s*(?:[-*] )?)(?:\*\*)?(執筆日|作成日|対象期間|注目論文|主論文|アンカー論文|anchor ?論文|DOI(?:（掲載誌）)?|ライセンス|掲載誌|著者名?|タグ|トピック|参照論文数?|参照関連論文数|関連論文数|分野|対象分野|公開形態|図の出典|要旨|この記事の中心的な問い|main-area|sub-area|method-tag)(?:\*\*)?(?:[　 ]*[：:][　 ]*|[　 ]+|$)/
+const legacyTags = /^- (?:AI-for-science|materials-informatics|Materials Synthesis and Processing|Computation and Theory|Devices and Functional Materials|Superconductivity and Strongly Correlated Systems|Phonons and Thermal Properties|Multiphysics and Coupled Phenomena|Electronic Structure)[, /]/
+
+function formatHeaderLine(line) {
+  if (legacyTags.test(line)) return '- タグ：' + line.slice(2)
+  return line
+    .replace(/^([-*] )\*\*([^*：:]+)[：:]\*\*/, '$1**$2**：')
+    .replace(/^((?:[-*] )?(?:\*\*)?)DOI（arXiv版）/, '$1DOI')
+    .replace(/^([-*] )ライセンス（(?:\[arXiv:[\d.v]+\]\(https:\/\/arxiv\.org\/abs\/[\d.v]+\)|掲載誌版)）/, '$1ライセンス')
+    .replace(headerField, '$1$2：')
+}
+
 function articleHeader(lines) {
-  const top = lines.filter(line =>
-    !/^[-*] (?:\*\*)?トピック(?:\*\*)?[：:　 ]/.test(line) &&
-    !/^[-*] (?:\*\*)?掲載誌(?:\*\*)?[：:　 ]*\s*(?:情報なし|不明|未掲載|未確認|なし|N\/A|-)?\s*$/i.test(line)
-  ).map(line => line.replace(
-    /^- ライセンス（(?:\[arXiv:[\d.v]+\]\(https:\/\/arxiv\.org\/abs\/[\d.v]+\)|掲載誌版)）　/,
-    '- ライセンス　'
-  ))
+  const top = lines.map(formatHeaderLine).filter(line =>
+    !/^[-*] トピック：/.test(line) &&
+    !/^[-*] 掲載誌：(?:情報なし|不明|未掲載|未確認|なし|N\/A|-)?\s*$/i.test(line)
+  )
   // Crossref container titles verified for previously published reviews.
-  if (!top.some(line => /^[-*] (?:\*\*)?掲載誌(?:\*\*)?[：:　 ]/.test(line))) {
+  if (!top.some(line => /^[-*] 掲載誌：/.test(line))) {
     const i = top.findIndex(line => line.startsWith('- DOI（掲載誌）'))
     const doi = top[i]?.match(/\[(10\.[^\]]+)\]/)?.[1]
     const name = doi && journals[doi.toLowerCase()]
-    if (name) top.splice(i, 0, '- 掲載誌　' + name)
+    if (name) top.splice(i, 0, '- 掲載誌：' + name)
   }
   return top
 }
 
 export function labelArticle(source, slug) {
-  const row = 'ラベル　' + articleFields(slug, source)
+  const row = 'ラベル：' + articleFields(slug, source)
     .map(field => '[' + badge(field) + '](/fields/' + field.id + ')').join(' ')
   const body = source.split(/\r?\n/)
   const firstSection = body.findIndex(l => l.startsWith('## '))
   const top = articleHeader(body.splice(0, firstSection < 0 ? 36 : firstSection))
   const lines = top.concat(body)
-  const author = top.findIndex(l => /^[-*] (?:\*\*)?著者(?:名)?(?:\*\*)?[：:　 ]/.test(l))
-  const tag = top.findIndex(l => /^(?:[-*] )?(?:\*\*)?タグ(?:\*\*)?[：:　 ]|^- (?:AI-for-science|materials-informatics),/.test(l))
+  const author = top.findIndex(l => /^[-*] 著者名?：/.test(l))
+  const tag = top.findIndex(l => /^(?:[-*] )?タグ：/.test(l))
   if (author >= 0) {
     if (tag >= 0 && tag < author) {
       const [original] = lines.splice(tag, 1)
-      lines.splice(author, 0, '- ' + row, '- ' + original.replace(/^- /,'').replace(/^(?!タグ)/,'タグ：'))
+      lines.splice(author, 0, '- ' + row, '- ' + original.replace(/^[-*] /,''))
     } else {
       lines.splice(author+1, 0, '- ' + row)
     }
