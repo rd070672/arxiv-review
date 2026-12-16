@@ -43,7 +43,6 @@ features:
 
 ### 2026年6月9日更新
 - [機械学習原子間ポテンシャル（MLIP）の基盤モデルに残る6つの課題](topic/2606/2026-06-09_MLIP-foundation-models-open-questions)
-- [arXivサーベイ：2026-06-09](survey/2606/2026-06-09)
 
 ### 2026年6月3日更新
 - [BiMat-ML：積層2次元材料のマルチモーダル学習](topic/2606/2026-06-03_BiMat-ML)
@@ -81,7 +80,6 @@ features:
 - [量子多体問題のスケーリング則](topic/2605/2026-05-30_WF-Bench-NQS-scaling-laws)
 
 ### 2026年5月29日更新
-- [arXivサーベイ：2026-05-29](survey/2605/2026-05-29)
 - [ElementsClawを用いた自律型超伝導体発見](topic/2605/2026-05-29_ElementsClaw-autonomous-superconductor-discovery)
 - [Ising-Pottsマシン](topic/2605/2026-05-29_ising-potts-machines)
 - [統計物理学とニューラルネットワーク](topic/2605/2026-05-29_stat-phys-neural-networks)
@@ -225,7 +223,6 @@ features:
 - [スピン-格子結合の微視的起源](topic/2604/2026-04_spin-lattice-coupling)
 - [鉄系化合物への軽元素侵入型添加](topic/2604/2026-04_LaFeSiH_light_element)
 - [強誘電トポロジカル絶縁体](topic/2604/2026-04_ferroelectric-topological-insulator)
-- [2026年4月のまとめ](summary/2026-April)
 
 ### 2026年4月27日更新
 - [アモルファス金属の深層緩和](topic/2604/2026-04_metallic-glass-deep-relaxation)
@@ -332,33 +329,3 @@ features:
 - [強誘電体の高速光応答](topic/2603/2026-03_BaTiO3-ultrafast-carrier)
 - [La₃Ni₂O₇における電荷秩序](topic/2603/2026-03_La3Ni2O7-charge-order)
 - [酸化物異質構造における電荷移転](topic/2603/2026-03_oxide-heterostructure-charge-transfer)
-- [軌道交替磁性体の電子構造](review/2026-03_orbital-altermagnetism)
-- [強誘電体における超高速光-電子-フォノン相互作用](review/2026-03_ultrafast-ferroelectric-phonons)
-- [カイラルフォノンの軌道熱電変換](review/2026-03_phonon-orbital-seebeck)
-
-### 2026年3月25日更新
-- [PXRDと深層学習を用いた材料解析](review/2026-03_PXRD-deep-learning)
-- [超高速熱力学](review/2026-03_ultrafast-phonon-thermodynamics)
-- [高エントロピーセラミックス](review/2026-03_ultrafast-sintering-HEC)
-- [ゲートモン量子ビット](review/2026-03_ultrastrong-coupling-gatemon)
-
-### 2026年3月24日更新
-- [アモルファス固体のエネルギー地形](review/2026-03_amorphous-energy-landscape)
-- [フェリ磁性の磁壁ダイナミクス](review/2026-03_domain-wall-dynamics-ferrimagnet)
-- [電子テスラバルブ](review/2026-03_electron-tesla-valve)
-- [ユニバーサルMLIPによる電解質のイオン輸送](review/2026-03_universal-MLIP-electrolyte)
-- [破壊力学のマルチスケールシミュレーション](review/2026-03_fracture-mechanics-multiscale-simulation)
-- [Kitaevスピンガラス](review/2026-03_kitaev-spin-glass)
-
-### 2026年3月23日更新
-- [交替磁性のトポロジカル物性](review/2026-03_hall-altermagnet)
-- [カゴメ平坦バンド共鳴](review/2026-03_kagome-flat-band-resonance)
-- [強誘電性p波磁性体](review/2026-03_p-wave-magnet)
-- [TaIrTe4超格子メモリ](review/2026-03_TaIrTe4-superlattice-memory)
-- [UTe2多成分超伝導体](review/2026-03_UTe2-multicomponent-SC)
-- [双層ニッケル酸化物の半ドーム特性](review/2026-03_bilayer-nickelate-halfdome)
-- [化学組成の最適化によるFeTe超伝導体](review/2026-03_stoichiometric-FeTe-superconductor)
-- [モアレ・マグノニクス](review/2026-03_moire-magnonics-superlattice)
-- [Transformerによる2次元材料のひずみ解析](review/2026-03_2D-strain-transformer)
-- [GeO2のフォノン輸送](review/2026-03_GeO2-phonon-transport)
-- [原子電子トモグラフィーのML解析](review/2026-03_low-dose-AET-PANN)

@@ -11,7 +11,7 @@ export default defineConfig({
 
   base: '/arxiv-review/',
   srcDir: 'src',
-  srcExclude: ['ARTICLE_GUIDE.md', 'index_old.md', '**/CLAUDE*.md'],
+  srcExclude: ['ARTICLE_GUIDE.md', 'index_old.md', '**/CLAUDE*.md', 'review/**', 'survey/**', 'summary/**'],
   title: "arXiv review",
   description: "物性・材料科学の論文レビュー",
     
@@ -28,7 +28,7 @@ export default defineConfig({
       md.core.ruler.before('block', 'home-articles', (state) => {
         if (state.env.relativePath === 'index.md' && state.env.frontmatter?.layout === 'home') {
           state.src = groupHomeArticles(state.src)
-        } else if (/^(topic|review|focus|survey|summary)\//.test(state.env.relativePath ?? '')) {
+        } else if (/^(topic|focus)\//.test(state.env.relativePath ?? '')) {
           state.src = labelArticle(state.src, state.env.relativePath.replace(/\.md$/, ''))
         }
       })
@@ -117,7 +117,6 @@ export default defineConfig({
       { text: 'June, 2026', collapsed: true, items: [
         { text: '2026-06-09', collapsed: true, items: [
           { text: "機械学習原子間ポテンシャル（MLIP）の基盤モデルに残る6つの課題", link: '/topic/2606/2026-06-09_MLIP-foundation-models-open-questions' },
-          { text: "arXivサーベイ：2026-06-09", link: '/survey/2606/2026-06-09' },
         ]},
         { text: '2026-06-03', collapsed: true, items: [
           { text: "BiMat-ML：積層2次元材料のマルチモーダル学習", link: '/topic/2606/2026-06-03_BiMat-ML' },
@@ -158,7 +157,6 @@ export default defineConfig({
           { text: "量子多体問題のスケーリング則", link: '/topic/2605/2026-05-30_WF-Bench-NQS-scaling-laws' },
         ]},
         { text: '2026-05-29', collapsed: true, items: [
-          { text: "arXivサーベイ：2026-05-29", link: '/survey/2605/2026-05-29' },
           { text: "ElementsClawを用いた自律型超伝導体発見", link: '/topic/2605/2026-05-29_ElementsClaw-autonomous-superconductor-discovery' },
           { text: "Ising-Pottsマシン", link: '/topic/2605/2026-05-29_ising-potts-machines' },
           { text: "統計物理学とニューラルネットワーク", link: '/topic/2605/2026-05-29_stat-phys-neural-networks' },
@@ -305,7 +303,6 @@ export default defineConfig({
           { text: "スピン-格子結合の微視的起源", link: '/topic/2604/2026-04_spin-lattice-coupling' },
           { text: "鉄系化合物への軽元素侵入型添加", link: '/topic/2604/2026-04_LaFeSiH_light_element' },
           { text: "強誘電トポロジカル絶縁体", link: '/topic/2604/2026-04_ferroelectric-topological-insulator' },
-          { text: "2026年4月のまとめ", link: '/summary/2026-April' },
         ]},
         { text: '2026-04-27', collapsed: true, items: [
           { text: "アモルファス金属の深層緩和", link: '/topic/2604/2026-04_metallic-glass-deep-relaxation' },
@@ -415,36 +412,6 @@ export default defineConfig({
           { text: "強誘電体の高速光応答", link: '/topic/2603/2026-03_BaTiO3-ultrafast-carrier' },
           { text: "La₃Ni₂O₇における電荷秩序", link: '/topic/2603/2026-03_La3Ni2O7-charge-order' },
           { text: "酸化物異質構造における電荷移転", link: '/topic/2603/2026-03_oxide-heterostructure-charge-transfer' },
-          { text: "軌道交替磁性体の電子構造", link: '/review/2026-03_orbital-altermagnetism' },
-          { text: "強誘電体における超高速光-電子-フォノン相互作用", link: '/review/2026-03_ultrafast-ferroelectric-phonons' },
-          { text: "カイラルフォノンの軌道熱電変換", link: '/review/2026-03_phonon-orbital-seebeck' },
-        ]},
-        { text: '2026-03-25', collapsed: true, items: [
-          { text: "PXRDと深層学習を用いた材料解析", link: '/review/2026-03_PXRD-deep-learning' },
-          { text: "超高速熱力学", link: '/review/2026-03_ultrafast-phonon-thermodynamics' },
-          { text: "高エントロピーセラミックス", link: '/review/2026-03_ultrafast-sintering-HEC' },
-          { text: "ゲートモン量子ビット", link: '/review/2026-03_ultrastrong-coupling-gatemon' },
-        ]},
-        { text: '2026-03-24', collapsed: true, items: [
-          { text: "アモルファス固体のエネルギー地形", link: '/review/2026-03_amorphous-energy-landscape' },
-          { text: "フェリ磁性の磁壁ダイナミクス", link: '/review/2026-03_domain-wall-dynamics-ferrimagnet' },
-          { text: "電子テスラバルブ", link: '/review/2026-03_electron-tesla-valve' },
-          { text: "ユニバーサルMLIPによる電解質のイオン輸送", link: '/review/2026-03_universal-MLIP-electrolyte' },
-          { text: "破壊力学のマルチスケールシミュレーション", link: '/review/2026-03_fracture-mechanics-multiscale-simulation' },
-          { text: "Kitaevスピンガラス", link: '/review/2026-03_kitaev-spin-glass' },
-        ]},
-        { text: '2026-03-23', collapsed: true, items: [
-          { text: "交替磁性のトポロジカル物性", link: '/review/2026-03_hall-altermagnet' },
-          { text: "カゴメ平坦バンド共鳴", link: '/review/2026-03_kagome-flat-band-resonance' },
-          { text: "強誘電性p波磁性体", link: '/review/2026-03_p-wave-magnet' },
-          { text: "TaIrTe4超格子メモリ", link: '/review/2026-03_TaIrTe4-superlattice-memory' },
-          { text: "UTe2多成分超伝導体", link: '/review/2026-03_UTe2-multicomponent-SC' },
-          { text: "双層ニッケル酸化物の半ドーム特性", link: '/review/2026-03_bilayer-nickelate-halfdome' },
-          { text: "化学組成の最適化によるFeTe超伝導体", link: '/review/2026-03_stoichiometric-FeTe-superconductor' },
-          { text: "モアレ・マグノニクス", link: '/review/2026-03_moire-magnonics-superlattice' },
-          { text: "Transformerによる2次元材料のひずみ解析", link: '/review/2026-03_2D-strain-transformer' },
-          { text: "GeO2のフォノン輸送", link: '/review/2026-03_GeO2-phonon-transport' },
-          { text: "原子電子トモグラフィーのML解析", link: '/review/2026-03_low-dose-AET-PANN' },
         ]},
       ]},
     ],

@@ -26,7 +26,7 @@ export function articleFields(slug, source) {
   }
   if (source === undefined) {
     if (cache.has(slug)) return cache.get(slug)
-    if (!/^(topic|review|focus|summary|survey)\/[\w./-]+$/.test(slug) || slug.includes('..')) {
+    if (!/^(topic|focus)\/[\w./-]+$/.test(slug) || slug.includes('..')) {
       throw new Error('記事パスを確認してください ' + slug)
     }
     source = readFileSync(resolve('src', slug + '.md'), 'utf8')
