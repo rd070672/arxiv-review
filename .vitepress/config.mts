@@ -109,8 +109,8 @@ export default defineConfig({
         activeMatch: '^/fields/',
         items: fields.map(({ id, name }) => ({ text: name, link: '/fields/' + id }))
       },
-      { text: '♡ お気に入り', link: '/favorites' },
-      { text: 'ランキング', link: '/ranking' },
+      { text: 'お気に入り', link: '/favorites' },
+      { text: '人気記事', link: '/ranking' },
       { text: 'bussei.wiki', link: 'https://bussei.wiki/' },
       {
         text: 'その他',
