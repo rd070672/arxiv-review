@@ -191,6 +191,3 @@ Carichiniらの模型では、培地に酢酸がほとんど残らなくても�
 4. [Uniform sampling of steady states in metabolic networks: heterogeneous scales and rounding](https://arxiv.org/abs/1312.5228)　細胞内の反応流量を物質収支で制約した場合に、可能な流量の組を計算する手法との違いを示す。
 5. [Constrained Allocation Flux Balance Analysis](https://arxiv.org/abs/1607.00128)　タンパク質を作る費用の制約から酢酸排出を予測した研究で、細胞内の資源配分と集団内の交換を区別する。
 6. [Metabolic coordination and phase transitions in spatially distributed multi-cellular systems](https://arxiv.org/abs/2405.13424)　拡散による物質交換の制約が集団の代謝に及ぼす効果を調べた研究で、空間を平均化する近似の限界を考える。
-
-主論文の本文・図表説明と関連論文の抄録をもとにCodexが作成した解説です。
-

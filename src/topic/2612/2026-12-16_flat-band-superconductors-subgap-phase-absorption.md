@@ -170,6 +170,3 @@ F は無次元の重なりの二乗、ℓ は長さの単位を持つ位相の�
 7. [Statistics of subgap states in &#36;s&#95;&#92;pm&#36; superconductors](https://arxiv.org/abs/1002.0363)　ギャップの符号が異なるバンド間で散乱が対破壊を起こす例として、対形成の対称性を変えたときの適用範囲を考える。
 8. [Tunneling processes into localized subgap states in superconductors](https://arxiv.org/abs/1502.05048)　局在したギャップ内状態を調べるトンネル電流の機構が接合条件に依存する実験例として、分光の解釈に用いる。
 9. [Optical absorption signatures of superconductors driven by Van Hove singularities](https://arxiv.org/abs/2404.04329)　通常状態のバンド分散と超電流が対破壊端のピークや異方性を変える理論として、偏光依存性の解釈に用いる。
-
-主論文の本文・図表説明と関連論文の抄録をもとにCodexが作成した解説です。
-

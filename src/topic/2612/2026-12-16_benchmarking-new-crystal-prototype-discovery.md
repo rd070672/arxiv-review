@@ -176,6 +176,3 @@ CrystalGenBenchでは、同程度の新材料を得たCDVAEとCrystalFormerの�
 7. [Necessary conditions for benchmarking next-generation AI in materials discovery](https://arxiv.org/abs/2610.13885)　結晶不変量による重複評価の提案を、許容差つき構造照合で数えた新規性の独立検証に位置付ける。
 8. [Generative Discovery of Magnetic Insulators under Competing Physical Constraints](https://arxiv.org/abs/2604.21073)　磁性絶縁体を対象に複数の物理条件を課す研究を、機能別の探索課題に評価法を移す例として扱う。
 9. [MADE: Benchmark Environments for Closed-Loop Materials Discovery](https://arxiv.org/abs/2601.20996)　評価予算の下で提案と更新を反復する閉ループ探索を、固定件数の比較から発展させる例として扱う。
-
-主論文の本文・図表説明と関連論文の抄録をもとにCodexが作成した解説です。
-

@@ -179,6 +179,3 @@ $$
 4. [Ultrafast transient absorption spectroscopy of 2D semiconductors: a review](https://arxiv.org/abs/2512.04387)　二次元半導体の過渡吸収分光における測定配置と解析上の注意点から、信号を人口に対応づける際の前提を考える。
 5. [Bipolaron formation in organic semiconductors at the interface with dielectric gates](https://arxiv.org/abs/1204.5038)　誘電体界面の振動が分子半導体中の電荷を束縛する理論を参照し、格子変形を検証するための観測量を考える。
 6. [Ultrafast Electron Microscopy of Nanoscale Charge Dynamics in Semiconductors](https://arxiv.org/abs/2206.02556)　時間分解電子顕微鏡で光生成電荷の近接場を追う方法を取り上げ、中性励起の消失と電荷移動を区別する観測を考える。
-
-主論文の本文・図表説明と関連論文の抄録をもとにCodexが作成した解説です。
-

@@ -111,22 +111,6 @@
 }
 
 /* Article fields */
-.field-magnetism { --field: #b63159; }
-.field-superconductivity { --field: #6044b2; }
-.field-quantum { --field: #245cba; }
-.field-materials { --field: #996011; }
-.field-transport { --field: #ac4515; }
-.field-measurement { --field: #0e7380; }
-.field-learning { --field: #4753a4; }
-.field-statistical { --field: #25734c; }
-.dark .field-magnetism { --field: #ffa2b7; }
-.dark .field-superconductivity { --field: #c6acff; }
-.dark .field-quantum { --field: #8bc5ff; }
-.dark .field-materials { --field: #f6d175; }
-.dark .field-transport { --field: #ffae7e; }
-.dark .field-measurement { --field: #6ce1df; }
-.dark .field-learning { --field: #b0baff; }
-.dark .field-statistical { --field: #8bdfa1; }
 .vp-doc .field-badge {
   display: inline-flex;
   align-items: center;
@@ -140,9 +124,9 @@
   border-radius: 6px;
   white-space: nowrap;
   vertical-align: middle;
-  color: var(--field);
-  background: color-mix(in srgb, var(--field) 13%, transparent);
-  border: 1px solid color-mix(in srgb, var(--field) 30%, transparent);
+  color: var(--vp-c-brand-1);
+  background: color-mix(in srgb, var(--vp-c-brand-1) 13%, transparent);
+  border: 1px solid color-mix(in srgb, var(--vp-c-brand-1) 30%, transparent);
 }
 .vp-doc .field-badge.secondary {
   border-color: var(--vp-c-divider);
@@ -158,8 +142,8 @@
 .field-caption.sub { margin-left: .65em; }
 .vp-doc a:has(> .field-badge) { text-decoration: none; }
 .vp-doc a:is(:hover,:focus-visible) > .field-badge {
-  border-color: var(--field);
-  color: var(--field);
+  border-color: var(--vp-c-brand-1);
+  color: var(--vp-c-brand-1);
 }
 .vp-doc li > a:has(> .field-badge + span) {
   display: grid;

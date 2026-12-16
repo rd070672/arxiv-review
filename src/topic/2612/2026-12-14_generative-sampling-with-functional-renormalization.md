@@ -290,4 +290,4 @@ $$
 7. Y. Tan ほか、[Diffusion Models for Sampling Near Criticality in Lattice Field Theories](https://arxiv.org/abs/2607.08505)（2026）。拡散モデルを波数別に評価して、零モードに残る偏りを検討した比較研究。
 8. D. Grinwald ほか、[Data Free Training of Diffusion Models for Lattice Field Theories](https://arxiv.org/abs/2610.18863)（2026）。モデル自身が生成した標本と規格化前の目標密度を使って訓練する代替手法。
 
-本稿は主論文の本文・付録と関連論文の公開情報をもとにCodexが執筆した。図1と図2は解説用の模式図、図3は論文の表から作成したグラフである。
+図1と図2は解説用の模式図、図3は論文の表から作成したグラフである。

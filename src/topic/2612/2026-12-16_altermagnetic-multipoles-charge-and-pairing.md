@@ -192,6 +192,3 @@ $$
 7. [Evidence of intertwined pair density and charge density wave orders in UTe2](https://arxiv.org/abs/2603.08688)　UTe2の方位別磁場測定と温度依存性から、電荷変調と対密度波の因果関係を調べる観測の例を示す。
 8. [Competition of fermion pairing, magnetism, and charge order in the spin-doped attractive Hubbard gas](https://arxiv.org/abs/2511.10605)　引力ハバード気体の単原子分解測定を、スピン不均衡が生む秩序と本模型のホッピングに由来する階層を識別するために用いる。
 9. [Charge multipoles correlations and order in Cs&#36;&#95;2&#36;TaCl&#36;&#95;6&#36;](https://arxiv.org/abs/2207.10042)　Cs2TaCl6で局所電荷四極子と構造・スピン自由度の関係を調べた例として、電荷多極子の同定法を比較する。
-
-主論文の本文・図表説明と関連論文の抄録をもとにCodexが作成した解説です。
-

@@ -9,12 +9,11 @@ const { frontmatter } = useData()
   <main class="VPHome">
     <div class="home-hero-background">
       <VPHomeHero />
-      <nav class="field-grid dark" aria-label="分野別記事">
+      <nav class="field-grid" aria-label="分野別記事">
         <a
           v-for="field in frontmatter.homeFields"
           :key="field.id"
           class="field-card"
-          :class="'field-' + field.id"
           :href="withBase('/fields/' + field.id)"
           :aria-label="field.name + 'の記事を見る'"
         >
@@ -39,7 +38,7 @@ const { frontmatter } = useData()
 .home-hero-background {
   position: relative;
   isolation: isolate;
-  background-color: #061020;
+  background-color: #101010;
   padding-bottom: 40px;
 }
 .home-hero-background::before {
@@ -48,18 +47,22 @@ const { frontmatter } = useData()
   inset: 0 0 auto;
   z-index: -1;
   height: min(100%, clamp(570px, 47vw, 740px));
+  filter: grayscale(1);
   background:
-    linear-gradient(180deg, rgb(2 8 20 / 24%), transparent 35%, transparent 55%, #061020),
-    linear-gradient(90deg, rgb(2 8 20 / 50%), transparent 65%),
+    linear-gradient(180deg, rgb(0 0 0 / 24%), transparent 35%, transparent 55%, #101010),
+    linear-gradient(90deg, rgb(0 0 0 / 50%), transparent 65%),
     url('../images/back.jpg') center 80% / cover;
 }
 .home-hero-background :deep(.VPHomeHero) {
-  --vp-button-brand-bg: #5065db;
-  --vp-button-brand-hover-bg: #4054c5;
-  --vp-button-brand-active-bg: #3346b1;
-  --vp-button-alt-bg: #32353e;
-  --vp-button-alt-hover-bg: #444852;
-  --vp-button-alt-active-bg: #252830;
+  --vp-button-brand-bg: var(--vp-c-brand-1);
+  --vp-button-brand-hover-bg: var(--vp-c-brand-2);
+  --vp-button-brand-active-bg: var(--vp-c-brand-1);
+  --vp-button-brand-text: var(--vp-c-bg);
+  --vp-button-brand-hover-text: var(--vp-c-bg);
+  --vp-button-brand-active-text: var(--vp-c-bg);
+  --vp-button-alt-bg: #353535;
+  --vp-button-alt-hover-bg: #484848;
+  --vp-button-alt-active-bg: #282828;
   --vp-button-alt-text: white;
   --vp-button-alt-hover-text: white;
   --vp-button-alt-active-text: white;
@@ -85,27 +88,17 @@ const { frontmatter } = useData()
   padding: 20px 22px;
   border: 1px solid rgb(255 255 255 / 12%);
   border-radius: 13px;
-  background: rgb(23 26 35 / 94%);
+  background: #1b1b1b;
   transition: border-color .18s, transform .18s, background-color .18s;
 }
 .field-card h2 {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  color: #f7f8fd;
+  color: #f8f8f8;
   font-size: 17px;
   line-height: 1.5;
   font-weight: 650;
 }
-.field-card h2::before {
-  content: '';
-  width: 9px;
-  height: 9px;
-  border-radius: 50%;
-  background: var(--field);
-}
 .field-card p {
-  color: #c2c8d6;
+  color: #cacaca;
   font-size: 14px;
   line-height: 1.75;
   line-break: strict;
@@ -120,14 +113,14 @@ const { frontmatter } = useData()
   padding-top: 4px;
   font-size: 14px;
   font-weight: 600;
-  color: var(--field);
+  color: #eaeaea;
 }
 .field-card:is(:hover, :focus-visible) {
-  background: #202431;
-  border-color: var(--field);
+  background: #252525;
+  border-color: var(--vp-c-brand-1);
 }
 .field-card:focus-visible {
-  outline: 2px solid var(--field);
+  outline: 2px solid #eaeaea;
   outline-offset: 3px;
 }
 @media (prefers-reduced-motion: no-preference) {
@@ -156,8 +149,8 @@ const { frontmatter } = useData()
 }
 :global(.VPNavBar.home.top:not(.screen-open) :is(.VPNavBarTitle, .VPNavBarMenuLink, .VPNavBarHamburger, .VPSocialLink, .VPFlyout > button)) {
   --vp-c-text-1: white;
-  --vp-c-text-2: #e5ebf3;
-  --vp-c-brand-1: #bcf9ed;
+  --vp-c-text-2: #eaeaea;
+  --vp-c-brand-1: white;
 }
 @media (max-width: 767px) {
   :global(.VPNavBar.home.top:not(.screen-open) .DocSearch-Button) {
@@ -231,6 +224,43 @@ const { frontmatter } = useData()
 }
 .home-articles :deep(.recent-articles > summary:hover) {
   color: var(--vp-c-brand-1);
+}
+.home-articles :deep(.more-articles) {
+  clear: both;
+  margin-top: 16px;
+}
+.home-articles :deep(.more-articles > summary) {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  min-height: 44px;
+  border-radius: 8px;
+  background: var(--vp-c-brand-soft);
+  color: var(--vp-c-brand-1);
+  font-size: .95rem;
+  font-weight: 600;
+  cursor: pointer;
+  list-style: none;
+}
+.home-articles :deep(.more-articles > summary:hover) {
+  color: var(--vp-c-brand-2);
+}
+.home-articles :deep(.more-articles > summary::-webkit-details-marker),
+.home-articles :deep(.more-articles:not([open]) > summary span:last-child),
+.home-articles :deep(.more-articles[open] > summary span:first-child) {
+  display: none;
+}
+.home-articles :deep(.more-articles > summary::after) {
+  content: '';
+  width: 8px;
+  height: 8px;
+  border: solid currentColor;
+  border-width: 0 2px 2px 0;
+  transform: translateY(-2px) rotate(45deg);
+}
+.home-articles :deep(.more-articles[open] > summary::after) {
+  transform: translateY(2px) rotate(225deg);
 }
 .home-articles :deep(details.custom-block[open]) { padding-bottom: 16px; }
 @media (min-width: 760px) {
