@@ -54,6 +54,11 @@ export default defineConfig({
   buildEnd: math.buildEnd,
 
   head: [
+    ['script', {
+      async: '',
+      src: 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7426633673243107',
+      crossorigin: 'anonymous'
+    }],
     
     ['script', {}, `(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':
       new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],
@@ -109,7 +114,8 @@ export default defineConfig({
         text: 'その他',
         items: [
           { text: 'このサイトについて', link: '/about' },
-          { text: '更新履歴', link: '/changelog' }
+          { text: '更新履歴', link: '/changelog' },
+          { text: 'プライバシーポリシー', link: '/privacy' }
         ]
       },
     ],
@@ -441,6 +447,7 @@ export default defineConfig({
     ],
 
     footer: {
+      message: '<a href="/privacy">プライバシーポリシー</a>',
       copyright: '© 2026 - Bussei.jp. All rights reserved.',
     },
   },
