@@ -2,28 +2,34 @@
 layout: home
 title: arXiv review
 titleTemplate: false
-description: arXivの凝縮系物理を中心に、研究の問い、実験や計算の結果、残された課題を日本語で紹介します。
+description: 物性物理・材料科学の最前線を、arXivの最新論文から読み解く。
 
 hero:
   text: "arXiv review"
-  tagline: "arXivに投稿された物性物理・材料科学の論文を取り上げ、どのような方法で何を明らかにしたのかを日本語で解説します。"
+  tagline: "物性物理・材料科学の最前線を、\narXivの最新論文から読み解く。"
   actions:
     - theme: brand
       text: About
       link: /about
     - theme: alt
+      text: 更新履歴
+      link: /changelog
+    - theme: alt
+      text: X
+      link: https://x.com/antimeron
+    - theme: alt
       text: GitHub
       link: https://github.com/rd070672/arxiv-review
 
-features:
-  - title: 物性物理
-    details: 磁性や超伝導はどのように生じるのか。電子の運動やスピンの秩序、格子振動の役割を、理論と実験の両面から解説します。
-
-  - title: 量子ビーム計測
-    details: 放射光や中性子を使った回折・分光実験を取り上げ、ピークの位置や強度から原子配列や磁気構造を読み解きます。
-
-  - title: 材料インフォマティクス
-    details: 実験や第一原理計算のデータを機械学習に活用し、組成や結晶構造から物性を予測して、新材料を探索する方法を紹介します。
+fieldDescriptions:
+  magnetism: スピンの相互作用から、磁気秩序や磁壁の動き、スピントロニクスまでを扱います。
+  superconductivity: 電子が対を作る仕組みや超伝導の起源、新しい超伝導材料の探索を紹介します。
+  quantum: 電子相関や量子幾何、トポロジーがもたらす多彩な物理現象を読み解きます。
+  materials: 組成や結晶構造、微細組織が材料の性質にどう影響するかを探ります。
+  transport: 電子やフォノンが熱を運ぶ仕組みや、電荷の移動、エネルギー変換を扱います。
+  measurement: 放射光や中性子、電子顕微鏡で物質の構造や性質を捉える手法を紹介します。
+  learning: 機械学習や生成AIを活用した物性予測、材料探索、研究の自動化を紹介します。
+  statistical: 相転移や揺らぎ、非平衡現象を通して、多数の粒子が生み出す集団の振る舞いを読み解きます。
 ---
 
 ## トピック記事

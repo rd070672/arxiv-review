@@ -39,6 +39,16 @@ export default defineConfig({
     }
   },
 
+  transformPageData(page) {
+    if (page.relativePath !== 'index.md') return
+    const descriptions = page.frontmatter.fieldDescriptions
+    page.frontmatter.homeFields = fields.map(({ id, name }) => {
+      if (!descriptions?.[id]) throw new Error('ホームの分野説明がありません ' + name)
+      return { id, name, description: descriptions[id] }
+    })
+    delete page.frontmatter.fieldDescriptions
+  },
+
   buildEnd: math.buildEnd,
 
   head: [
