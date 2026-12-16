@@ -30,6 +30,9 @@ hero:
 
 ## トピック記事
 
+### 2026年12月17日更新
+- [二次元p波磁性体のZak位相と同じ向きに進む逆スピン端状態](topic/2612/2026-12-17_zak-topology-in-p-wave-magnets)
+
 ### 2026年12月16日更新
 - [五角形を積む順序が光電流を変える　極性を持たないリン化ホウ素の結晶対称性](topic/2612/2026-12-16_chiral-boron-phosphide-nonlinear-optics)
 - [培地に酢酸がたまらなくても、細胞は酢酸を放出しているのか](topic/2612/2026-12-16_hidden-acetate-overflow-in-cell-populations)
