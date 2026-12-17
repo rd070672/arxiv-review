@@ -31,6 +31,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月17日更新
+- [温度応答から熱の通り道は何段まで分かるか](topic/2612/2026-12-17_identifying-layers-in-thermal-networks)
 - [MatterGen2は高誘電率材料をどこまで設計できたか　260の候補と79の結晶構造型](topic/2612/2026-12-17_mattergen2-high-k-dielectrics)
 - [単層ヨウ化ニッケルの磁区を選ぶテラヘルツ格子振動](topic/2612/2026-12-17_resonant-phonons-select-spiral-domains)
 - [炭素ナノチューブ569種で調べる巻き方と電気の流れ](topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport)
