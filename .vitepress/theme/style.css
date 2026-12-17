@@ -45,11 +45,12 @@
   --vp-c-default-soft: var(--vp-c-gray-soft);
 
   /* The hero always has a dark background, including in light mode. */
-  --bussei-sage: #acd2a8;
-  --bussei-sage-deep: #386143;
-  --vp-c-brand-1: var(--bussei-sage-deep);
-  --vp-c-brand-2: #21472e;
-  --vp-c-brand-3: var(--bussei-sage-deep);
+  --bussei-teal: #70ced5;
+  --bussei-teal-light: #9de5eb;
+  --bussei-teal-deep: #126672;
+  --vp-c-brand-1: var(--bussei-teal-deep);
+  --vp-c-brand-2: #094c58;
+  --vp-c-brand-3: var(--bussei-teal-deep);
   --vp-c-brand-soft: color-mix(in srgb, var(--vp-c-brand-1) 10%, transparent);
 
   --vp-c-tip-1: var(--vp-c-brand-1);
@@ -104,8 +105,8 @@
 }
 
 .dark {
-  --vp-c-brand-1: var(--bussei-sage);
-  --vp-c-brand-2: #cceac4;
+  --vp-c-brand-1: var(--bussei-teal);
+  --vp-c-brand-2: var(--bussei-teal-light);
   --vp-c-brand-soft: color-mix(in srgb, var(--vp-c-brand-1) 16%, transparent);
   --vp-button-brand-hover-text: var(--vp-c-black);
   --vp-button-brand-active-text: var(--vp-c-black);
