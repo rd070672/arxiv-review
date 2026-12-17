@@ -64,8 +64,11 @@ onUnmounted(() => {
   bottom: calc(18px + env(safe-area-inset-bottom));
   display: grid;
   gap: 8px;
+  /* Let links beneath the space between the floating buttons stay clickable. */
+  pointer-events: none;
 }
 button {
+  pointer-events: auto;
   display: grid;
   place-items: center;
   width: 44px;
@@ -87,26 +90,9 @@ svg {
   stroke-linecap: round;
   stroke-linejoin: round;
 }
-/* Keep the arrows in the page gutter when there is no right-hand outline. */
-@media (max-width: 1279px) {
-  button {
-    width: 24px;
-    height: 48px;
-  }
-  svg { width: 18px; height: 18px; }
-}
-/* Leave room for the 24px button, its right inset and a 4px text gap. */
-@media screen and (max-width: 1119px) {
-  :global(.VPHome .home-articles.vp-doc) {
-    padding-right: calc(52px + env(safe-area-inset-right));
-  }
-}
 @media screen and (max-width: 959px) {
   /* A visible scrollbar can reduce a 320px window below the theme minimum. */
   :global(body:has(.VPHome, .article-heart)) { min-width: 0; }
-  :global(.VPDoc:has(.article-heart)) {
-    padding-right: calc(52px + env(safe-area-inset-right));
-  }
 }
 @media print {
   .page-scroll { display: none; }

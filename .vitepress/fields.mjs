@@ -152,6 +152,5 @@ export function renderArticle(source, slug) {
     date = `<span class="article-written">執筆日：<time datetime="${iso}">${year}/${Number(month)}/${Number(day)}</time></span>`
   }
   const byline = `<div class="article-byline">${date}${title ? shareOnX(title, slug) : ''}</div>`
-  content = content.replace('<ArticleHeart />', byline + '\n\n<ArticleHeart />')
-  return content + '\n\n<ArticleHeart bottom />\n'
+  return content.replace('<ArticleHeart />', byline + '\n\n<ArticleHeart />')
 }

@@ -228,9 +228,10 @@
   .vp-doc a.article-share-x { display: none; }
 }
 
-/* Group the last-updated date with the bottom like button. */
-.VPDoc:has(.article-heart-bottom) .VPDocFooter {
-  margin-top: 8px;
+/* Leave three lines of body text after the normal reference-list margin. */
+.VPDocFooter:has(> .article-heart-bottom) {
+  margin-top: 0;
+  padding-top: calc(3 * 1.75rem);
 }
 
 /* Only reviews contain an ArticleHeart. Keep the image behind the text. */

@@ -11,6 +11,12 @@ export default {
   Layout: () => {
     const { page } = useData()
     return h(DefaultTheme.Layout, null, {
+      'doc-footer-before': () => {
+        const path = page.value.relativePath
+        return /^(topic|focus)\//.test(path)
+          ? h(ArticleHeart, { key: path, bottom: true })
+          : null
+      },
       'layout-bottom': () => {
         const path = page.value.relativePath
         return path === 'index.md' || /^(topic|focus)\//.test(path)

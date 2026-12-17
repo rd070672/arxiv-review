@@ -3,7 +3,7 @@ import { useData, type PageData } from 'vitepress'
 import { onMounted, onUnmounted, ref } from 'vue'
 import { savedAt, useFavorites } from '../favorites'
 
-// Both buttons belong to the same Markdown page and mount and unmount together.
+// The article and its keyed footer share one vote and counter per page.
 const hearts = new WeakMap<PageData, ReturnType<typeof createHeart>>()
 
 function createHeart(slug: string) {
@@ -105,7 +105,12 @@ const { count, liked, error, message, toggle, update } = useArticleHeart(page.va
   color: var(--vp-c-text-2);
 }
 .article-heart-bottom {
-  margin: 84px 0 0; /* Three lines of article text (28px each). */
+  margin: 0 0 8px;
+}
+.article-heart-bottom > a {
+  color: var(--vp-c-brand-1);
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 .article-heart > button {
   display: inline-flex;

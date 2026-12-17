@@ -156,7 +156,7 @@ export function addRelated(article, target) {
     + '<span class="related-arrow" aria-hidden="true">→</span></a></div>'
   // Older reviews separate the paper details from chapter 1 with a rule.
   // Replace only that rule, leaving the chapter text and later rules intact.
-  const start = article.search(/^##[ \t]+|^<ArticleHeart bottom/m)
+  const start = article.search(/^##[ \t]+/m)
   if (start < 0) return article + '\n\n' + card
   const intro = article.slice(0, start).trimEnd().replace(/\n---$/, '').trimEnd()
   return intro + '\n\n' + card + '\n\n' + article.slice(start)
