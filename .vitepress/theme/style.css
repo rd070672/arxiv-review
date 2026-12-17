@@ -123,6 +123,107 @@
   line-break: strict;
 }
 
+.vp-doc .related-inline,
+.vp-doc .related-card {
+  --related-accent: #4655a8;
+  font-size: 14px;
+  line-height: 1.65;
+  color: var(--vp-c-text-2);
+}
+.dark .vp-doc :is(.related-inline, .related-card) { --related-accent: #b2bbff; }
+.vp-doc .related-inline {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 12px;
+  margin-bottom: 20px;
+}
+.vp-doc .related-inline a {
+  justify-self: start;
+  color: var(--related-accent);
+  font-weight: 500;
+  overflow-wrap: anywhere;
+}
+.vp-doc .related-card { margin: 28px 0; }
+.vp-doc .related-card a {
+  display: grid;
+  position: relative;
+  gap: 7px;
+  padding: 16px 44px 18px 18px;
+  background: var(--vp-c-bg-soft);
+  border: 1px solid var(--vp-c-divider);
+  border-left: 3px solid var(--related-accent);
+  border-radius: 8px;
+  color: var(--vp-c-text-2);
+  font-weight: 400;
+  text-decoration: none;
+  overflow-wrap: anywhere;
+}
+.vp-doc .related-card a:is(:hover, :focus-visible) { border-color: var(--related-accent); }
+.related-caption { font-size: 13px; font-weight: 600; }
+.related-title {
+  color: var(--related-accent);
+  font-size: 16px;
+  font-weight: 650;
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+.related-arrow {
+  position: absolute;
+  top: 50%;
+  right: 16px;
+  transform: translateY(-50%);
+  font-size: 20px;
+  color: var(--related-accent);
+}
+
+.vp-doc .article-byline {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px 12px;
+  margin-top: 8px;
+}
+.vp-doc .article-written {
+  color: var(--vp-c-text-2);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 24px;
+}
+
+@media (min-width: 640px) {
+  .vp-doc .article-written { line-height: 32px; }
+}
+
+.vp-doc a.article-share-x {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-left: auto;
+  padding: 0 14px;
+  min-height: 36px;
+  border: 1px solid #42454a;
+  border-radius: 22px;
+  background: #101113;
+  color: #fff;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1;
+  text-decoration: none;
+  white-space: nowrap;
+}
+.article-share-x .vpi-social-x { font-size: 15px; }
+.vp-doc a.article-share-x:hover { background: #323437; }
+.vp-doc a.article-share-x:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+}
+@media (pointer: coarse) {
+  .vp-doc a.article-share-x { min-height: 44px; }
+}
+@media print {
+  .vp-doc a.article-share-x { display: none; }
+}
+
 /* Only reviews contain an ArticleHeart. Keep the image behind the text. */
 @media screen {
   .Layout:has(.article-heart) {

@@ -1,11 +1,11 @@
 import { fileURLToPath, URL } from 'node:url'
 import { defineConfig } from 'vitepress'
-import { fields, labelArticle } from './fields.mjs'
+import { fields, renderArticle, siteOrigin } from './fields.mjs'
 import { groupHomeArticles } from './home-articles.mjs'
+import { addRelated, relatedArticles } from './related.mjs'
 import { mathRendering } from './math-cache.mjs'
 
 const math = mathRendering()
-const siteOrigin = 'https://bussei.jp'
 
 // https://vitepress.dev/reference/site-config
 export default defineConfig({
@@ -31,8 +31,8 @@ export default defineConfig({
         if (state.env.relativePath === 'index.md' && state.env.frontmatter?.layout === 'home') {
           state.src = groupHomeArticles(state.src)
         } else if (/^(topic|focus)\//.test(state.env.relativePath ?? '')) {
-          state.src = labelArticle(state.src, state.env.relativePath.replace(/\.md$/, ''))
-          state.src += '\n\n<ArticleHeart bottom />\n'
+          const slug = state.env.relativePath.replace(/\.md$/, '')
+          state.src = addRelated(renderArticle(state.src, slug), relatedArticles().get(slug))
         }
       })
     },

@@ -2,6 +2,9 @@ import { readFileSync } from 'node:fs'
 import { resolve } from 'node:path'
 import assigned from './article-fields.json' with { type: 'json' }
 import journals from './journals.json' with { type: 'json' }
+import arxivDates from './arxiv-dates.json' with { type: 'json' }
+
+export const siteOrigin = 'https://bussei.jp'
 
 // IDs stay stable in URLs, while names are shared by menus and badges.
 export const fields = [
@@ -62,6 +65,7 @@ function formatHeaderLine(line) {
     .replace(/^((?:[-*] )?(?:\*\*)?)DOI（arXiv版）/, '$1DOI')
     .replace(/^([-*] )ライセンス（(?:\[arXiv:[\d.v]+\]\(https:\/\/arxiv\.org\/abs\/[\d.v]+\)|掲載誌版)）/, '$1ライセンス')
     .replace(headerField, '$1$2：')
+    .replace(/^([-*] ライセンス：\[(?:\*\*)?)arXiv (?=非独占的配信許諾)/, '$1')
 }
 
 function articleHeader(lines) {
@@ -69,13 +73,22 @@ function articleHeader(lines) {
     !/^[-*] トピック：/.test(line) &&
     !/^[-*] 掲載誌：(?:情報なし|不明|未掲載|未確認|なし|N\/A|-)?\s*$/i.test(line)
   )
-  // Crossref container titles verified for previously published reviews.
-  if (!top.some(line => /^[-*] 掲載誌：/.test(line))) {
-    const i = top.findIndex(line => line.startsWith('- DOI（掲載誌）'))
-    const doi = top[i]?.match(/\[(10\.[^\]]+)\]/)?.[1]
-    const name = doi && journals[doi.toLowerCase()]
-    if (name) top.splice(i, 0, '- 掲載誌：' + name)
-  }
+  const start = top.findIndex(line => /^[-*] (?:掲載誌|DOI（掲載誌）)：/.test(line))
+  if (start < 0) return top
+
+  // Keep the journal and its DOI together at the end of the same metadata list.
+  let end = start
+  while (end < top.length && /^[-*] /.test(top[end])) end++
+  const block = top.slice(start, end)
+  const journal = block.find(line => /^[-*] 掲載誌：/.test(line))
+  const link = block.find(line => /^[-*] DOI（掲載誌）：/.test(line))
+  const doi = link?.match(/\[(10\.[^\]]+)\]/)?.[1]
+  const name = doi && journals[doi.toLowerCase()]
+  const rest = block.filter(line => line !== journal && line !== link)
+  if (journal) rest.push(journal)
+  else if (name) rest.push('- 掲載誌：' + name)
+  if (link) rest.push(link)
+  top.splice(start, block.length, ...rest)
   return top
 }
 
@@ -106,4 +119,38 @@ export function labelArticle(source, slug) {
   const heading = lines.findIndex(line => line.startsWith('# '))
   lines.splice(heading + 1, 0, '', '<ArticleHeart />', '')
   return lines.join('\n')
+}
+
+function shareOnX(title, slug) {
+  const intent = new URL('https://x.com/intent/tweet')
+  intent.searchParams.set('text', title)
+  intent.searchParams.set('url', new URL('/' + slug, siteOrigin).href)
+  return `<a class="article-share-x no-icon" href="${intent.href.replaceAll('&', '&amp;')}"`
+    + ' target="_blank" rel="noopener noreferrer" aria-label="Xで共有" title="Xの投稿画面を新しいタブで開く">'
+    + '<span class="vpi-social-x" aria-hidden="true"></span>で共有</a>'
+}
+
+// Show the review date under the title, separately from the paper's submission date.
+export function renderArticle(source, slug) {
+  const article = labelArticle(source, slug)
+  const section = article.search(/^## /m)
+  const header = article.slice(0, section < 0 ? article.length : section)
+  const written = /^([-*] )?執筆日：(\d{4})[-年](\d{1,2})[-月](\d{1,2})日?[ \t]*$/m.exec(header)
+  const id = header.match(/^(?:[-*] )?DOI：.*?10\.48550\/arXiv\.(\d{4}\.\d{4,5})/im)?.[1]
+  const submitted = id && arxivDates[id]
+  const title = header.match(/^# (.+)$/m)?.[1].trim()
+  let date = ''
+  let content = article
+  if (written) {
+    const [, bullet, year, month, day] = written
+    const iso = [year, month.padStart(2, '0'), day.padStart(2, '0')].join('-')
+    // arXiv dates are UTC. Never substitute the review date for a missing submission date.
+    content = submitted
+      ? article.replace(written[0], (bullet ?? '') + '投稿日：' + submitted + (bullet ? '' : '  '))
+      : article.replace(written[0] + '\n', '')
+    date = `<span class="article-written">執筆日：<time datetime="${iso}">${year}/${Number(month)}/${Number(day)}</time></span>`
+  }
+  const byline = `<div class="article-byline">${date}${title ? shareOnX(title, slug) : ''}</div>`
+  content = content.replace('<ArticleHeart />', byline + '\n\n<ArticleHeart />')
+  return content + '\n\n<ArticleHeart bottom />\n'
 }
