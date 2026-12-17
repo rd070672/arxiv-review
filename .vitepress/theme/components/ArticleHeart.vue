@@ -1,57 +1,79 @@
-<script setup lang="ts">
-import { useData } from 'vitepress'
+<script lang="ts">
+import { useData, type PageData } from 'vitepress'
 import { onMounted, onUnmounted, ref } from 'vue'
 import { savedAt, useFavorites } from '../favorites'
 
-const { page } = useData()
-const slug = page.value.relativePath.replace(/\.md$/, '')
-const count = ref<number | null>(null)
-const liked = ref(false)
-const { error, setFavorite } = useFavorites(() => {
-  liked.value = Boolean(savedAt(slug))
-})
-const message = ref('')
-let request: AbortController | undefined
+// Both buttons belong to the same Markdown page and mount and unmount together.
+const hearts = new WeakMap<PageData, ReturnType<typeof createHeart>>()
 
-function toggle() {
-  if (setFavorite(slug, !liked.value)) update(true)
-}
+function createHeart(slug: string) {
+  const count = ref<number | null>(null)
+  const liked = ref(false)
+  const { error, setFavorite } = useFavorites(() => {
+    liked.value = Boolean(savedAt(slug))
+  })
+  const message = ref('')
+  let request: AbortController | undefined
 
-async function update(vote: boolean) {
-  request?.abort()
-  message.value = ''
-  const controller = request = new AbortController()
-  const timer = setTimeout(() => controller.abort(), 8000)
-  try {
-    // Use a fixed-length key even for long slugs. Never send page queries or fragments.
-    const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(slug))
-    const key = Array.from(new Uint8Array(hash), b => b.toString(16).padStart(2, '0')).join('')
-    const action = vote ? 'hit' : 'get'
-    const response = await fetch(`https://abacus.jasoncameron.dev/${action}/bussei.jp-hearts/${key}`, {
-      cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer',
-      keepalive: vote, signal: controller.signal
-    })
-    const data = await response.json()
-    if (request !== controller) return
-    if (!vote && response.status === 404 && data.error === 'Key not found') {
-      count.value = 0
-    } else {
-      if (!response.ok || !Number.isSafeInteger(data.value) || data.value < 0) throw Error()
-      count.value = data.value
-    }
-  } catch {
-    // A failed response can still mean the server counted the vote. Never replay it.
-    if (request === controller) {
-      message.value = vote ? '加算結果を確認できませんでした。' : '件数を取得できませんでした。'
-    }
-  } finally {
-    clearTimeout(timer)
+  function toggle() {
+    if (setFavorite(slug, !liked.value)) update(true)
   }
+
+  async function update(vote: boolean) {
+    request?.abort()
+    message.value = ''
+    const controller = request = new AbortController()
+    const timer = setTimeout(() => controller.abort(), 8000)
+    try {
+      // Use a fixed-length key even for long slugs. Never send page queries or fragments.
+      const hash = await crypto.subtle.digest('SHA-256', new TextEncoder().encode(slug))
+      const key = Array.from(new Uint8Array(hash), b => b.toString(16).padStart(2, '0')).join('')
+      const action = vote ? 'hit' : 'get'
+      const response = await fetch(`https://abacus.jasoncameron.dev/${action}/bussei.jp-hearts/${key}`, {
+        cache: 'no-store', credentials: 'omit', referrerPolicy: 'no-referrer',
+        keepalive: vote, signal: controller.signal
+      })
+      const data = await response.json()
+      if (request !== controller) return
+      if (!vote && response.status === 404 && data.error === 'Key not found') {
+        count.value = 0
+      } else {
+        if (!response.ok || !Number.isSafeInteger(data.value) || data.value < 0) throw Error()
+        count.value = data.value
+      }
+    } catch {
+      // A failed response can still mean the server counted the vote. Never replay it.
+      if (request === controller) {
+        message.value = vote ? '加算結果を確認できませんでした。' : '件数を取得できませんでした。'
+      }
+    } finally {
+      clearTimeout(timer)
+    }
+  }
+
+  onMounted(() => update(false))
+  // A reader can open the favorites page while the first vote is in flight.
+  onUnmounted(() => { if (!liked.value) request?.abort() })
+
+  return { count, liked, error, message, toggle, update }
 }
 
-onMounted(() => update(false))
-// A reader can open the favorites page while the first vote is in flight.
-onUnmounted(() => { if (!liked.value) request?.abort() })
+function useArticleHeart(page: PageData) {
+  const existing = hearts.get(page)
+  if (existing) return existing
+  const heart = createHeart(page.relativePath.replace(/\.md$/, ''))
+  if (!import.meta.env.SSR) {
+    hearts.set(page, heart)
+    onUnmounted(() => hearts.delete(page))
+  }
+  return heart
+}
+</script>
+
+<script setup lang="ts">
+defineProps<{ bottom?: boolean }>()
+const { page } = useData()
+const { count, liked, error, message, toggle, update } = useArticleHeart(page.value)
 </script>
 
 <template>
@@ -62,11 +84,11 @@ onUnmounted(() => { if (!liked.value) request?.abort() })
         stroke-width="1.8" stroke-linejoin="round" :fill="liked ? 'currentColor' : 'none'" aria-hidden="true">
         <path d="M12 21 3.8 13C-2 7.1 6.5-.8 12 5.5 17.5-.8 26 7.1 20.2 13Z" />
       </svg>
-      いいね <span aria-live="polite">{{ count?.toLocaleString('ja-JP') ?? '—' }}</span>
+      いいね <span :aria-live="bottom ? 'off' : 'polite'">{{ count?.toLocaleString('ja-JP') ?? '—' }}</span>
     </button>
     <a v-if="liked" href="/favorites">お気に入りを見る</a>
-    <span v-if="error" role="alert">{{ error }}</span>
-    <span v-if="message" role="status">{{ message }}
+    <span v-if="error" :role="bottom ? undefined : 'alert'">{{ error }}</span>
+    <span v-if="message" class="heart-status" :role="bottom ? undefined : 'status'">{{ message }}
       <button type="button" @click="update(false)">再読み込み</button>
     </span>
   </div>
@@ -99,5 +121,5 @@ svg { color: #c2355a; }
 :global(.dark .article-heart svg) { color: #ff829e; }
 button:focus-visible { outline: 2px solid var(--vp-c-brand-1); outline-offset: 3px; }
 button:is(:hover, .liked) { border-color: #d65879; }
-[role=status] button { color: var(--vp-c-brand-1); text-decoration: underline; }
+.heart-status button { color: var(--vp-c-brand-1); text-decoration: underline; }
 </style>

@@ -32,6 +32,7 @@ export default defineConfig({
           state.src = groupHomeArticles(state.src)
         } else if (/^(topic|focus)\//.test(state.env.relativePath ?? '')) {
           state.src = labelArticle(state.src, state.env.relativePath.replace(/\.md$/, ''))
+          state.src += '\n\n<ArticleHeart bottom />\n'
         }
       })
     },
