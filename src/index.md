@@ -31,6 +31,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月17日更新
+- [単層ヨウ化ニッケルの磁区を選ぶテラヘルツ格子振動](topic/2612/2026-12-17_resonant-phonons-select-spiral-domains)
 - [炭素ナノチューブ569種で調べる巻き方と電気の流れ](topic/2612/2026-12-17_carbon-nanotube-chirality-and-transport)
 - [二次元p波磁性体のZak位相と同じ向きに進む逆スピン端状態](topic/2612/2026-12-17_zak-topology-in-p-wave-magnets)
 
