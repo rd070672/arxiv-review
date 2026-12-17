@@ -71,6 +71,7 @@ function formatHeaderLine(line) {
 function articleHeader(lines) {
   const top = lines.map(formatHeaderLine).filter(line =>
     !/^[-*] トピック：/.test(line) &&
+    !/^\s*(?:[-*] )?(?:参照論文数?|参照関連論文数|関連論文数)：/.test(line) &&
     !/^[-*] 掲載誌：(?:情報なし|不明|未掲載|未確認|なし|N\/A|-)?\s*$/i.test(line)
   )
   const start = top.findIndex(line => /^[-*] (?:掲載誌|DOI（掲載誌）)：/.test(line))

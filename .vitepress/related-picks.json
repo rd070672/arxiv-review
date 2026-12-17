@@ -6,6 +6,7 @@
     "topic/2612/2026-12-14_NiCu-hydrogen-excess-heat": "topic/2604/2026-04_H-diffusion-kMC-Ni"
   },
   "summaries": {
+    "topic/2612/2026-12-16_altermagnetic-multipoles-charge-and-pairing": "スピンの向きによって電子の動きやすい方向が変わると、電荷の分布や電子対にどんな特徴が現れるのか。二次元の格子模型で対称性のつながりをたどります。",
     "topic/2605/2026-05_EIS-RL-AutoREC": "測定した応答から、回路の形をどこまで決められるでしょうか。電気化学インピーダンスから等価回路を組み立てる強化学習の手法を紹介します。",
     "topic/2612/2026-12-16_benchmarking-new-crystal-prototype-discovery": "元素を入れ替えた結晶と、新しい原子配列をどう区別するのか。12の生成モデルと元素置換法を同じ条件で比較した研究を読み解きます。",
     "focus/magnon/2026-05-26_magnon-polaron-spin-coupling": "格子振動とスピン波が結びつくと、音波から磁区の向きを読み取れるのはなぜか。二つの波が角運動量をやり取りする仕組みを解説します。",

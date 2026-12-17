@@ -156,9 +156,10 @@ export function addRelated(article, target) {
     + (target.description ? '<span class="related-description">' + escapeText(target.description) + '</span>' : '')
     + '<span class="related-arrow" aria-hidden="true">→</span></a></div>'
   const content = article.replace(/^# /m, () => link + '\n\n# ')
-  // Keep the card outside the outline, figures and reference list.
-  const pos = content.search(/^## 6\. /m)
-  const end = pos < 0 ? content.search(/^## (?:参考|文献)|^<ArticleHeart bottom/m) : pos
-  if (end < 0) return content + '\n\n' + card
-  return content.slice(0, end) + '\n' + card + '\n\n' + content.slice(end)
+  // Older reviews separate the paper details from chapter 1 with a rule.
+  // Replace only that rule, leaving the chapter text and later rules intact.
+  const start = content.search(/^##[ \t]+|^<ArticleHeart bottom/m)
+  if (start < 0) return content + '\n\n' + card
+  const intro = content.slice(0, start).trimEnd().replace(/\n---$/, '').trimEnd()
+  return intro + '\n\n' + card + '\n\n' + content.slice(start)
 }

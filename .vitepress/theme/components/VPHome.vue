@@ -146,12 +146,6 @@ import { VPHomeHero } from 'vitepress/theme'
   text-wrap: pretty;
   text-decoration: none;
 }
-.home-articles :deep(li a:hover),
-.home-articles :deep(li a:focus-visible) {
-  color: var(--vp-c-brand-1);
-  text-decoration: underline;
-  text-underline-offset: .25em;
-}
 .home-articles :deep(details.custom-block) {
   margin: 0;
   padding: 0;

@@ -125,12 +125,10 @@
 
 .vp-doc .related-inline,
 .vp-doc .related-card {
-  --related-accent: #4655a8;
   font-size: 14px;
   line-height: 1.65;
   color: var(--vp-c-text-2);
 }
-.dark .vp-doc :is(.related-inline, .related-card) { --related-accent: #b2bbff; }
 .vp-doc .related-inline {
   display: grid;
   grid-template-columns: auto minmax(0, 1fr);
@@ -139,29 +137,48 @@
 }
 .vp-doc .related-inline a {
   justify-self: start;
-  color: var(--related-accent);
+  color: var(--vp-c-brand-1);
   font-weight: 500;
   overflow-wrap: anywhere;
 }
 .vp-doc .related-card { margin: 28px 0; }
+.vp-doc .related-card + h2 { margin-top: 32px; }
 .vp-doc .related-card a {
   display: grid;
   position: relative;
   gap: 7px;
-  padding: 16px 44px 18px 18px;
+  padding: 18px 44px 18px 20px;
   background: var(--vp-c-bg-soft);
+  line-height: 1.7;
   border: 1px solid var(--vp-c-divider);
-  border-left: 3px solid var(--related-accent);
+  border-left: 3px solid var(--vp-c-brand-1);
   border-radius: 8px;
   color: var(--vp-c-text-2);
   font-weight: 400;
   text-decoration: none;
   overflow-wrap: anywhere;
 }
-.vp-doc .related-card a:is(:hover, :focus-visible) { border-color: var(--related-accent); }
+.vp-doc .related-card a:is(:hover, :focus-visible) { border-color: var(--vp-c-brand-1); }
+.vp-doc .related-card a:focus-visible {
+  outline: 2px solid var(--vp-c-brand-1);
+  outline-offset: 3px;
+}
 .related-caption { font-size: 13px; font-weight: 600; }
+@media (max-width: 540px) {
+  .vp-doc .related-card a {
+    grid-template-columns: minmax(0, 1fr) auto;
+    padding: 14px;
+  }
+  .related-title, .related-description { grid-column: 1 / -1; }
+  .vp-doc .related-arrow {
+    grid-area: 1 / 2;
+    position: static;
+    transform: none;
+    line-height: 1;
+  }
+}
 .related-title {
-  color: var(--related-accent);
+  color: var(--vp-c-brand-1);
   font-size: 16px;
   font-weight: 650;
   text-decoration: underline;
@@ -173,7 +190,7 @@
   right: 16px;
   transform: translateY(-50%);
   font-size: 20px;
-  color: var(--related-accent);
+  color: var(--vp-c-brand-1);
 }
 
 .vp-doc .article-byline {
