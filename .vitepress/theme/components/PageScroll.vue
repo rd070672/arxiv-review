@@ -60,7 +60,7 @@ onUnmounted(() => {
 .page-scroll {
   position: fixed;
   z-index: calc(var(--vp-z-index-footer) + 1);
-  right: calc(clamp(12px, 2vw, 28px) + env(safe-area-inset-right));
+  right: calc(clamp(24px, 2vw, 28px) + env(safe-area-inset-right));
   bottom: calc(18px + env(safe-area-inset-bottom));
   display: grid;
   gap: 8px;
@@ -89,14 +89,24 @@ svg {
 }
 /* Keep the arrows in the page gutter when there is no right-hand outline. */
 @media (max-width: 1279px) {
-  .page-scroll { right: env(safe-area-inset-right); }
   button {
     width: 24px;
     height: 48px;
-    border-radius: 14px 0 0 14px;
-    border-right: none;
   }
   svg { width: 18px; height: 18px; }
+}
+/* Leave room for the 24px button, its right inset and a 4px text gap. */
+@media screen and (max-width: 1119px) {
+  :global(.VPHome .home-articles.vp-doc) {
+    padding-right: calc(52px + env(safe-area-inset-right));
+  }
+}
+@media screen and (max-width: 959px) {
+  /* A visible scrollbar can reduce a 320px window below the theme minimum. */
+  :global(body:has(.VPHome, .article-heart)) { min-width: 0; }
+  :global(.VPDoc:has(.article-heart)) {
+    padding-right: calc(52px + env(safe-area-inset-right));
+  }
 }
 @media print {
   .page-scroll { display: none; }
