@@ -77,7 +77,7 @@ const { count, liked, error, message, toggle, update } = useArticleHeart(page.va
 </script>
 
 <template>
-  <div class="article-heart">
+  <div class="article-heart" :class="{ 'article-heart-bottom': bottom }">
     <button type="button" :class="{ liked }" :aria-pressed="liked"
       :title="liked ? 'お気に入りから外す' : 'いいねしてお気に入りに追加'" @click="toggle">
       <svg width="19" height="19" viewBox="0 0 24 24" stroke="currentColor"
@@ -103,6 +103,9 @@ const { count, liked, error, message, toggle, update } = useArticleHeart(page.va
   margin: 16px 0;
   font-size: 14px;
   color: var(--vp-c-text-2);
+}
+.article-heart-bottom {
+  margin: 84px 0 0; /* Three lines of article text (28px each). */
 }
 .article-heart > button {
   display: inline-flex;

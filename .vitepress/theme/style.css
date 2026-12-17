@@ -224,6 +224,11 @@
   .vp-doc a.article-share-x { display: none; }
 }
 
+/* Group the last-updated date with the bottom like button. */
+.VPDoc:has(.article-heart-bottom) .VPDocFooter {
+  margin-top: 8px;
+}
+
 /* Only reviews contain an ArticleHeart. Keep the image behind the text. */
 @media screen {
   .Layout:has(.article-heart) {
