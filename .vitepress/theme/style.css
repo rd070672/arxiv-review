@@ -123,25 +123,12 @@
   line-break: strict;
 }
 
-.vp-doc .related-inline,
 .vp-doc .related-card {
+  margin: 28px 0;
   font-size: 14px;
   line-height: 1.65;
   color: var(--vp-c-text-2);
 }
-.vp-doc .related-inline {
-  display: grid;
-  grid-template-columns: auto minmax(0, 1fr);
-  gap: 12px;
-  margin-bottom: 20px;
-}
-.vp-doc .related-inline a {
-  justify-self: start;
-  color: var(--vp-c-brand-1);
-  font-weight: 500;
-  overflow-wrap: anywhere;
-}
-.vp-doc .related-card { margin: 28px 0; }
 .vp-doc .related-card + h2 { margin-top: 32px; }
 .vp-doc .related-card a {
   display: grid;

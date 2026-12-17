@@ -149,17 +149,15 @@ export function addRelated(article, target) {
   if (!target) return article
   const title = escapeText(target.title)
   const path = '/' + target.slug
-  const link = '<div class="related-inline"><span>関連記事</span><a href="' + path + '">' + title + '</a></div>'
   const card = '<div class="related-card"><a href="' + path + '">'
     + '<span class="related-caption">関連記事</span>'
     + '<span class="related-title">' + title + '</span>'
     + (target.description ? '<span class="related-description">' + escapeText(target.description) + '</span>' : '')
     + '<span class="related-arrow" aria-hidden="true">→</span></a></div>'
-  const content = article.replace(/^# /m, () => link + '\n\n# ')
   // Older reviews separate the paper details from chapter 1 with a rule.
   // Replace only that rule, leaving the chapter text and later rules intact.
-  const start = content.search(/^##[ \t]+|^<ArticleHeart bottom/m)
-  if (start < 0) return content + '\n\n' + card
-  const intro = content.slice(0, start).trimEnd().replace(/\n---$/, '').trimEnd()
-  return intro + '\n\n' + card + '\n\n' + content.slice(start)
+  const start = article.search(/^##[ \t]+|^<ArticleHeart bottom/m)
+  if (start < 0) return article + '\n\n' + card
+  const intro = article.slice(0, start).trimEnd().replace(/\n---$/, '').trimEnd()
+  return intro + '\n\n' + card + '\n\n' + article.slice(start)
 }
