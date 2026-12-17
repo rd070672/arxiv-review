@@ -228,10 +228,10 @@
   .vp-doc a.article-share-x { display: none; }
 }
 
-/* Leave three lines of body text after the normal reference-list margin. */
+/* Leave two lines of body text after the normal reference-list margin. */
 .VPDocFooter:has(> .article-heart-bottom) {
   margin-top: 0;
-  padding-top: calc(3 * 1.75rem);
+  padding-top: calc(2 * 1.75rem);
 }
 
 /* Only reviews contain an ArticleHeart. Keep the image behind the text. */
