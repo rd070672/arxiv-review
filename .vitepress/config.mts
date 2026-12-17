@@ -14,7 +14,7 @@ export default defineConfig({
   sitemap: { hostname: siteOrigin },
   srcDir: 'src',
   srcExclude: ['ARTICLE_GUIDE.md', 'index_old.md', '**/CLAUDE*.md', 'review/**', 'survey/**', 'summary/**'],
-  title: 'Bussei Review',
+  title: 'Bussei.jp | Review',
   description: "物性・材料科学の論文レビュー",
     
   lang: 'ja-JP',
@@ -75,14 +75,14 @@ export default defineConfig({
     }],
 
     ['meta', { property: 'og:type', content: 'website' }],
-    ['meta', { property: 'og:site_name', content: 'Bussei.jp' }],
+    ['meta', { property: 'og:site_name', content: 'Bussei.jp | Review' }],
     ["meta", { property: "og:image", content: siteOrigin + '/images/back.jpg' }],
     ['meta', { property: 'og:locale', content: 'ja_JP' }],
   ],
 
   // https://vitepress.dev/reference/default-theme-config
   themeConfig: {
-    siteTitle: 'Bussei.jp',
+    siteTitle: 'Bussei.jp | Review',
     search: {
       provider: 'local',
       options: {
