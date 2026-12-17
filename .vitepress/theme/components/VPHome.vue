@@ -15,12 +15,12 @@ import { VPHomeHero } from 'vitepress/theme'
 
 <style scoped>
 .home-hero-background {
-  /* 2段目のボタン下の余白だけを調整。1で元の広さに戻る。 */
+  /* ボタン下の余白だけを調整。1で元の広さに戻る。 */
   --space-scale: 0.7;
   --base-height: clamp(740px, 100svh, 848px);
   --top-gap: clamp(44px, 6vw, 80px);
   /* 各画面幅でのボタン下端の目安（上部の可変余白を含む） */
-  --buttons-end: calc(400px + var(--top-gap));
+  --buttons-end: calc(348px + var(--top-gap));
   min-height: calc(var(--buttons-end) + (var(--base-height) - var(--buttons-end)) * var(--space-scale));
   background:
     linear-gradient(180deg, rgb(0 3 18 / 65%), transparent 18%, transparent 76%, #101010),
@@ -39,12 +39,12 @@ import { VPHomeHero } from 'vitepress/theme'
 @media (max-width: 959px) {
   .home-hero-background {
     --base-height: clamp(520px, 72svh, 740px);
-    --buttons-end: calc(376px + var(--top-gap));
+    --buttons-end: calc(324px + var(--top-gap));
   }
 }
 @media (max-width: 639px) {
   .home-hero-background {
-    --buttons-end: 366px;
+    --buttons-end: 316px;
     /* Keep the ring below the title on portrait screens. */
     background:
       linear-gradient(180deg, #010415 34%, transparent 61%, transparent 83%, #101010),
@@ -58,12 +58,6 @@ import { VPHomeHero } from 'vitepress/theme'
   --vp-button-brand-text: #0a2035;
   --vp-button-brand-hover-text: var(--vp-button-brand-text);
   --vp-button-brand-active-text: white;
-  --vp-button-alt-bg: #353535;
-  --vp-button-alt-hover-bg: #484848;
-  --vp-button-alt-active-bg: #282828;
-  --vp-button-alt-text: white;
-  --vp-button-alt-hover-text: white;
-  --vp-button-alt-active-text: white;
   padding-top: calc(var(--vp-nav-height) + var(--vp-layout-top-height, 0px) + var(--top-gap));
   padding-bottom: clamp(32px, 4vw, 52px);
 }
@@ -88,17 +82,10 @@ import { VPHomeHero } from 'vitepress/theme'
   padding-inline: 0;
   font-size: clamp(13px, 3.6vw, 14px);
 }
-.home-hero-background :deep(.action:nth-child(n+4)) {
-  --vp-button-alt-bg: #102044;
-  --vp-button-alt-text: var(--bussei-teal);
-  --vp-button-alt-border: color-mix(in srgb, var(--bussei-teal) 60%, transparent);
-  --vp-button-alt-hover-bg: var(--bussei-teal-deep);
-  --vp-button-alt-hover-border: var(--bussei-teal);
-  --vp-button-alt-active-bg: var(--bussei-teal-deep);
-}
 @media (max-width: 479px) {
+  .home-hero-background :deep(.heading .text) { font-size: min(32px, 8.6vw); }
   .home-hero-background :deep(.tagline) { font-size: min(18px, 5.1vw); }
-  .home-hero-background :deep(.actions) { gap: 10px 6px; }
+  .home-hero-background :deep(.actions) { gap: 6px; }
 }
 :global(.VPNavBar.home.top:not(.screen-open) :is(.VPNavBarTitle, .VPNavBarMenuLink, .VPNavBarHamburger, .VPSocialLink, .VPFlyout > button)) {
   --vp-c-text-1: white;

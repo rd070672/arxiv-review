@@ -1,31 +1,22 @@
 ---
 layout: home
-title: Bussei.jp
+title: "Bussei.jp | Review"
 titleTemplate: false
 description: 物性物理・材料科学の最前線を、arXivの最新論文から読み解く。
 
 hero:
-  text: "Bussei Review"
+  text: "Bussei.jp | Review"
   tagline: "物性物理・材料科学の最前線を、\narXivの最新論文から読み解く。"
   actions:
     - theme: brand
       text: About
       link: /about
-    - theme: alt
-      text: X
-      link: https://x.com/antimeron
-    - theme: alt
-      text: GitHub
-      link: https://github.com/rd070672/bussei.jp
-    - theme: alt
-      text: 最近記事
+    - theme: brand
+      text: 最新記事
       link: /#recent
-    - theme: alt
+    - theme: brand
       text: お気に入り
       link: /favorites
-    - theme: alt
-      text: 人気記事
-      link: /ranking
 ---
 
 ## トピック記事

@@ -351,13 +351,20 @@
   .VPNavBar .VPNavBarSearch .DocSearch-Button { width: 36px; padding: 0; justify-content: center; }
   .VPNavBar .VPNavBarSearch :is(.DocSearch-Button-Placeholder,.DocSearch-Button-Keys) { display: none; }
 }
-@media (min-width: 768px) and (max-width: 855px) {
+@media (min-width: 768px) and (max-width: 899px) {
   .VPNavBar .wrapper { padding-inline: 16px; }
+  /* Keep the full site title and navigation together on narrow tablets. */
+  .VPNavBar .content-body :is(.appearance, .social-links)::before {
+    margin-inline: 4px;
+  }
+  .VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink,.VPFlyout > button) {
+    font-size: 12px;
+  }
 }
 @media (min-width: 960px) and (max-width: 1023px) {
   .VPNavBar.has-sidebar .container .content { padding-right: 16px; }
 }
-@media (min-width: 768px) and (max-width: 855px), (min-width: 960px) and (max-width: 1023px) {
+@media (min-width: 768px) and (max-width: 899px), (min-width: 960px) and (max-width: 1023px) {
   .VPNavBar .VPNavBarSearch { padding-left: 8px; }
   .VPNavBar .VPNavBarMenu :is(.VPNavBarMenuLink,.VPFlyout > button) {
     padding-inline: 4px;
