@@ -178,7 +178,7 @@ import { VPHomeHero } from 'vitepress/theme'
 .home-articles :deep(.recent-articles > summary:hover) {
   color: var(--vp-c-brand-1);
 }
-.home-articles :deep(.recent-articles .field-badge) {
+.home-articles :deep(li > a > .field-badge) {
   color: var(--vp-c-text-1);
   background: var(--vp-c-default-soft);
   border-color: var(--vp-c-divider);
