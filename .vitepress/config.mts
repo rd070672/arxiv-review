@@ -127,6 +127,7 @@ export default defineConfig({
 
       { text: 'December, 2026', collapsed: false, items: [
         { text: '2026-12-18', collapsed: false, items: [
+          { text: "スピンアイスの緩和のばらつきから磁気単極子を読む", link: '/topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy' },
           { text: "粒子を減らしても縮まない渦格子　高速回転する分子凝縮体の自己束縛", link: '/topic/2612/2026-12-18_self-bound-rotating-molecular-condensates' },
           { text: "力の予測を改善しても結晶構造がずれるのはなぜか", link: '/topic/2612/2026-12-18_force-errors-and-crystal-relaxation' },
         ]},
