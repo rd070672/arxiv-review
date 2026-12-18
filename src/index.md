@@ -22,6 +22,7 @@ hero:
 ## トピック記事
 
 ### 2026年12月18日更新
+- [水素で覆われたタングステンでは水素原子はどこで跳ね返るか](topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces)
 - [まれに長く続く外力がつくる定常分布のピーク・端・裾](topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions)
 - [スピンアイスの緩和のばらつきから磁気単極子を読む](topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy)
 - [粒子を減らしても縮まない渦格子　高速回転する分子凝縮体の自己束縛](topic/2612/2026-12-18_self-bound-rotating-molecular-condensates)

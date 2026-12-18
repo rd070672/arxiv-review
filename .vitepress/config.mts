@@ -127,6 +127,7 @@ export default defineConfig({
 
       { text: 'December, 2026', collapsed: false, items: [
         { text: '2026-12-18', collapsed: false, items: [
+          { text: "水素で覆われたタングステンでは水素原子はどこで跳ね返るか", link: '/topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces' },
           { text: "まれに長く続く外力がつくる定常分布のピーク・端・裾", link: '/topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions' },
           { text: "スピンアイスの緩和のばらつきから磁気単極子を読む", link: '/topic/2612/2026-12-18_spin-ice-monopole-fluctuation-spectroscopy' },
           { text: "粒子を減らしても縮まない渦格子　高速回転する分子凝縮体の自己束縛", link: '/topic/2612/2026-12-18_self-bound-rotating-molecular-condensates' },
