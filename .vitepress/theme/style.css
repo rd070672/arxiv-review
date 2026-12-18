@@ -201,28 +201,34 @@
 .vp-doc a.article-share-x {
   display: inline-flex;
   align-items: center;
-  gap: 5px;
+  gap: 4px;
   margin-left: auto;
-  padding: 0 14px;
-  min-height: 36px;
+  padding: 0 12px;
+  min-height: 30px;
   border: 1px solid #42454a;
   border-radius: 22px;
   background: #101113;
   color: #fff;
-  font-size: 14px;
-  font-weight: 600;
+  font-size: 12px;
+  font-weight: 500;
   line-height: 1;
   text-decoration: none;
   white-space: nowrap;
 }
-.article-share-x .vpi-social-x { font-size: 15px; }
+.article-share-x .vpi-social-x { font-size: 13px; }
 .vp-doc a.article-share-x:hover { background: #323437; }
 .vp-doc a.article-share-x:focus-visible {
   outline: 2px solid var(--vp-c-brand-1);
   outline-offset: 3px;
 }
 @media (pointer: coarse) {
-  .vp-doc a.article-share-x { min-height: 44px; }
+  /* Keep a 44px touch target around the smaller button. */
+  .vp-doc a.article-share-x { position: relative; }
+  .vp-doc a.article-share-x::before {
+    content: '';
+    position: absolute;
+    inset: -8px 0;
+  }
 }
 @media print {
   .vp-doc a.article-share-x { display: none; }
