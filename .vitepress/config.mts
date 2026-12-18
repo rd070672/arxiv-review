@@ -126,6 +126,9 @@ export default defineConfig({
     sidebar: [
 
       { text: 'December, 2026', collapsed: false, items: [
+        { text: '2026-12-18', collapsed: false, items: [
+          { text: "力の予測を改善しても結晶構造がずれるのはなぜか", link: '/topic/2612/2026-12-18_force-errors-and-crystal-relaxation' },
+        ]},
         { text: '2026-12-17', collapsed: false, items: [
           { text: "温度応答から熱の通り道は何段まで分かるか", link: '/topic/2612/2026-12-17_identifying-layers-in-thermal-networks' },
           { text: "MatterGen2は高誘電率材料をどこまで設計できたか　260の候補と79の結晶構造型", link: '/topic/2612/2026-12-17_mattergen2-high-k-dielectrics' },

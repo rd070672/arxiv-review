@@ -21,6 +21,9 @@ hero:
 
 ## トピック記事
 
+### 2026年12月18日更新
+- [力の予測を改善しても結晶構造がずれるのはなぜか](topic/2612/2026-12-18_force-errors-and-crystal-relaxation)
+
 ### 2026年12月17日更新
 - [温度応答から熱の通り道は何段まで分かるか](topic/2612/2026-12-17_identifying-layers-in-thermal-networks)
 - [MatterGen2は高誘電率材料をどこまで設計できたか　260の候補と79の結晶構造型](topic/2612/2026-12-17_mattergen2-high-k-dielectrics)
