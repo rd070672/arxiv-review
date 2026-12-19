@@ -126,6 +126,9 @@ export default defineConfig({
     sidebar: [
 
       { text: 'December, 2026', collapsed: false, items: [
+        { text: '2026-12-19', collapsed: false, items: [
+          { text: "超伝導量子ドットの電流に現れる二つの山からスピン三重項相関を探る", link: '/topic/2612/2026-12-19_rashba-quantum-dot-triplet-spectroscopy' },
+        ]},
         { text: '2026-12-18', collapsed: false, items: [
           { text: "水素で覆われたタングステンでは水素原子はどこで跳ね返るか", link: '/topic/2612/2026-12-18_hydrogen-scattering-from-tungsten-surfaces' },
           { text: "まれに長く続く外力がつくる定常分布のピーク・端・裾", link: '/topic/2612/2026-12-18_heavy-tailed-forcing-shapes-stationary-distributions' },
